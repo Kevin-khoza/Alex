@@ -4582,6 +4582,1946 @@
                 animation: none !important
             }
         }
+
+
+        /* Courses workspace refinement */
+        .course-total-pill {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 9px 12px;
+            border: 1px solid var(--border);
+            border-radius: 30px;
+            background: #fff;
+            color: #61738a;
+            font-size: 11px;
+            font-weight: 700
+        }
+
+        .course-total-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--teal)
+        }
+
+        .course-overview-strip {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 12px;
+            margin: 0 0 17px
+        }
+
+        .course-overview-strip>div {
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+            padding: 15px 17px;
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(16, 43, 80, .025)
+        }
+
+        .course-overview-strip span {
+            font-size: 10px;
+            color: var(--muted)
+        }
+
+        .course-overview-strip strong {
+            font-size: 23px;
+            color: var(--navy);
+            letter-spacing: -.5px
+        }
+
+        .course-card {
+            display: flex;
+            flex-direction: column;
+            min-height: 225px
+        }
+
+        .course-card .course-card-body {
+            flex: 1
+        }
+
+        .course-card .course-card-code {
+            display: inline-block;
+            margin-top: 17px;
+            padding: 5px 8px;
+            border-radius: 5px;
+            background: #eff7f8;
+            color: #087e7b;
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: .45px
+        }
+
+        .course-card .course-card-description {
+            min-height: 34px;
+            margin-top: 10px;
+            color: var(--muted);
+            font-size: 10px;
+            line-height: 1.6
+        }
+
+        .course-card .course-card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 15px 19px 0;
+            font-size: 10px;
+            color: var(--muted)
+        }
+
+        .course-card .course-progress-label {
+            font-weight: 700;
+            color: var(--navy)
+        }
+
+        .course-card .progress-track {
+            margin-top: 8px
+        }
+
+        .course-card .course-card-action {
+            margin-top: 15px !important
+        }
+
+        .course-detail {
+            padding: 0;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            border-top: 3px solid var(--teal)
+        }
+
+        .course-detail-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            padding: 23px 24px 18px
+        }
+
+        .course-detail-eyebrow {
+            font-size: 9px;
+            letter-spacing: 1.2px;
+            font-weight: 700;
+            color: #0b9995
+        }
+
+        .course-detail-heading h2 {
+            font-size: 20px;
+            color: var(--navy);
+            margin: 6px 0
+        }
+
+        .course-detail-heading p {
+            font-size: 11px;
+            color: var(--muted)
+        }
+
+        .course-detail-progress {
+            padding: 0 24px 20px
+        }
+
+        .course-detail-progress>div:first-child {
+            display: flex;
+            justify-content: space-between;
+            font-size: 10px;
+            color: var(--muted);
+            margin-bottom: 8px
+        }
+
+        .course-detail-progress strong {
+            color: var(--navy)
+        }
+
+        .course-tabs {
+            display: flex;
+            gap: 5px;
+            padding: 0 20px;
+            border-bottom: 1px solid var(--border);
+            overflow-x: auto
+        }
+
+        .course-tab {
+            white-space: nowrap;
+            border: 0;
+            border-bottom: 2px solid transparent;
+            background: transparent;
+            padding: 13px 12px;
+            color: var(--muted);
+            font-size: 11px;
+            font-weight: 700;
+            cursor: pointer
+        }
+
+        .course-tab.active {
+            color: #087e7b;
+            border-bottom-color: var(--teal)
+        }
+
+        .course-tab-panel {
+            display: none;
+            padding: 22px 24px
+        }
+
+        .course-tab-panel.active {
+            display: block
+        }
+
+        .course-overview-grid {
+            display: grid;
+            grid-template-columns: 1.2fr .8fr;
+            gap: 16px
+        }
+
+        .course-info-box {
+            padding: 17px;
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 9px
+        }
+
+        .course-info-box h3 {
+            font-size: 13px;
+            color: var(--navy);
+            margin-bottom: 8px
+        }
+
+        .course-info-box p {
+            font-size: 11px;
+            color: var(--muted);
+            line-height: 1.7
+        }
+
+        .course-quick-list {
+            display: grid;
+            gap: 10px;
+            margin-top: 12px
+        }
+
+        .course-quick-item {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            font-size: 11px;
+            color: var(--text)
+        }
+
+        .module-stack {
+            display: grid;
+            gap: 11px
+        }
+
+        .module-card {
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            overflow: hidden
+        }
+
+        .module-card-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 14px 16px;
+            background: #fbfcfe
+        }
+
+        .module-card-head h3 {
+            font-size: 12px;
+            color: var(--navy)
+        }
+
+        .module-card-head span {
+            font-size: 10px;
+            color: var(--muted)
+        }
+
+        .lesson-list {
+            list-style: none;
+            padding: 4px 15px
+        }
+
+        .lesson-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 11px 0;
+            border-top: 1px solid #edf1f5
+        }
+
+        .lesson-row:first-child {
+            border-top: 0
+        }
+
+        .lesson-row strong {
+            display: block;
+            font-size: 11px;
+            color: var(--text);
+            margin-bottom: 4px
+        }
+
+        .lesson-row small {
+            font-size: 9px;
+            color: var(--muted)
+        }
+
+        .lesson-complete {
+            border: 1px solid #cfe8e5;
+            background: #f0fbfa;
+            color: #087e7b;
+            padding: 7px 10px;
+            border-radius: 6px;
+            font-size: 9px;
+            font-weight: 700;
+            cursor: pointer;
+            white-space: nowrap
+        }
+
+        .lesson-complete.done {
+            background: #e8f7ef;
+            border-color: #cdebd9;
+            color: #23845b
+        }
+
+        .resource-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px
+        }
+
+        .resource-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 15px;
+            border: 1px solid var(--border);
+            border-radius: 9px
+        }
+
+        .resource-type {
+            width: 36px;
+            height: 36px;
+            min-width: 36px;
+            display: grid;
+            place-items: center;
+            border-radius: 8px;
+            background: #eaf8f7;
+            color: #087e7b;
+            font-size: 9px;
+            font-weight: 800
+        }
+
+        .resource-card h4 {
+            font-size: 11px;
+            color: var(--navy);
+            margin-bottom: 5px
+        }
+
+        .resource-card p {
+            font-size: 10px;
+            color: var(--muted);
+            line-height: 1.5;
+            margin-bottom: 9px
+        }
+
+        .resource-card button {
+            padding: 7px 10px;
+            font-size: 9px
+        }
+
+        .course-assessment-list {
+            display: grid;
+            gap: 10px
+        }
+
+        .course-assessment {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            padding: 14px;
+            border: 1px solid var(--border);
+            border-radius: 9px
+        }
+
+        .course-assessment h4 {
+            font-size: 11px;
+            color: var(--navy);
+            margin-bottom: 5px
+        }
+
+        .course-assessment p {
+            font-size: 10px;
+            color: var(--muted)
+        }
+
+        .course-assessment .badge {
+            white-space: nowrap
+        }
+
+        .course-quiz-box {
+            margin-top: 17px;
+            padding: 17px;
+            background: #f6fafc;
+            border: 1px solid var(--border);
+            border-radius: 9px
+        }
+
+        .course-quiz-box h3 {
+            font-size: 12px;
+            color: var(--navy);
+            margin-bottom: 6px
+        }
+
+        .course-quiz-box p {
+            font-size: 10px;
+            color: var(--muted);
+            line-height: 1.6;
+            margin-bottom: 12px
+        }
+
+        .course-quiz-modal {
+            position: fixed;
+            inset: 0;
+            z-index: 500;
+            background: rgba(10, 25, 43, .58);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 18px
+        }
+
+        .course-quiz-modal.show {
+            display: flex
+        }
+
+        .course-quiz-dialog {
+            width: min(560px, 100%);
+            max-height: 90vh;
+            overflow: auto;
+            background: #fff;
+            border-radius: 13px;
+            padding: 24px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, .2)
+        }
+
+        .course-quiz-dialog h2 {
+            font-size: 18px;
+            color: var(--navy);
+            margin-bottom: 8px
+        }
+
+        .course-quiz-dialog p {
+            font-size: 11px;
+            color: var(--muted);
+            margin-bottom: 16px
+        }
+
+        .quiz-question {
+            padding: 15px 0;
+            border-top: 1px solid var(--border)
+        }
+
+        .quiz-question h4 {
+            font-size: 12px;
+            color: var(--navy);
+            margin-bottom: 10px
+        }
+
+        .quiz-option {
+            display: block;
+            padding: 8px 10px;
+            margin: 6px 0;
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            font-size: 11px;
+            color: var(--text);
+            cursor: pointer
+        }
+
+        .quiz-option input {
+            margin-right: 8px
+        }
+
+        .quiz-modal-actions {
+            display: flex;
+            justify-content: flex-end;
+            gap: 9px;
+            margin-top: 18px
+        }
+
+        body.dark-theme .course-overview-strip>div,
+        body.dark-theme .course-total-pill,
+        body.dark-theme .course-info-box,
+        body.dark-theme .module-card-head,
+        body.dark-theme .resource-card,
+        body.dark-theme .course-quiz-box {
+            background: var(--white);
+            border-color: var(--border)
+        }
+
+        body.dark-theme .course-overview-strip strong,
+        body.dark-theme .course-detail-heading h2,
+        body.dark-theme .course-info-box h3,
+        body.dark-theme .module-card-head h3,
+        body.dark-theme .lesson-row strong,
+        body.dark-theme .resource-card h4,
+        body.dark-theme .course-assessment h4,
+        body.dark-theme .course-quiz-box h3 {
+            color: #edf4fb
+        }
+
+        @media(max-width:760px) {
+            .course-overview-strip {
+                grid-template-columns: repeat(2, minmax(0, 1fr))
+            }
+
+            .course-overview-grid {
+                grid-template-columns: 1fr
+            }
+
+            .resource-grid {
+                grid-template-columns: 1fr
+            }
+
+            .course-detail-heading {
+                align-items: flex-start;
+                flex-direction: column
+            }
+
+            .course-detail-heading button {
+                width: 100%
+            }
+        }
+
+        @media(max-width:420px) {
+            .course-overview-strip strong {
+                font-size: 20px
+            }
+
+            .course-tabs {
+                padding: 0 10px
+            }
+
+            .course-tab-panel {
+                padding: 17px 14px
+            }
+
+            .course-assessment {
+                align-items: flex-start;
+                flex-direction: column
+            }
+        }
+
+
+        /* AlexPress Grades — Academic Performance Centre */
+        #grades {
+            --grade-green: #246b50;
+            --grade-green-2: #3b9670;
+            --grade-mint: #a8dcc1;
+            --grade-wash: #f1f7f3;
+            --grade-line: #dcebe2
+        }
+
+        #grades .page-heading {
+            align-items: flex-end
+        }
+
+        #grades .grades-eyebrow {
+            display: block;
+            color: var(--grade-green-2);
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            margin-bottom: 8px
+        }
+
+        #grades .grades-heading h1 {
+            font-size: 29px;
+            letter-spacing: -.7px;
+            color: #203e31
+        }
+
+        #grades .grades-actions {
+            display: flex;
+            gap: 9px;
+            flex-wrap: wrap
+        }
+
+        .grades-summary-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 14px;
+            margin-bottom: 17px
+        }
+
+        .grade-kpi {
+            position: relative;
+            overflow: hidden;
+            background: #fff;
+            border: 1px solid var(--grade-line);
+            border-radius: 13px;
+            padding: 19px;
+            box-shadow: 0 5px 20px rgba(36, 107, 80, .045);
+            min-height: 132px
+        }
+
+        .grade-kpi:before {
+            content: "";
+            position: absolute;
+            inset: 0 auto 0 0;
+            width: 3px;
+            background: var(--grade-green-2)
+        }
+
+        .grade-kpi-label {
+            display: block;
+            color: #718579;
+            font-size: 11px;
+            font-weight: 700
+        }
+
+        .grade-kpi strong {
+            display: block;
+            color: #244b39;
+            font-size: 27px;
+            line-height: 1.2;
+            margin: 12px 0 5px;
+            max-width: 100%;
+            overflow-wrap: anywhere
+        }
+
+        .grade-kpi small {
+            color: #87988e;
+            font-size: 10px
+        }
+
+        .grade-kpi-mark {
+            position: absolute;
+            right: 15px;
+            top: 17px;
+            color: #b2d8c1;
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: 1px
+        }
+
+        .grades-insight-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 14px;
+            margin-bottom: 17px
+        }
+
+        .grades-insight-grid .panel {
+            min-height: 172px
+        }
+
+        .grades-panel-kicker {
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: 1.3px;
+            color: #5b9a78;
+            margin-bottom: 12px
+        }
+
+        .grades-standing {
+            background: linear-gradient(120deg, #204d39, #2e7052);
+            color: #fff;
+            border: 0
+        }
+
+        .grades-standing h2,
+        .grades-standing p {
+            color: #fff
+        }
+
+        .grades-standing h2,
+        .grades-focus h2,
+        .grade-calculator-panel h2,
+        .grade-report-panel h2 {
+            font-size: 19px;
+            margin-bottom: 8px
+        }
+
+        .grades-standing p,
+        .grades-focus p,
+        .grade-calculator-panel>p,
+        .grade-report-panel>p {
+            font-size: 12px;
+            line-height: 1.65;
+            color: #718579
+        }
+
+        .grades-standing p {
+            color: #d5e8dc
+        }
+
+        .standing-track {
+            height: 7px;
+            background: rgba(255, 255, 255, .2);
+            border-radius: 20px;
+            margin-top: 20px;
+            overflow: hidden
+        }
+
+        .standing-track span {
+            display: block;
+            height: 100%;
+            width: 0;
+            background: #b4e4c8;
+            border-radius: 20px;
+            transition: width .35s
+        }
+
+        .standing-scale {
+            display: flex;
+            justify-content: space-between;
+            color: #d5e8dc;
+            font-size: 9px;
+            margin-top: 6px
+        }
+
+        .grades-focus {
+            border-top: 3px solid var(--grade-mint)
+        }
+
+        .grades-text-button {
+            border: 0;
+            background: transparent;
+            color: var(--grade-green);
+            font-size: 11px;
+            font-weight: 800;
+            margin-top: 17px;
+            cursor: pointer
+        }
+
+        .grades-text-button span {
+            font-size: 16px;
+            margin-left: 5px
+        }
+
+        .grades-analytics-panel,
+        .course-grades-panel,
+        .assessment-results-panel {
+            margin-bottom: 17px
+        }
+
+        .grades-section-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 15px;
+            margin-bottom: 18px
+        }
+
+        .grades-section-heading h2 {
+            font-size: 18px;
+            color: #244b39;
+            margin-bottom: 5px
+        }
+
+        .grades-section-heading p {
+            font-size: 11px;
+            color: #829187
+        }
+
+        .grades-section-chip {
+            white-space: nowrap;
+            background: var(--grade-wash);
+            color: var(--grade-green);
+            padding: 7px 10px;
+            border-radius: 30px;
+            font-size: 8px;
+            font-weight: 800;
+            letter-spacing: .6px
+        }
+
+        .grades-analytics-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px
+        }
+
+        .grades-analytics-grid h3 {
+            font-size: 11px;
+            color: #486253;
+            margin-bottom: 17px
+        }
+
+        .grades-bars {
+            gap: 16px;
+            margin-top: 0
+        }
+
+        .grades-bars .performance-row {
+            grid-template-columns: minmax(100px, 145px) minmax(60px, 1fr) 42px;
+            gap: 10px
+        }
+
+        .grades-bars .performance-course {
+            font-size: 10px;
+            color: #52675a
+        }
+
+        .grades-bars .performance-track {
+            height: 9px;
+            background: #edf4ef
+        }
+
+        .grades-bars .performance-fill {
+            background: linear-gradient(90deg, #246b50, #83c6a0)
+        }
+
+        .grades-bars .performance-score {
+            font-size: 10px;
+            color: #315d45
+        }
+
+        .grade-trend-chart {
+            height: 148px;
+            border: 1px solid #e7efe9;
+            border-radius: 10px;
+            padding: 10px;
+            background: linear-gradient(180deg, #fbfefc, #fff)
+        }
+
+        .grade-trend-chart svg {
+            width: 100%;
+            height: 100%;
+            overflow: visible
+        }
+
+        .grades-chart-note {
+            font-size: 9px;
+            color: #91a096;
+            margin-top: 8px
+        }
+
+        .course-profile-list {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px
+        }
+
+        .course-profile {
+            border: 1px solid #e5eee8;
+            border-radius: 10px;
+            overflow: hidden
+        }
+
+        .course-profile-head {
+            width: 100%;
+            border: 0;
+            background: #fff;
+            display: grid;
+            grid-template-columns: minmax(150px, 1.4fr) minmax(100px, 1fr) 55px 24px;
+            align-items: center;
+            gap: 15px;
+            padding: 15px;
+            text-align: left;
+            cursor: pointer
+        }
+
+        .course-profile-head:hover {
+            background: #f8fcf9
+        }
+
+        .course-profile-title strong {
+            display: block;
+            color: #2c4d3a;
+            font-size: 12px;
+            margin-bottom: 4px
+        }
+
+        .course-profile-title small {
+            font-size: 9px;
+            color: #89988e
+        }
+
+        .course-profile-meter {
+            height: 7px;
+            border-radius: 20px;
+            background: #edf4ef;
+            overflow: hidden
+        }
+
+        .course-profile-meter span {
+            display: block;
+            height: 100%;
+            background: #58a77b;
+            border-radius: 20px
+        }
+
+        .course-profile-score {
+            font-size: 13px;
+            font-weight: 800;
+            color: #286747;
+            text-align: right
+        }
+
+        .course-profile-chevron {
+            color: #72917d;
+            font-size: 17px;
+            text-align: center
+        }
+
+        .course-profile-body {
+            display: none;
+            padding: 0 15px 15px;
+            background: #fbfdfb
+        }
+
+        .course-profile.open .course-profile-body {
+            display: block
+        }
+
+        .course-profile-body .table-container {
+            border: 1px solid #e7eee9;
+            border-radius: 8px
+        }
+
+        .course-profile-body table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 500px
+        }
+
+        .course-profile-body th,
+        .course-profile-body td {
+            font-size: 10px;
+            text-align: left;
+            padding: 10px;
+            border-bottom: 1px solid #e9f0eb
+        }
+
+        .course-profile-body th {
+            color: #789080;
+            background: #f2f8f4;
+            text-transform: uppercase;
+            letter-spacing: .4px
+        }
+
+        .course-profile-body td {
+            color: #4d6254
+        }
+
+        .course-profile-actions {
+            display: flex;
+            justify-content: flex-end;
+            margin-top: 10px
+        }
+
+        .grades-toolbar {
+            display: flex;
+            gap: 9px;
+            margin-bottom: 13px
+        }
+
+        .grades-toolbar input {
+            flex: 1;
+            min-width: 150px
+        }
+
+        .grades-toolbar input,
+        .grades-toolbar select,
+        .calculator-fields input,
+        .calculator-fields select {
+            border: 1px solid #dce8df;
+            background: #fff;
+            border-radius: 8px;
+            padding: 10px 12px;
+            color: #334b3b;
+            font-size: 11px;
+            outline: none
+        }
+
+        .grades-toolbar input:focus,
+        .grades-toolbar select:focus,
+        .calculator-fields input:focus,
+        .calculator-fields select:focus {
+            border-color: #65a984;
+            box-shadow: 0 0 0 3px rgba(89, 166, 119, .12)
+        }
+
+        #grades .grade-table {
+            min-width: 650px
+        }
+
+        #grades .grade-table th {
+            background: #f2f8f4;
+            color: #6f8677;
+            font-size: 9px;
+            letter-spacing: .5px
+        }
+
+        #grades .grade-table td {
+            font-size: 10px;
+            color: #506356
+        }
+
+        #grades .grade-status {
+            font-size: 9px
+        }
+
+        #grades .grade-status.graded {
+            background: #e7f5ec;
+            color: #28704a
+        }
+
+        #grades .grade-status.pending {
+            background: #fff4df;
+            color: #9b6b20
+        }
+
+        .grades-disclaimer,
+        .grades-footer-note {
+            font-size: 9px;
+            color: #91a096;
+            line-height: 1.6;
+            margin-top: 11px
+        }
+
+        .grades-tools-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 14px;
+            margin-bottom: 15px
+        }
+
+        .grade-calculator-panel,
+        .grade-report-panel {
+            border-top: 3px solid #a8d6b8
+        }
+
+        .calculator-fields {
+            display: grid;
+            grid-template-columns: 1.2fr .8fr;
+            gap: 10px;
+            margin: 17px 0 12px
+        }
+
+        .calculator-fields label {
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+            color: #6b8172;
+            font-size: 10px;
+            font-weight: 700
+        }
+
+        .calculator-fields select,
+        .calculator-fields input {
+            width: 100%;
+            min-width: 0
+        }
+
+        .grade-calculator-panel .btn-primary,
+        .grade-report-panel .btn-secondary {
+            font-size: 10px
+        }
+
+        .calculator-result {
+            margin-top: 13px;
+            padding: 12px;
+            background: #f1f8f3;
+            border: 1px solid #dcece1;
+            border-radius: 8px;
+            color: #315b41;
+            font-size: 11px;
+            line-height: 1.6;
+            min-height: 44px
+        }
+
+        .calculator-result strong {
+            font-size: 17px
+        }
+
+        .calculator-result.warning {
+            background: #fff7e8;
+            border-color: #f0dfb8;
+            color: #8a641f
+        }
+
+        .calculator-note {
+            display: block;
+            font-size: 9px;
+            color: #91a096;
+            line-height: 1.5;
+            margin-top: 9px
+        }
+
+        .report-preview {
+            display: flex;
+            gap: 10px;
+            margin: 17px 0
+        }
+
+        .report-preview div {
+            flex: 1;
+            background: #f3f8f4;
+            border-radius: 8px;
+            padding: 11px
+        }
+
+        .report-preview strong {
+            display: block;
+            color: #2e6948;
+            font-size: 19px
+        }
+
+        .report-preview span {
+            font-size: 9px;
+            color: #819286
+        }
+
+        .grades-footer-note {
+            text-align: center;
+            margin: 16px 0 5px
+        }
+
+        body.dark-theme #grades .grade-kpi,
+        body.dark-theme #grades .panel,
+        body.dark-theme #grades .course-profile-head {
+            background: #1c2d27;
+            border-color: #334b3e
+        }
+
+        body.dark-theme #grades .grades-heading h1,
+        body.dark-theme #grades .grades-section-heading h2,
+        body.dark-theme #grades .course-profile-title strong,
+        body.dark-theme #grades .grades-focus h2,
+        body.dark-theme #grades .grade-calculator-panel h2,
+        body.dark-theme #grades .grade-report-panel h2 {
+            color: #e1f0e6
+        }
+
+        body.dark-theme #grades .grade-kpi strong {
+            color: #d6eddf
+        }
+
+        body.dark-theme #grades .grades-section-heading p,
+        body.dark-theme #grades .grades-focus p,
+        body.dark-theme #grades .grade-calculator-panel>p,
+        body.dark-theme #grades .grade-report-panel>p,
+        body.dark-theme #grades .course-profile-title small {
+            color: #a9bdb0
+        }
+
+        body.dark-theme #grades .course-profile-body {
+            background: #20332a
+        }
+
+        body.dark-theme #grades .course-profile-body th {
+            background: #293e32;
+            color: #c0d5c7
+        }
+
+        body.dark-theme #grades .course-profile-body td,
+        body.dark-theme #grades .grade-table td {
+            color: #d2e0d7
+        }
+
+        body.dark-theme #grades .grade-table th {
+            background: #293e32;
+            color: #c0d5c7
+        }
+
+        body.dark-theme #grades .grades-toolbar input,
+        body.dark-theme #grades .grades-toolbar select,
+        body.dark-theme #grades .calculator-fields input,
+        body.dark-theme #grades .calculator-fields select {
+            background: #20332a;
+            color: #e0eee5;
+            border-color: #3a5545
+        }
+
+        body.dark-theme #grades .calculator-result,
+        body.dark-theme #grades .report-preview div {
+            background: #263d30;
+            color: #d7ecdf;
+            border-color: #3b5946
+        }
+
+        body.dark-theme #grades .grade-trend-chart {
+            background: #20332a;
+            border-color: #3b5545
+        }
+
+        @media(max-width:950px) {
+            .grades-summary-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr))
+            }
+
+            .grades-analytics-grid {
+                grid-template-columns: 1fr
+            }
+
+            .grades-tools-grid {
+                grid-template-columns: 1fr
+            }
+        }
+
+        @media(max-width:600px) {
+            #grades .page-heading {
+                align-items: flex-start;
+                flex-direction: column
+            }
+
+            .grades-insight-grid {
+                grid-template-columns: 1fr
+            }
+
+            .grades-section-heading {
+                align-items: flex-start;
+                flex-direction: column
+            }
+
+            .course-profile-head {
+                grid-template-columns: minmax(100px, 1fr) minmax(65px, .7fr) 42px 16px;
+                gap: 8px;
+                padding: 12px
+            }
+
+            .grades-toolbar {
+                flex-direction: column
+            }
+
+            .calculator-fields {
+                grid-template-columns: 1fr
+            }
+
+            .grades-actions {
+                width: 100%
+            }
+
+            .grades-actions button {
+                flex: 1
+            }
+
+            .grades-summary-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 9px
+            }
+
+            .grade-kpi {
+                padding: 14px;
+                min-height: 118px
+            }
+
+            .grade-kpi strong {
+                font-size: 22px
+            }
+        }
+
+        @media print {
+            body * {
+                visibility: hidden
+            }
+
+            #grades,
+            #grades * {
+                visibility: visible
+            }
+
+            #grades {
+                position: absolute;
+                inset: 0;
+                width: 100%;
+                background: #fff !important;
+                color: #222 !important
+            }
+
+            #grades .grades-actions,
+            #grades .grades-tools-grid,
+            #grades .grades-toolbar,
+            #grades .grades-text-button {
+                display: none !important
+            }
+
+            #grades .panel,
+            #grades .grade-kpi {
+                box-shadow: none;
+                break-inside: avoid
+            }
+
+            #grades .course-profile-body {
+                display: block !important
+            }
+        }
+
+
+        /* System-wide integration refinements */
+        .integration-alerts {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+            margin: 0 0 20px
+        }
+
+        .integration-alert {
+            display: flex;
+            gap: 11px;
+            align-items: flex-start;
+            padding: 14px 15px;
+            border: 1px solid var(--border);
+            border-radius: 11px;
+            background: var(--white);
+            min-width: 0
+        }
+
+        .integration-alert strong {
+            display: block;
+            font-size: 12px;
+            color: var(--navy);
+            margin-bottom: 4px
+        }
+
+        .integration-alert span {
+            display: block;
+            font-size: 11px;
+            color: var(--muted);
+            line-height: 1.45
+        }
+
+        .integration-alert .alert-count {
+            font-size: 19px;
+            font-weight: 750;
+            color: var(--navy);
+            min-width: 25px
+        }
+
+        .submission-history {
+            grid-column: 1/-1;
+            padding: 14px;
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            background: var(--light);
+            font-size: 12px;
+            line-height: 1.6
+        }
+
+        .submission-history h4 {
+            font-size: 13px;
+            color: var(--navy);
+            margin-bottom: 7px
+        }
+
+        .submission-history p {
+            margin: 3px 0
+        }
+
+        .status-note {
+            font-size: 11px;
+            color: var(--muted);
+            margin-top: 8px;
+            line-height: 1.5
+        }
+
+        .dashboard-activity-item .activity-marker {
+            flex: none
+        }
+
+        @media(max-width:850px) {
+            .integration-alerts {
+                grid-template-columns: 1fr
+            }
+
+            .assignment-detail-grid {
+                grid-template-columns: 1fr
+            }
+        }
+
+
+        /* =====================================================
+   ALEXPRESS — SCHEDULE WORKSPACE ENHANCEMENTS
+===================================================== */
+        .schedule-page {
+            --schedule-primary: #7055b0;
+            --schedule-accent: #9a82d5;
+            --schedule-soft: #f4f0ff;
+            --schedule-border: #e2d9f8
+        }
+
+        .schedule-eyebrow {
+            display: block;
+            color: var(--schedule-primary);
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 1.4px;
+            margin-bottom: 5px
+        }
+
+        .schedule-heading {
+            align-items: flex-end
+        }
+
+        .schedule-heading .btn-primary {
+            background: var(--schedule-primary);
+            border-color: var(--schedule-primary)
+        }
+
+        .schedule-toolbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            margin: 18px 0;
+            padding: 14px 16px;
+            flex-wrap: wrap
+        }
+
+        .schedule-toolbar-left,
+        .schedule-toolbar-right {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            flex-wrap: wrap
+        }
+
+        .schedule-toolbar-left h2 {
+            font-size: 16px;
+            min-width: 145px;
+            text-align: center;
+            margin: 0
+        }
+
+        .schedule-toolbar-right input,
+        .schedule-toolbar-right select,
+        .schedule-toolbar select {
+            min-height: 38px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 8px 10px;
+            background: var(--white);
+            color: var(--text);
+            font: inherit;
+            font-size: 12px
+        }
+
+        .schedule-toolbar-right input {
+            width: 175px
+        }
+
+        .schedule-page .calendar-panel {
+            padding: 20px
+        }
+
+        .schedule-page .calendar-day {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: flex-start;
+            gap: 8px;
+            padding: 9px;
+            min-height: 82px;
+            text-align: left
+        }
+
+        .calendar-day-number {
+            font-weight: 750
+        }
+
+        .calendar-event-count {
+            font-size: 9px;
+            color: var(--muted)
+        }
+
+        .calendar-day.selected .calendar-event-count {
+            color: #e5eaf1
+        }
+
+        .schedule-page .calendar-day.today {
+            background: var(--schedule-soft);
+            border-color: var(--schedule-accent);
+            color: var(--schedule-primary)
+        }
+
+        .schedule-page .calendar-day.selected {
+            background: var(--schedule-primary);
+            border-color: var(--schedule-primary);
+            color: #fff
+        }
+
+        .schedule-page .calendar-day.other-month {
+            opacity: .45
+        }
+
+        .schedule-page .class-dot,
+        .schedule-page .class-event {
+            background: #4f8dc9
+        }
+
+        .schedule-page .deadline-dot,
+        .schedule-page .deadline-event {
+            background: #d68b31
+        }
+
+        .schedule-page .test-dot,
+        .schedule-page .test-event {
+            background: #d66d75
+        }
+
+        .schedule-page .study-dot,
+        .schedule-page .study-event {
+            background: #8b70c8
+        }
+
+        .schedule-page .event-dot {
+            background: #9a82d5
+        }
+
+        .schedule-page .calendar-legend {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-top: 14px;
+            font-size: 10px;
+            color: var(--muted)
+        }
+
+        .schedule-page .legend-dot {
+            display: inline-block;
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            margin-right: 5px
+        }
+
+        .schedule-page .legend-dot.class-dot {
+            background: #4f8dc9
+        }
+
+        .schedule-page .legend-dot.deadline-dot {
+            background: #d68b31
+        }
+
+        .schedule-page .legend-dot.test-dot {
+            background: #d66d75
+        }
+
+        .schedule-page .legend-dot.study-dot {
+            background: #8b70c8
+        }
+
+        .schedule-page .daily-panel {
+            padding: 20px
+        }
+
+        .schedule-page .daily-event {
+            display: flex;
+            gap: 14px;
+            align-items: flex-start;
+            margin-bottom: 10px
+        }
+
+        .schedule-page .event-time {
+            min-width: 86px
+        }
+
+        .event-detail-title {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            flex-wrap: wrap
+        }
+
+        .event-detail-title h4 {
+            margin: 0
+        }
+
+        .event-notes {
+            font-size: 11px;
+            color: var(--muted)
+        }
+
+        .event-actions {
+            display: flex;
+            gap: 14px;
+            margin-top: 7px
+        }
+
+        .danger-text {
+            color: #b34d55 !important
+        }
+
+        .schedule-page .event-type {
+            display: inline-flex;
+            padding: 3px 7px;
+            border-radius: 20px;
+            background: var(--schedule-soft);
+            color: var(--schedule-primary);
+            font-size: 9px;
+            font-weight: 700
+        }
+
+        .schedule-page .event-type.deadline {
+            background: #fff2df;
+            color: #9a641b
+        }
+
+        .schedule-page .event-type.test {
+            background: #fdebed;
+            color: #a84955
+        }
+
+        .schedule-page .event-type.class {
+            background: #eaf3fc;
+            color: #3f76ac
+        }
+
+        .schedule-page .event-type.study {
+            background: #f0eafe;
+            color: #7255a8
+        }
+
+        .schedule-page .upcoming-item {
+            display: flex;
+            align-items: center;
+            gap: 13px
+        }
+
+        .schedule-page .upcoming-info {
+            flex: 1;
+            min-width: 0
+        }
+
+        .schedule-page .upcoming-date {
+            background: var(--schedule-soft)
+        }
+
+        .schedule-page .upcoming-date strong {
+            color: var(--schedule-primary)
+        }
+
+        .schedule-reminders {
+            display: grid;
+            gap: 8px
+        }
+
+        .schedule-reminder {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 11px 14px;
+            border: 1px solid #f0d8a8;
+            border-radius: 10px;
+            background: #fff9ed;
+            color: #72501d
+        }
+
+        .schedule-reminder p {
+            margin: 2px 0 0;
+            font-size: 11px
+        }
+
+        .reminder-mark {
+            display: grid;
+            place-items: center;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: #f2d59d;
+            font-weight: 800
+        }
+
+        .calendar-view-week {
+            grid-template-columns: repeat(7, minmax(0, 1fr)) !important;
+            gap: 8px !important
+        }
+
+        .calendar-view-day {
+            grid-template-columns: 1fr !important
+        }
+
+        .schedule-view-day {
+            min-width: 0;
+            border: 1px solid var(--schedule-border);
+            border-radius: 10px;
+            padding: 9px;
+            background: var(--white)
+        }
+
+        .schedule-view-day.is-selected {
+            border-color: var(--schedule-accent);
+            background: var(--schedule-soft)
+        }
+
+        .schedule-view-date {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            border: 0;
+            background: transparent;
+            color: var(--text);
+            font: inherit;
+            cursor: pointer
+        }
+
+        .schedule-view-date span {
+            font-weight: 800
+        }
+
+        .schedule-view-events {
+            display: grid;
+            gap: 6px;
+            margin-top: 10px
+        }
+
+        .schedule-mini-event {
+            display: grid;
+            gap: 3px;
+            text-align: left;
+            border: 0;
+            border-left: 3px solid var(--schedule-primary);
+            border-radius: 5px;
+            padding: 7px;
+            background: var(--schedule-soft);
+            color: var(--text);
+            font: inherit;
+            font-size: 10px;
+            cursor: pointer
+        }
+
+        .schedule-mini-event strong {
+            font-size: 9px
+        }
+
+        .schedule-empty-mini {
+            font-size: 10px;
+            color: var(--muted)
+        }
+
+        .schedule-modal-backdrop[hidden] {
+            display: none
+        }
+
+        .schedule-modal-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 300;
+            background: rgba(12, 25, 43, .56);
+            display: grid;
+            place-items: center;
+            padding: 18px
+        }
+
+        .schedule-modal {
+            width: min(620px, 100%);
+            max-height: 90vh;
+            overflow: auto;
+            background: var(--white);
+            color: var(--text);
+            border-radius: 16px;
+            padding: 23px;
+            box-shadow: 0 20px 70px rgba(0, 0, 0, .25)
+        }
+
+        .schedule-modal-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 18px
+        }
+
+        .schedule-modal-head h2 {
+            margin: 0;
+            font-size: 20px
+        }
+
+        .modal-close {
+            border: 0;
+            background: var(--schedule-soft);
+            color: var(--schedule-primary);
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            font-size: 23px;
+            cursor: pointer
+        }
+
+        .schedule-form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 13px
+        }
+
+        .schedule-form-grid label {
+            display: grid;
+            gap: 6px;
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--muted)
+        }
+
+        .schedule-form-grid input,
+        .schedule-form-grid select,
+        .schedule-form-grid textarea {
+            width: 100%;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 10px;
+            background: var(--white);
+            color: var(--text);
+            font: inherit;
+            font-size: 12px
+        }
+
+        .schedule-notes-field {
+            grid-column: 1/-1
+        }
+
+        .schedule-modal-actions {
+            display: flex;
+            justify-content: flex-end;
+            gap: 9px;
+            margin-top: 15px
+        }
+
+        .schedule-form-error {
+            color: #b34d55;
+            font-size: 11px;
+            min-height: 15px
+        }
+
+        .modal-open {
+            overflow: hidden
+        }
+
+        body.dark-theme .schedule-modal,
+        body.dark-theme .schedule-view-day {
+            background: #1d2d40;
+            color: #edf4fb
+        }
+
+        body.dark-theme .schedule-view-date {
+            color: #edf4fb
+        }
+
+        body.dark-theme .schedule-mini-event {
+            color: #edf4fb;
+            background: #293c53
+        }
+
+        body.dark-theme .schedule-reminder {
+            background: #3a3427;
+            color: #f5dfb4;
+            border-color: #6d5936
+        }
+
+        body.dark-theme .schedule-toolbar-right input,
+        body.dark-theme .schedule-toolbar-right select,
+        body.dark-theme .schedule-toolbar select {
+            background: #1d2d40;
+            color: #edf4fb;
+            border-color: #40536a
+        }
+
+        @media(max-width:850px) {
+            .schedule-toolbar {
+                align-items: flex-start
+            }
+
+            .schedule-toolbar-right {
+                width: 100%
+            }
+
+            .schedule-toolbar-right input {
+                flex: 1
+            }
+
+            .calendar-view-week {
+                grid-template-columns: repeat(2, minmax(0, 1fr)) !important
+            }
+        }
+
+        @media(max-width:560px) {
+            .schedule-heading {
+                align-items: flex-start;
+                flex-direction: column
+            }
+
+            .schedule-heading .btn-primary {
+                width: 100%
+            }
+
+            .schedule-toolbar-left,
+            .schedule-toolbar-right {
+                width: 100%
+            }
+
+            .schedule-toolbar-right>* {
+                flex: 1
+            }
+
+            .schedule-toolbar-right input {
+                width: 100%;
+                min-width: 100%
+            }
+
+            .schedule-page .calendar-day {
+                min-height: 55px;
+                padding: 5px
+            }
+
+            .calendar-event-count {
+                display: none
+            }
+
+            .schedule-form-grid {
+                grid-template-columns: 1fr
+            }
+
+            .schedule-notes-field {
+                grid-column: auto
+            }
+
+            .calendar-view-week {
+                grid-template-columns: 1fr !important
+            }
+
+            .schedule-page .daily-event {
+                display: block
+            }
+
+            .schedule-page .event-time {
+                margin-bottom: 7px
+            }
+        }
+
+        @media print {
+
+            .sidebar,
+            .topbar,
+            .schedule-toolbar,
+            .schedule-heading button,
+            .event-actions,
+            .schedule-modal-backdrop,
+            .mobile-overlay {
+                display: none !important
+            }
+
+            .main {
+                margin: 0 !important
+            }
+
+            .schedule-page {
+                display: block !important
+            }
+
+            .schedule-page .panel {
+                box-shadow: none;
+                break-inside: avoid
+            }
+
+            .schedule-page .calendar-day {
+                min-height: 55px
+            }
+        }
     </style>
 </head>
 
@@ -4657,6 +6597,15 @@
                     </div>
                 </div>
 
+                <div class="integration-alerts" aria-label="Academic alerts">
+                    <div class="integration-alert"><strong>Due soon</strong><span id="alertDueText">Checking your
+                            upcoming deadlines…</span><b class="alert-count" id="alertDueCount">0</b></div>
+                    <div class="integration-alert"><strong>Overdue work</strong><span id="alertOverdueText">Assignments
+                            that need attention.</span><b class="alert-count" id="alertOverdueCount">0</b></div>
+                    <div class="integration-alert"><strong>New activity</strong><span id="alertActivityText">Your latest
+                            updates across AlexPress.</span><b class="alert-count" id="alertActivityCount">0</b></div>
+                </div>
+
                 <div class="dashboard-stats">
                     <div class="dashboard-stat">
                         <div class="stat-top"><span>Enrolled Courses</span><span class="stat-number-label">01</span>
@@ -4730,31 +6679,55 @@
                 <div class="page-heading">
                     <div>
                         <h1>My Courses</h1>
-                        <p>View your enrolled courses and learning progress.</p>
+                        <p>Your learning space for course content, study resources and assessment activity.</p>
                     </div>
+                    <div class="course-total-pill"><span class="course-total-dot"></span><span id="courseCountLabel">3
+                            enrolled courses</span></div>
+                </div>
+                <div class="course-overview-strip">
+                    <div><span>Enrolled courses</span><strong id="courseOverviewTotal">3</strong></div>
+                    <div><span>In progress</span><strong id="courseOverviewActive">2</strong></div>
+                    <div><span>Completed</span><strong id="courseOverviewCompleted">1</strong></div>
+                    <div><span>Overall progress</span><strong id="courseOverviewProgress">68%</strong></div>
                 </div>
                 <div class="course-toolbar">
-                    <input id="courseSearch" placeholder="Search courses...">
-                    <select id="courseFilter">
+                    <input id="courseSearch" type="search" placeholder="Search by course name or code..."
+                        aria-label="Search courses">
+                    <select id="courseFilter" aria-label="Filter courses">
                         <option value="all">All courses</option>
                         <option value="in-progress">In progress</option>
                         <option value="completed">Completed</option>
                     </select>
-                    <select id="courseSort">
+                    <select id="courseSort" aria-label="Sort courses">
                         <option value="name">Sort by name</option>
                         <option value="progress">Sort by progress</option>
+                        <option value="recent">Recently active</option>
                     </select>
                 </div>
                 <div class="course-grid" id="courseGrid"></div>
-                <div class="panel course-detail" id="courseDetail">
-                    <div class="row-between">
-                        <div>
-                            <h2 id="courseDetailTitle" style="color:var(--navy);font-size:18px"></h2>
-                            <p id="courseDetailCode" style="font-size:12px;color:var(--muted);margin-top:5px"></p>
-                        </div><button class="btn-secondary" id="closeCourseDetail">Close</button>
+                <div class="panel course-detail" id="courseDetail" aria-live="polite">
+                    <div class="course-detail-heading">
+                        <div><span class="course-detail-eyebrow">COURSE WORKSPACE</span>
+                            <h2 id="courseDetailTitle"></h2>
+                            <p id="courseDetailCode"></p>
+                        </div><button class="btn-secondary" id="closeCourseDetail" type="button">Close course</button>
                     </div>
-                    <h3 style="font-size:14px;color:var(--navy);margin:18px 0 8px">Course Modules</h3>
-                    <ul class="module-list" id="courseModules"></ul>
+                    <div class="course-detail-progress">
+                        <div><span>Course completion</span><strong id="courseDetailProgressText">0%</strong></div>
+                        <div class="progress-track">
+                            <div class="progress-fill" id="courseDetailProgressBar" style="width:0%"></div>
+                        </div>
+                    </div>
+                    <div class="course-tabs" role="tablist" aria-label="Course workspace tabs">
+                        <button class="course-tab active" type="button" data-course-tab="overview">Overview</button>
+                        <button class="course-tab" type="button" data-course-tab="modules">Modules & lessons</button>
+                        <button class="course-tab" type="button" data-course-tab="resources">Learning resources</button>
+                        <button class="course-tab" type="button" data-course-tab="assessments">Assessments</button>
+                    </div>
+                    <div class="course-tab-panel active" id="courseTabOverview"></div>
+                    <div class="course-tab-panel" id="courseTabModules"></div>
+                    <div class="course-tab-panel" id="courseTabResources"></div>
+                    <div class="course-tab-panel" id="courseTabAssessments"></div>
                 </div>
             </section>
 
@@ -4829,17 +6802,21 @@
                             <button class="btn-primary" type="submit">Check Submission</button>
                             <p id="submissionMessage" style="font-size:12px;margin-top:10px"></p>
                         </form>
+                        <div class="submission-history" id="submissionHistory">
+                            <h4>Submission history</h4>
+                            <p>No submission recorded on this device.</p>
+                        </div>
                     </div>
                 </div>
             </section>
 
             <!-- 4. MY SCHEDULE -->
-            <section class="page-section" id="schedule">
-                <div class="page-heading">
-                    <div>
+            <section class="page-section schedule-page" id="schedule">
+                <div class="page-heading schedule-heading">
+                    <div><span class="schedule-eyebrow">PLAN YOUR LEARNING</span>
                         <h1>My Schedule</h1>
-                        <p>Keep track of classes, deadlines and upcoming events.</p>
-                    </div>
+                        <p>Classes, assessments, personal study time and important deadlines in one place.</p>
+                    </div><button class="btn-primary" id="addScheduleEvent" type="button">＋ Add activity</button>
                 </div>
                 <div class="schedule-summary">
                     <div class="stat-card">
@@ -4850,110 +6827,193 @@
                     <div class="stat-card">
                         <h3>Upcoming Events</h3>
                         <h2 id="upcomingEvents">0</h2>
-                        <p>Academic activities</p>
+                        <p>Future academic activities</p>
                     </div>
                     <div class="stat-card">
                         <h3>Upcoming Deadlines</h3>
                         <h2 id="upcomingDeadlines">0</h2>
                         <p>Assignments and tests</p>
                     </div>
+                    <div class="stat-card">
+                        <h3>Activities This Week</h3>
+                        <h2 id="weekActivities">0</h2>
+                        <p>Across all categories</p>
+                    </div>
+                </div>
+                <div class="schedule-reminders" id="scheduleReminders" aria-live="polite"></div>
+                <div class="schedule-toolbar panel">
+                    <div class="schedule-toolbar-left"><button class="calendar-nav" id="previousMonth" type="button"
+                            aria-label="Previous period">‹</button>
+                        <h2 id="calendarMonth"></h2><button class="calendar-nav" id="nextMonth" type="button"
+                            aria-label="Next period">›</button><button class="btn-secondary" id="todayButton"
+                            type="button">Today</button>
+                    </div>
+                    <div class="schedule-toolbar-right"><select id="calendarView" aria-label="Calendar view">
+                            <option value="month">Month</option>
+                            <option value="week">Week</option>
+                            <option value="day">Day</option>
+                        </select><select id="scheduleTypeFilter" aria-label="Filter activities">
+                            <option value="all">All activities</option>
+                            <option value="class">Classes</option>
+                            <option value="deadline">Deadlines</option>
+                            <option value="test">Tests</option>
+                            <option value="study">Study sessions</option>
+                            <option value="event">Other events</option>
+                        </select><input id="scheduleSearch" type="search" placeholder="Search activities..."
+                            aria-label="Search schedule activities"><button class="btn-secondary" id="exportScheduleCsv"
+                            type="button">Export CSV</button><button class="btn-secondary" id="printSchedule"
+                            type="button">Print</button></div>
                 </div>
                 <div class="schedule-layout">
-                    <div class="panel">
-                        <div class="calendar-header"><button class="calendar-nav" id="previousMonth"
-                                aria-label="Previous month">‹</button>
-                            <h2 id="calendarMonth"></h2>
-                            <div class="calendar-controls"><button class="btn-secondary" id="todayButton"
-                                    type="button">Today</button><button class="calendar-nav" id="nextMonth"
-                                    aria-label="Next month">›</button></div>
-                        </div>
+                    <div class="panel calendar-panel">
                         <div class="calendar-weekdays">
                             <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
                         </div>
                         <div class="calendar-days" id="calendarDays"></div>
                         <div class="calendar-legend"><span><i class="legend-dot class-dot"></i> Class</span><span><i
                                     class="legend-dot deadline-dot"></i> Deadline</span><span><i
-                                    class="legend-dot test-dot"></i> Test</span></div>
+                                    class="legend-dot test-dot"></i> Test</span><span><i
+                                    class="legend-dot study-dot"></i> Study</span></div>
                     </div>
-                    <div class="panel">
+                    <div class="panel daily-panel">
                         <div class="section-title">
-                            <h2>Daily Schedule</h2>
-                            <p id="selectedDate">Select a date</p>
+                            <div><span class="schedule-eyebrow">SELECTED DATE</span>
+                                <h2>Daily Schedule</h2>
+                                <p id="selectedDate">Select a date</p>
+                            </div><span class="schedule-day-count" id="selectedDayCount">0 activities</span>
                         </div>
                         <div id="dailyEvents" class="daily-events"></div>
                     </div>
                 </div>
-                <div class="panel">
+                <div class="panel schedule-upcoming-panel">
                     <div class="section-title">
-                        <h2>Upcoming Activities</h2>
-                        <p>Important academic dates to remember.</p>
+                        <div><span class="schedule-eyebrow">WHAT'S NEXT</span>
+                            <h2>Upcoming Activities</h2>
+                            <p>Your next academic commitments, in chronological order.</p>
+                        </div><button class="text-button" id="clearScheduleSearch" type="button">Clear filters</button>
                     </div>
                     <div id="upcomingScheduleList" class="upcoming-list"></div>
+                </div>
+                <div class="schedule-modal-backdrop" id="scheduleModal" hidden>
+                    <div class="schedule-modal" role="dialog" aria-modal="true" aria-labelledby="scheduleModalTitle">
+                        <div class="schedule-modal-head">
+                            <div><span class="schedule-eyebrow">ACTIVITY DETAILS</span>
+                                <h2 id="scheduleModalTitle">Add schedule activity</h2>
+                            </div><button class="modal-close" id="closeScheduleModal" type="button"
+                                aria-label="Close">×</button>
+                        </div>
+                        <form id="scheduleEventForm"><input type="hidden" id="scheduleEventId">
+                            <div class="schedule-form-grid"><label>Activity title<input id="scheduleEventTitle"
+                                        maxlength="90" required
+                                        placeholder="e.g. Web Development lecture"></label><label>Category<select
+                                        id="scheduleEventType">
+                                        <option value="class">Class</option>
+                                        <option value="deadline">Deadline</option>
+                                        <option value="test">Test / assessment</option>
+                                        <option value="study">Study session</option>
+                                        <option value="event">Other event</option>
+                                    </select></label><label>Date<input id="scheduleEventDate" type="date"
+                                        required></label><label>Start time<input id="scheduleEventTime" type="time"
+                                        value="09:00" required></label><label>End time (optional)<input
+                                        id="scheduleEventEndTime" type="time"></label><label>Location / online
+                                    link<input id="scheduleEventLocation" maxlength="120"
+                                        placeholder="Room, campus or online link"></label><label
+                                    class="schedule-notes-field">Notes<textarea id="scheduleEventNotes" rows="3"
+                                        maxlength="500"
+                                        placeholder="Add preparation notes or details..."></textarea></label></div>
+                            <p class="schedule-form-error" id="scheduleFormError" role="alert"></p>
+                            <div class="schedule-modal-actions"><button class="btn-secondary" id="cancelScheduleEvent"
+                                    type="button">Cancel</button><button class="btn-primary" type="submit">Save
+                                    activity</button></div>
+                        </form>
+                    </div>
                 </div>
             </section>
 
             <!-- 5. GRADES -->
-            <section class="page-section" id="grades">
-                <div class="page-heading">
-                    <div>
-                        <h1>My Grades</h1>
-                        <p>Track your academic performance and assessment results.</p>
+            <section class="page-section grades-page" id="grades">
+                <div class="page-heading grades-heading">
+                    <div><span class="grades-eyebrow">ACADEMIC INSIGHTS</span>
+                        <h1>Academic Performance</h1>
+                        <p>Your results, progress and next steps — all in one place.</p>
                     </div>
+                    <div class="grades-actions"><button class="btn-secondary" id="exportGradesCsv" type="button">Export
+                            CSV</button><button class="btn-primary" id="printGradesReport" type="button">Print
+                            report</button></div>
                 </div>
-                <div class="grade-summary">
-                    <div class="stat-card">
-                        <h3>Overall Average</h3>
-                        <h2 id="overallAverage">0%</h2>
-                        <p>Based on released course averages</p>
-                    </div>
-                    <div class="stat-card">
-                        <h3>Highest Course</h3>
-                        <h2 id="highestCourse">-</h2>
-                        <p>Highest course mark</p>
-                    </div>
-                    <div class="stat-card">
-                        <h3>Graded Assessments</h3>
-                        <h2 id="gradedAssessments">0</h2>
-                        <p>Results available</p>
-                    </div>
-                    <div class="stat-card">
-                        <h3>Pending Results</h3>
-                        <h2 id="pendingResults">0</h2>
-                        <p>Awaiting release</p>
-                    </div>
+                <div class="grades-summary-grid">
+                    <article class="grade-kpi"><span class="grade-kpi-label">Overall average</span><strong
+                            id="overallAverage">0%</strong><small>Average of current course results</small><span
+                            class="grade-kpi-mark">AVG</span></article>
+                    <article class="grade-kpi"><span class="grade-kpi-label">Strongest course</span><strong
+                            id="highestCourse">—</strong><small id="highestCourseName">Highest released course
+                            average</small><span class="grade-kpi-mark">TOP</span></article>
+                    <article class="grade-kpi"><span class="grade-kpi-label">Graded assessments</span><strong
+                            id="gradedAssessments">0</strong><small>Marks currently available</small><span
+                            class="grade-kpi-mark">DONE</span></article>
+                    <article class="grade-kpi"><span class="grade-kpi-label">Awaiting results</span><strong
+                            id="pendingResults">0</strong><small>Assessments not yet released</small><span
+                            class="grade-kpi-mark">WAIT</span></article>
                 </div>
-                <div class="panel performance-panel">
-                    <div class="section-title">
-                        <h2>Course Performance</h2>
-                        <p>Compare your average performance across courses.</p>
+                <div class="grades-insight-grid">
+                    <article class="panel grades-standing">
+                        <div class="grades-panel-kicker">YOUR CURRENT STANDING</div>
+                        <h2 id="gradeStanding">Building your picture</h2>
+                        <p id="gradeStandingText">Your academic summary will update as results become available.</p>
+                        <div class="standing-track"><span id="standingFill"></span></div>
+                        <div class="standing-scale"><span>0%</span><span>100%</span></div>
+                    </article>
+                    <article class="panel grades-focus">
+                        <div class="grades-panel-kicker">NEXT BEST STEP</div>
+                        <h2 id="gradeFocusTitle">Review your course results</h2>
+                        <p id="gradeFocusText">Open a course profile to see individual assessments and feedback.</p>
+                        <button class="grades-text-button" type="button" id="focusCourseButton">Explore course results
+                            <span>→</span></button>
+                    </article>
+                </div>
+                <div class="panel grades-analytics-panel">
+                    <div class="grades-section-heading">
+                        <div><span class="grades-eyebrow">AT A GLANCE</span>
+                            <h2>Performance analytics</h2>
+                            <p>Compare current course averages and see the marks that have been released.</p>
+                        </div><span class="grades-section-chip">LIVE FROM DEMO RESULTS</span>
                     </div>
-                    <div id="performanceChart" class="performance-chart"></div>
+                    <div class="grades-analytics-grid">
+                        <div>
+                            <h3>Course comparison</h3>
+                            <div id="performanceChart" class="performance-chart grades-bars"></div>
+                        </div>
+                        <div>
+                            <h3>Assessment marks</h3>
+                            <div id="gradeTrendChart" class="grade-trend-chart"></div>
+                            <p class="grades-chart-note">Each point represents a released assessment mark, ordered by
+                                the current sample list.</p>
+                        </div>
+                    </div>
                 </div>
                 <div class="panel course-grades-panel">
-                    <div class="section-title">
-                        <h2>Course Results</h2>
-                        <p>Your current academic performance by course.</p>
+                    <div class="grades-section-heading">
+                        <div><span class="grades-eyebrow">BY SUBJECT</span>
+                            <h2>Course performance</h2>
+                            <p>Open any course to inspect its assessment breakdown and feedback.</p>
+                        </div><span class="grades-section-chip" id="courseCountChip">0 COURSES</span>
                     </div>
-                    <div class="table-container">
-                        <table class="grade-table">
-                            <thead>
-                                <tr>
-                                    <th>Course</th>
-                                    <th>Course Code</th>
-                                    <th>Average</th>
-                                    <th>Progress</th>
-                                    <th>Status</th>
-                                </tr>
-                            </thead>
-                            <tbody id="courseGradesBody"></tbody>
-                        </table>
-                    </div>
+                    <div id="courseProfileList" class="course-profile-list"></div>
                 </div>
                 <div class="panel assessment-results-panel">
-                    <div class="section-title">
-                        <h2>Assessment Results</h2>
-                        <p>View your marks and lecturer feedback.</p>
+                    <div class="grades-section-heading">
+                        <div><span class="grades-eyebrow">MARKBOOK</span>
+                            <h2>Assessment results</h2>
+                            <p>Search and filter your released and pending assessment records.</p>
+                        </div>
                     </div>
+                    <div class="grades-toolbar"><input id="gradeSearch" type="search"
+                            placeholder="Search assessments or courses" aria-label="Search assessment results"><select
+                            id="gradeStatusFilter" aria-label="Filter by result status">
+                            <option value="all">All results</option>
+                            <option value="graded">Graded</option>
+                            <option value="pending">Pending</option>
+                        </select></div>
                     <div class="table-container">
                         <table class="grade-table">
                             <thead>
@@ -4969,9 +7029,39 @@
                             <tbody id="assessmentResultsBody"></tbody>
                         </table>
                     </div>
+                    <p class="grades-disclaimer">Pending results are excluded from averages; they are not treated as
+                        zero.</p>
                 </div>
+                <div class="grades-tools-grid">
+                    <article class="panel grade-calculator-panel">
+                        <div class="grades-panel-kicker">PLAN YOUR TARGET</div>
+                        <h2>Grade calculator</h2>
+                        <p>Estimate the mark needed in outstanding assessments to reach a target course result.</p>
+                        <div class="calculator-fields"><label>Course<select
+                                    id="calculatorCourse"></select></label><label>Target final mark (%)<input
+                                    id="calculatorTarget" type="number" min="0" max="100" value="75"></label></div>
+                        <button class="btn-primary" id="calculateGrade" type="button">Calculate required mark</button>
+                        <div id="gradeCalculatorResult" class="calculator-result" aria-live="polite">Choose a course and
+                            target to calculate an estimate.</div><small class="calculator-note">Estimate uses the
+                            assessment weights shown in this demo. Confirm the official weighting rules with your
+                            lecturer.</small>
+                    </article>
+                    <article class="panel grade-report-panel">
+                        <div class="grades-panel-kicker">TAKE YOUR RECORDS WITH YOU</div>
+                        <h2>Academic report</h2>
+                        <p>Generate a print-friendly summary of current course averages and assessment results.</p>
+                        <div class="report-preview">
+                            <div><strong id="reportCourseCount">0</strong><span>Courses</span></div>
+                            <div><strong id="reportMarkedCount">0</strong><span>Marked items</span></div>
+                            <div><strong id="reportPendingCount">0</strong><span>Pending items</span></div>
+                        </div><button class="btn-secondary" id="reportPrintButton" type="button">Generate printable
+                            report →</button>
+                    </article>
+                </div>
+                <p class="grades-footer-note">AlexPress academic insights are a student-facing demonstration. Official
+                    results, classifications and assessment weights must be verified against institutional records and
+                    policies.</p>
             </section>
-
             <!-- 6. MESSAGES -->
             <section class="page-section" id="messages">
                 <div class="page-heading">
@@ -5219,6 +7309,24 @@
                             <p id="passwordMessage" class="settings-message"></p>
                         </form>
                     </div>
+                    <div class="panel settings-card">
+                        <div class="section-title">
+                            <h2>Local data & backup</h2>
+                            <p>Protect the information saved in this browser. Backups do not include uploaded files or
+                                server records.</p>
+                        </div>
+                        <p class="status-note">Export a JSON backup of your local profile, preferences, conversations,
+                            assignment status, learning progress and activity history. Importing a backup replaces those
+                            local records.</p>
+                        <div class="settings-actions" style="justify-content:flex-start;flex-wrap:wrap;margin-top:15px">
+                            <button class="btn-secondary" id="exportBackupButton" type="button">Export my
+                                data</button><label class="btn-secondary" for="importBackupFile"
+                                style="cursor:pointer">Import backup</label><input id="importBackupFile" type="file"
+                                accept=".json,application/json" hidden><button class="btn-secondary"
+                                id="clearLocalDataButton" type="button">Reset local demo data</button>
+                        </div>
+                        <p id="backupMessage" class="settings-message" aria-live="polite"></p>
+                    </div>
                 </div>
                 <div class="settings-save-area">
                     <p id="settingsSaveMessage">Your preferences can be saved on this device.</p>
@@ -5230,6 +7338,7 @@
 
         </div>
     </main>
+    <div id="courseQuizModal" class="course-quiz-modal"></div>
     <div id="toastRegion" class="toast-region" role="status" aria-live="polite"></div>
 
     <script>
@@ -5291,6 +7400,8 @@
             { id: 3, name: "Project Proposal", course: "PMT301", due: "2026-12-10", status: "overdue", instructions: "Prepare a project proposal with objectives, scope and timeline." },
             { id: 4, name: "JavaScript Exercises", course: "WDV101", due: "2026-12-22", status: "pending", instructions: "Complete the JavaScript exercises and demonstrate validation." }
         ];
+        // Restore locally recorded assignment states without pretending that files were uploaded to a server.
+        try { const savedAssignments = JSON.parse(localStorage.getItem("alexPressAssignments") || "null"); if (Array.isArray(savedAssignments)) { savedAssignments.forEach(saved => { const current = assignments.find(a => a.id === saved.id); if (current) Object.assign(current, saved) }) } } catch (error) { }
         const scheduleEvents = [
             { date: "2026-12-17", title: "Web Development", time: "09:00 - 10:30", location: "Computer Lab 2", type: "class" },
             { date: "2026-12-17", title: "Database Management", time: "12:00 - 13:30", location: "Lecture Room 4", type: "class" },
@@ -5299,6 +7410,26 @@
             { date: "2026-12-23", title: "Database Test", time: "10:00 - 11:30", location: "Computer Lab 1", type: "test" },
             { date: "2027-01-05", title: "Project Management", time: "09:00 - 10:30", location: "Lecture Room 3", type: "class" }
         ];
+        // Keep a local activity trail so dashboard updates reflect real actions in this browser.
+        let activityLog = [];
+        try { activityLog = JSON.parse(localStorage.getItem("alexPressActivity") || "[]"); if (!Array.isArray(activityLog)) activityLog = [] } catch (error) { activityLog = [] }
+        function recordActivity(title, description) { activityLog.unshift({ title, description, at: new Date().toISOString() }); activityLog = activityLog.slice(0, 12); localStorage.setItem("alexPressActivity", JSON.stringify(activityLog)); }
+        function escapeHTML(value) { return String(value ?? "").replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch])) }
+        function refreshIntegratedViews() {
+            if (typeof renderAssignments === "function") renderAssignments();
+            if (typeof renderDashboard === "function") renderDashboard();
+            if (typeof renderSchedule === "function") { renderSchedule() } else if (typeof renderCalendar === "function") { renderCalendar(); renderDailyEvents(); renderUpcomingEvents(); updateScheduleStats() }
+        }
+        // Assignment deadlines are mirrored into the calendar and de-duplicated by assignment ID.
+        function syncAssignmentDeadlines() {
+            // Remove only system-generated assignment deadline entries; keep personal deadlines untouched.
+            scheduleEvents.splice(0, scheduleEvents.length, ...scheduleEvents.filter(e => !e.sourceAssignmentId));
+            assignments.filter(a => a.status !== "submitted").forEach(a => scheduleEvents.push({ id: "assignment-deadline-" + a.id, date: a.due, title: a.name + " · Submission deadline", time: "23:59", location: "Online submission", type: "deadline", sourceAssignmentId: a.id }));
+            localStorage.setItem("alexPressSchedule", JSON.stringify(scheduleEvents));
+        }
+        try { const savedSchedule = JSON.parse(localStorage.getItem("alexPressSchedule") || "null"); if (Array.isArray(savedSchedule)) { scheduleEvents.splice(0, scheduleEvents.length, ...savedSchedule) } } catch (error) { }
+        function updateOverdueStatuses() { const todayString = dateKey(new Date()); let changed = false; assignments.forEach(a => { if (a.status !== "submitted" && a.due < todayString && a.status !== "overdue") { a.status = "overdue"; changed = true } }); if (changed) localStorage.setItem("alexPressAssignments", JSON.stringify(assignments)) }
+
         const courseGrades = [
             { name: "Web Development", code: "WDV101", average: 78 },
             { name: "Database Management", code: "DBS201", average: 72 },
@@ -5317,56 +7448,93 @@
            DASHBOARD
         ========================= */
         function renderDashboard() {
-            const now = new Date();
+            const now = new Date(), todayKey = dateKey(now);
             document.getElementById("dashboardDay").textContent = now.toLocaleDateString("en-ZA", { weekday: "long" });
             document.getElementById("dashboardDate").textContent = now.toLocaleDateString("en-ZA", { day: "numeric", month: "long", year: "numeric" });
-            const completed = courses.filter(c => c.status === "completed").length;
+            const completed = courses.filter(c => courseProgress(c) === 100).length;
             const pending = assignments.filter(a => a.status === "pending" || a.status === "overdue").length;
+            const overdue = assignments.filter(a => a.status === "overdue").length;
             const avg = courseGrades.length ? courseGrades.reduce((sum, c) => sum + c.average, 0) / courseGrades.length : 0;
             document.getElementById("dashEnrolled").textContent = courses.length;
             document.getElementById("dashCompleted").textContent = completed;
             document.getElementById("dashPending").textContent = pending;
             document.getElementById("dashAverage").textContent = Math.round(avg) + "%";
             document.getElementById("welcomeCourseCount").textContent = courses.length;
-
-            document.getElementById("dashboardCourses").innerHTML = courses.slice(0, 4).map(c => `<div class="dashboard-course-item"><div class="dashboard-course-top"><div class="dashboard-course-info"><h4>${c.name}</h4><p>${c.code}</p></div><span class="dashboard-course-percent">${c.progress}%</span></div><div class="progress-track"><div class="progress-fill" style="width:${c.progress}%"></div></div><div class="dashboard-course-footer"><span>${c.status === "completed" ? "Completed" : "In progress"}</span><span>${c.progress}% complete</span></div></div>`).join("") || '<div class="empty-state">No courses are currently listed.</div>';
-
-            const todayKey = dateKey(new Date());
-            const upcomingAssignments = assignments.filter(a => a.status !== "submitted").sort((a, b) => a.due.localeCompare(b.due)).slice(0, 4);
-            document.getElementById("dashboardAssignments").innerHTML = upcomingAssignments.map(a => `<div class="dashboard-assignment-item"><div class="dashboard-assignment-info"><h4>${a.name}</h4><p>${a.course}</p></div><div class="dashboard-assignment-meta"><span class="dashboard-deadline">Due ${formatDateText(a.due)}</span><span class="dashboard-status ${a.status}">${a.status}</span></div></div>`).join("") || '<div class="empty-state">No outstanding assignments.</div>';
-
+            const welcome = document.querySelector(".welcome-text h2"); if (welcome) welcome.textContent = "Welcome back, " + (profile?.fullName?.split(" ")[0] || "Student") + ".";
+            document.getElementById("dashboardCourses").innerHTML = courses.slice(0, 4).map(c => { const progress = courseProgress(c); return `<div class="dashboard-course-item"><div class="dashboard-course-info"><h4>${escapeHTML(c.name)}</h4><p>${escapeHTML(c.code)}</p></div><span class="dashboard-course-percent">${progress}%</span><div class="progress-track"><div class="progress-fill" style="width:${Math.max(0, Math.min(100, progress))}%"></div></div><div class="dashboard-course-footer"><span>${progress === 100 ? "Completed" : "In progress"}</span><span>${progress}% complete</span></div></div>` }).join("") || '<div class="empty-state">No courses are currently listed.</div>';
+            const outstanding = assignments.filter(a => a.status !== "submitted").sort((a, b) => a.due.localeCompare(b.due)).slice(0, 4);
+            document.getElementById("dashboardAssignments").innerHTML = outstanding.map(a => `<div class="dashboard-assignment-item"><div class="dashboard-assignment-info"><h4>${escapeHTML(a.name)}</h4><p>${escapeHTML(a.course)}</p></div><div class="dashboard-assignment-meta"><span class="dashboard-deadline">Due ${formatDateText(a.due)}</span><span class="dashboard-status ${a.status}">${a.status}</span></div></div>`).join("") || '<div class="empty-state">No outstanding assignments.</div>';
             const futureEvents = scheduleEvents.filter(e => e.date >= todayKey).sort((a, b) => a.date.localeCompare(b.date)).slice(0, 4);
-            document.getElementById("dashboardEvents").innerHTML = futureEvents.map(e => { const d = new Date(e.date + "T00:00:00"); return `<div class="dashboard-event-item"><div class="dashboard-event-date"><strong>${d.getDate()}</strong><span>${d.toLocaleDateString("en-ZA", { month: "short" })}</span></div><div class="dashboard-event-info"><h4>${e.title}</h4><p>${e.time} · ${e.location}</p><span class="dashboard-event-type">${e.type}</span></div></div>` }).join("") || '<div class="empty-state">No upcoming activities.</div>';
-
-            const activities = [{ title: "Course progress", description: "Your current learning progress is available." }, { title: "Assignment overview", description: `${pending} assignment(s) still require attention.` }, { title: "Academic performance", description: `Your current average is ${Math.round(avg)}%.` }, { title: "Course completion", description: `${completed} course(s) completed.` }];
-            document.getElementById("dashboardActivity").innerHTML = activities.map(a => `<div class="dashboard-activity-item"><span class="activity-marker"></span><div class="dashboard-activity-info"><h4>${a.title}</h4><p>${a.description}</p></div></div>`).join("");
+            document.getElementById("dashboardEvents").innerHTML = futureEvents.map(e => { const d = new Date(e.date + "T00:00:00"); return `<div class="dashboard-event-item"><div class="dashboard-event-date"><strong>${d.getDate()}</strong><span>${d.toLocaleDateString("en-ZA", { month: "short" })}</span></div><div class="dashboard-event-info"><h4>${escapeHTML(e.title)}</h4><p>${escapeHTML(e.time)} · ${escapeHTML(e.location)}</p><span class="dashboard-event-type">${escapeHTML(e.type)}</span></div></div>` }).join("") || '<div class="empty-state">No upcoming activities.</div>';
+            const activityItems = activityLog.slice(0, 5);
+            document.getElementById("dashboardActivity").innerHTML = activityItems.length ? activityItems.map(a => `<div class="dashboard-activity-item"><span class="activity-marker"></span><div class="dashboard-activity-info"><h4>${escapeHTML(a.title)}</h4><p>${escapeHTML(a.description)} · ${new Date(a.at).toLocaleString("en-ZA", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}</p></div></div>`).join("") : '<div class="empty-state">Your completed actions and updates will appear here.</div>';
+            const dueSoon = assignments.filter(a => a.status !== "submitted" && a.due >= todayKey && Math.ceil((new Date(a.due + "T23:59:00") - now) / 86400000) <= 7);
+            document.getElementById("alertDueCount").textContent = dueSoon.length;
+            document.getElementById("alertDueText").textContent = dueSoon.length ? dueSoon.length + " assignment(s) due within the next 7 days." : "No assignment deadlines in the next 7 days.";
+            document.getElementById("alertOverdueCount").textContent = overdue;
+            document.getElementById("alertOverdueText").textContent = overdue ? "Review overdue work and contact your lecturer if needed." : "You have no overdue assignments.";
+            document.getElementById("alertActivityCount").textContent = activityLog.length;
+            document.getElementById("alertActivityText").textContent = activityLog.length ? "Your recent actions are recorded on this device." : "Actions you take will appear here.";
         }
         function formatDateText(value) { return new Date(value + "T00:00:00").toLocaleDateString("en-ZA", { day: "numeric", month: "short", year: "numeric" }) }
 
         /* =========================
            MY COURSES
         ========================= */
-        function renderCourses() {
-            const search = document.getElementById("courseSearch").value.toLowerCase();
-            const filter = document.getElementById("courseFilter").value;
-            const sort = document.getElementById("courseSort").value;
-            let rows = courses.filter(c => (c.name + " " + c.code).toLowerCase().includes(search) && (filter === "all" || c.status === filter));
-            rows.sort((a, b) => sort === "progress" ? b.progress - a.progress : a.name.localeCompare(b.name));
-            document.getElementById("courseGrid").innerHTML = rows.map(c => `<div class="panel course-card"><h3>${c.name}</h3><p>${c.code}</p><div class="row-between"><span>${c.status === "completed" ? "Completed" : "In progress"}</span><strong>${c.progress}%</strong></div><div class="progress-track"><div class="progress-fill" style="width:${c.progress}%"></div></div><button class="btn-primary view-course" data-id="${c.id}" style="margin-top:16px">View Course</button></div>`).join("") || '<div class="empty-state">No courses match your search.</div>';
+        const courseLearningState = (() => { try { return JSON.parse(localStorage.getItem("alexPressCourseLearning") || "{}") } catch (error) { return {} } })();
+        let activeCourseId = null;
+        const courseDescriptions = { WDV101: "Build practical skills in website structure, styling, JavaScript and responsive design.", DBS201: "Understand how to model, organise, query and maintain relational databases.", PMT301: "Explore the tools and methods used to plan, deliver and evaluate projects." };
+        const courseResources = {
+            WDV101: [{ type: "PDF", title: "HTML & Semantic Structure Notes", description: "A concise guide to page structure, semantic elements and accessible markup." }, { type: "SLIDES", title: "CSS Layout and Responsive Design", description: "Key concepts for Flexbox, Grid, breakpoints and mobile-first layouts." }, { type: "GUIDE", title: "JavaScript Fundamentals", description: "Variables, functions, events and form validation overview." }],
+            DBS201: [{ type: "PDF", title: "Database Concepts Study Notes", description: "Tables, keys, relationships and relational database principles." }, { type: "GUIDE", title: "ERD Design Reference", description: "A study reference for entities, attributes, cardinality and relationships." }, { type: "SQL", title: "SQL Query Practice Sheet", description: "Examples of SELECT, INSERT, UPDATE, DELETE and joins." }],
+            PMT301: [{ type: "PDF", title: "Project Planning Notes", description: "Scope, objectives, deliverables and project planning fundamentals." }, { type: "GUIDE", title: "Scheduling and Risk Guide", description: "An overview of timelines, dependencies and risk responses." }, { type: "SHEET", title: "Project Review Checklist", description: "A practical checklist for monitoring and evaluating a project." }]
+        };
+        const courseQuizzes = {
+            WDV101: [{ q: "Which HTML element represents the main content of a page?", o: ["<header>", "<main>", "<footer>"], a: 1 }, { q: "What does CSS primarily control?", o: ["Page presentation and layout", "Database storage", "Server authentication"], a: 0 }, { q: "Which JavaScript event commonly handles a button click?", o: ["submit", "load", "click"], a: 2 }],
+            DBS201: [{ q: "What is a primary key used for?", o: ["Uniquely identifying a record", "Styling a table", "Encrypting a database"], a: 0 }, { q: "What does SQL stand for?", o: ["Structured Query Language", "Simple Question List", "System Queue Logic"], a: 0 }, { q: "What does a foreign key help establish?", o: ["A page layout", "A relationship between tables", "A file download"], a: 1 }],
+            PMT301: [{ q: "What does project scope describe?", o: ["Project boundaries and deliverables", "Only the project budget", "The staff login page"], a: 0 }, { q: "Why is risk planning important?", o: ["To remove every possible risk", "To identify and prepare for uncertainty", "To avoid project scheduling"], a: 1 }, { q: "What is a milestone?", o: ["A significant project point or achievement", "A daily password", "A database column"], a: 0 }]
+        };
+        function courseProgress(course) {
+            const lessons = course.modules.length * 3; const done = (courseLearningState[course.code] || []).length;
+            return course.status === "completed" ? 100 : Math.min(100, Math.round(done / lessons * 100));
         }
-        document.getElementById("courseSearch").addEventListener("input", renderCourses);
-        document.getElementById("courseFilter").addEventListener("change", renderCourses);
-        document.getElementById("courseSort").addEventListener("change", renderCourses);
-        document.getElementById("courseGrid").addEventListener("click", e => {
-            const btn = e.target.closest(".view-course"); if (!btn) return;
-            const c = courses.find(x => x.id === Number(btn.dataset.id)); if (!c) return;
-            document.getElementById("courseDetailTitle").textContent = c.name;
-            document.getElementById("courseDetailCode").textContent = c.code + " · " + c.progress + "% complete";
-            document.getElementById("courseModules").innerHTML = c.modules.map(m => `<li>${m}</li>`).join("");
-            document.getElementById("courseDetail").classList.add("show");
-            document.getElementById("courseDetail").scrollIntoView({ behavior: "smooth", block: "nearest" });
-        });
+        function renderCourses() {
+            const search = document.getElementById("courseSearch").value.trim().toLowerCase();
+            const filter = document.getElementById("courseFilter").value; const sort = document.getElementById("courseSort").value;
+            let rows = courses.map(c => ({ ...c, displayProgress: courseProgress(c) })).filter(c => (c.name + " " + c.code).toLowerCase().includes(search) && (filter === "all" || (filter === "completed" ? c.displayProgress === 100 : c.displayProgress < 100)));
+            rows.sort((a, b) => sort === "progress" ? b.displayProgress - a.displayProgress : sort === "recent" ? b.id - a.id : a.name.localeCompare(b.name));
+            document.getElementById("courseGrid").innerHTML = rows.map(c => `<article class="panel course-card"><div class="course-card-body"><span class="course-card-code">${c.code}</span><h3>${c.name}</h3><p class="course-card-description">${courseDescriptions[c.code] || "Explore course modules, learning resources and assessments."}</p></div><div class="course-card-footer"><span>${c.displayProgress === 100 ? "Completed" : "In progress"}</span><span class="course-progress-label">${c.displayProgress}%</span></div><div class="progress-track"><div class="progress-fill" style="width:${c.displayProgress}%"></div></div><button class="btn-primary course-card-action view-course" data-id="${c.id}" type="button">Open course workspace</button></article>`).join("") || '<div class="empty-state">No courses match your search or filter.</div>';
+            const active = courses.filter(c => courseProgress(c) < 100).length, completed = courses.length - active, avg = courses.length ? Math.round(courses.reduce((n, c) => n + courseProgress(c), 0) / courses.length) : 0;
+            document.getElementById("courseCountLabel").textContent = `${courses.length} enrolled course${courses.length === 1 ? "" : "s"}`;
+            document.getElementById("courseOverviewTotal").textContent = courses.length; document.getElementById("courseOverviewActive").textContent = active; document.getElementById("courseOverviewCompleted").textContent = completed; document.getElementById("courseOverviewProgress").textContent = avg + "%";
+        }
+        function selectCourseTab(tab) {
+            document.querySelectorAll(".course-tab").forEach(b => b.classList.toggle("active", b.dataset.courseTab === tab));
+            ["overview", "modules", "resources", "assessments"].forEach(name => document.getElementById("courseTab" + name[0].toUpperCase() + name.slice(1)).classList.toggle("active", name === tab));
+        }
+        function openCourseWorkspace(course) {
+            activeCourseId = course.id; const progress = courseProgress(course); const done = (courseLearningState[course.code] || []).length;
+            document.getElementById("courseDetailTitle").textContent = course.name; document.getElementById("courseDetailCode").textContent = course.code + " · " + course.modules.length + " modules";
+            document.getElementById("courseDetailProgressText").textContent = progress + "%"; document.getElementById("courseDetailProgressBar").style.width = progress + "%";
+            const related = assignments.filter(a => a.course === course.code);
+            document.getElementById("courseTabOverview").innerHTML = `<div class="course-overview-grid"><div class="course-info-box"><h3>About this course</h3><p>${courseDescriptions[course.code] || "Explore the course content and activities."}</p><div class="course-quick-list"><div class="course-quick-item"><span>Course code</span><strong>${course.code}</strong></div><div class="course-quick-item"><span>Modules</span><strong>${course.modules.length}</strong></div><div class="course-quick-item"><span>Lessons completed</span><strong>${done} of ${course.modules.length * 3}</strong></div></div></div><div class="course-info-box"><h3>Your next steps</h3><p>Continue with the next lesson, review the study resources and check assessment deadlines.</p><div class="course-quick-list"><div class="course-quick-item"><span>Completion</span><strong>${progress}%</strong></div><div class="course-quick-item"><span>Assessments</span><strong>${related.length}</strong></div><div class="course-quick-item"><span>Learning status</span><strong>${progress === 100 ? "Completed" : "Active"}</strong></div></div></div></div>`;
+            document.getElementById("courseTabModules").innerHTML = `<div class="module-stack">${course.modules.map((m, i) => { const lessons = ["Introduction and key concepts", "Guided learning activity", "Knowledge check and practice"]; return `<section class="module-card"><div class="module-card-head"><h3>Module ${i + 1}: ${m}</h3><span>3 lessons</span></div><ul class="lesson-list">${lessons.map((lesson, j) => { const key = `${i}-${j}`, isDone = (courseLearningState[course.code] || []).includes(key); return `<li class="lesson-row"><div><strong>${lesson}</strong><small>${m} · Lesson ${j + 1}</small></div><button type="button" class="lesson-complete ${isDone ? "done" : ""}" data-lesson="${key}" data-course="${course.code}">${isDone ? "Completed ✓" : "Mark complete"}</button></li>` }).join("")}</ul></section>` }).join("")}</div>`;
+            const resources = courseResources[course.code] || [];
+            document.getElementById("courseTabResources").innerHTML = resources.length ? `<div class="resource-grid">${resources.map((r, i) => `<article class="resource-card"><div class="resource-type">${r.type}</div><div><h4>${r.title}</h4><p>${r.description}</p><button class="btn-secondary download-course-resource" data-resource="${i}" data-course="${course.code}" type="button">Download study outline</button></div></article>`).join("")}</div><p class="resource-disclaimer">These are prototype study-outline downloads generated by the dashboard. Replace them with lecturer-approved course files when available.</p>` : '<div class="empty-state">No learning resources have been added for this course yet.</div>';
+            document.getElementById("courseTabAssessments").innerHTML = `<div class="course-assessment-list">${related.map(a => `<div class="course-assessment"><div><h4>${a.name}</h4><p>Due ${formatDateText(a.due)} · ${a.instructions}</p></div><span class="badge ${a.status}">${a.status}</span></div>`).join("") || '<div class="empty-state">No assessments are currently listed for this course.</div>'}</div><div class="course-quiz-box"><h3>Course knowledge check</h3><p>Try a short practice quiz to review key ideas. Your result is shown immediately and is stored only in this browser session.</p><button class="btn-primary" type="button" id="startCourseQuiz">Start practice quiz</button><span id="courseQuizResult" class="course-quiz-result"></span></div>`;
+            document.getElementById("courseDetail").classList.add("show"); selectCourseTab("overview"); document.getElementById("courseDetail").scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+        document.getElementById("courseSearch").addEventListener("input", renderCourses); document.getElementById("courseFilter").addEventListener("change", renderCourses); document.getElementById("courseSort").addEventListener("change", renderCourses);
+        document.getElementById("courseGrid").addEventListener("click", e => { const btn = e.target.closest(".view-course"); if (!btn) return; const course = courses.find(c => c.id === Number(btn.dataset.id)); if (course) openCourseWorkspace(course) });
         document.getElementById("closeCourseDetail").addEventListener("click", () => document.getElementById("courseDetail").classList.remove("show"));
+        document.querySelectorAll(".course-tab").forEach(btn => btn.addEventListener("click", () => selectCourseTab(btn.dataset.courseTab)));
+        document.getElementById("courseTabModules").addEventListener("click", e => { const btn = e.target.closest(".lesson-complete"); if (!btn) return; const code = btn.dataset.course, key = btn.dataset.lesson; courseLearningState[code] = courseLearningState[code] || []; if (!courseLearningState[code].includes(key)) courseLearningState[code].push(key); localStorage.setItem("alexPressCourseLearning", JSON.stringify(courseLearningState)); const course = courses.find(c => c.code === code); if (course) { recordActivity("Lesson completed", course.name + " · " + key); openCourseWorkspace(course); selectCourseTab("modules"); renderCourses(); renderDashboard(); showToast("Lesson progress saved on this device.") } });
+        document.getElementById("courseTabResources").addEventListener("click", e => { const btn = e.target.closest(".download-course-resource"); if (!btn) return; const r = courseResources[btn.dataset.course][Number(btn.dataset.resource)], course = courses.find(c => c.code === btn.dataset.course); const body = `${course.name} (${course.code})\n${r.title}\n\n${r.description}\n\nStudy outline\n1. Review the topic definitions and key concepts.\n2. Write down important terms and examples from your class notes.\n3. Practise the related activities and questions.\n4. Review the topic before attempting an assessment.\n\nNote: This is a generated study outline, not an official lecturer document.`; const blob = new Blob([body], { type: "text/plain;charset=utf-8" }), url = URL.createObjectURL(blob), a = document.createElement("a"); a.href = url; a.download = btn.dataset.course + "_" + r.title.toLowerCase().replace(/[^a-z0-9]+/g, "-") + ".txt"; a.click(); URL.revokeObjectURL(url); showToast("Study outline downloaded.") });
+        document.getElementById("courseTabAssessments").addEventListener("click", e => { if (e.target.id !== "startCourseQuiz") return; startCoursePracticeQuiz() });
+        function startCoursePracticeQuiz() {
+            const course = courses.find(c => c.id === activeCourseId); if (!course) return; const questions = courseQuizzes[course.code] || []; if (!questions.length) return;
+            const modal = document.getElementById("courseQuizModal"); modal.dataset.course = course.code; modal.innerHTML = `<div class="course-quiz-dialog" role="dialog" aria-modal="true" aria-labelledby="courseQuizTitle"><h2 id="courseQuizTitle">${course.name} · Practice quiz</h2><p>Choose one answer for each question, then submit to see your score.</p><form id="courseQuizForm">${questions.map((q, i) => `<div class="quiz-question"><h4>${i + 1}. ${q.q}</h4>${q.o.map((option, j) => `<label class="quiz-option"><input type="radio" name="quiz${i}" value="${j}" required>${option.replace(/</g, "&lt;").replace(/>/g, "&gt;")}</label>`).join("")}</div>`).join("")}<div class="quiz-modal-actions"><button class="btn-secondary" type="button" id="cancelCourseQuiz">Cancel</button><button class="btn-primary" type="submit">Submit answers</button></div></form></div>`; modal.classList.add("show"); modal.querySelector("#cancelCourseQuiz").addEventListener("click", () => modal.classList.remove("show")); modal.querySelector("#courseQuizForm").addEventListener("submit", e => { e.preventDefault(); const data = new FormData(e.target); const score = questions.reduce((n, q, i) => n + (Number(data.get("quiz" + i)) === q.a ? 1 : 0), 0); modal.classList.remove("show"); document.getElementById("courseQuizResult").textContent = `Latest practice result: ${score}/${questions.length} (${Math.round(score / questions.length * 100)}%).`; showToast(`Practice quiz completed: ${score}/${questions.length}.`) })
+        }
 
         /* =========================
            ASSIGNMENTS
@@ -5390,8 +7558,9 @@
             document.getElementById("assignmentDetailTitle").textContent = selectedAssignment.name;
             document.getElementById("assignmentDetailInfo").textContent = "Course: " + selectedAssignment.course + " | Due: " + formatDateText(selectedAssignment.due);
             document.getElementById("assignmentInstructions").textContent = selectedAssignment.instructions;
-            document.getElementById("assignmentStatusInfo").textContent = "Current status: " + selectedAssignment.status;
+            document.getElementById("assignmentStatusInfo").textContent = "Current status: " + selectedAssignment.status + (selectedAssignment.submittedAt ? " · Submitted " + new Date(selectedAssignment.submittedAt).toLocaleString("en-ZA") : "");
             document.getElementById("submissionMessage").textContent = "";
+            const history = document.getElementById("submissionHistory"); history.innerHTML = selectedAssignment.submission ? `<h4>Latest local submission record</h4><p><strong>File:</strong> ${escapeHTML(selectedAssignment.submission.fileName)}</p><p><strong>Size:</strong> ${(selectedAssignment.submission.size / 1024 / 1024).toFixed(2)} MB</p><p><strong>Submitted:</strong> ${new Date(selectedAssignment.submittedAt).toLocaleString("en-ZA")}</p><p><strong>Comment:</strong> ${escapeHTML(selectedAssignment.submission.comment || "No comment added.")}</p><p class="status-note">This is a record stored in this browser. The file itself has not been uploaded to a lecturer or server.</p>` : '<h4>Submission history</h4><p>No submission recorded on this device.</p>';
             document.getElementById("assignmentDetail").classList.add("show");
         });
         document.getElementById("closeAssignmentDetail").addEventListener("click", () => document.getElementById("assignmentDetail").classList.remove("show"));
@@ -5401,76 +7570,74 @@
             const allowed = ["pdf", "doc", "docx", "zip"]; const ext = file.name.split(".").pop().toLowerCase();
             if (!allowed.includes(ext)) { msg.textContent = "File type not supported."; return }
             if (file.size > 10 * 1024 * 1024) { msg.textContent = "File must be 10MB or smaller."; return }
-            msg.textContent = "File checks passed. This demo does not upload or submit files to a server.";
+            selectedAssignment.status = "submitted"; selectedAssignment.submittedAt = new Date().toISOString(); selectedAssignment.submission = { fileName: file.name, size: file.size, comment: document.getElementById("submissionComment").value.trim() };
+            localStorage.setItem("alexPressAssignments", JSON.stringify(assignments));
+            recordActivity("Assignment marked as submitted", selectedAssignment.name + " · " + selectedAssignment.course);
+            msg.textContent = "Submission recorded locally. The selected file was validated, but it was not uploaded to a server.";
+            document.getElementById("assignmentStatusInfo").textContent = "Current status: submitted · " + new Date(selectedAssignment.submittedAt).toLocaleString("en-ZA");
+            document.getElementById("submissionHistory").innerHTML = `<h4>Latest local submission record</h4><p><strong>File:</strong> ${escapeHTML(file.name)}</p><p><strong>Size:</strong> ${(file.size / 1024 / 1024).toFixed(2)} MB</p><p><strong>Submitted:</strong> ${new Date(selectedAssignment.submittedAt).toLocaleString("en-ZA")}</p><p><strong>Comment:</strong> ${escapeHTML(selectedAssignment.submission.comment || "No comment added.")}</p><p class="status-note">The file itself has not been uploaded to a lecturer or server.</p>`;
+            syncAssignmentDeadlines(); refreshIntegratedViews(); showToast("Submission status saved on this device. No server upload occurred.", "info");
         });
 
         /* =========================
-           MY SCHEDULE
+           MY SCHEDULE — FULL LOCAL WORKSPACE
         ========================= */
         const calendarDays = document.getElementById("calendarDays");
         const today = new Date();
         let currentMonth = new Date(today.getFullYear(), today.getMonth(), 1);
         let selectedDate = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+        let editingScheduleId = null;
         function dateKey(d) { return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}` }
-        function eventsOn(d) { return scheduleEvents.filter(e => e.date === dateKey(d)) }
+        function parseDateKey(value) { const [y, m, d] = String(value).split("-").map(Number); return new Date(y, m - 1, d) }
+        function eventMatchesFilters(e) { const type = document.getElementById("scheduleTypeFilter").value; const q = document.getElementById("scheduleSearch").value.trim().toLowerCase(); return (type === "all" || e.type === type) && (!q || [e.title, e.location, e.notes, e.type].join(" ").toLowerCase().includes(q)) }
+        function eventsOn(d) { return scheduleEvents.filter(e => e.date === dateKey(d) && eventMatchesFilters(e)).sort((a, b) => (a.time || "23:59").localeCompare(b.time || "23:59")) }
+        function eventTypeLabel(type) { return ({ class: "Class", deadline: "Deadline", test: "Test / assessment", study: "Study session", event: "Other event" })[type] || "Activity" }
         function renderCalendar() {
-            calendarDays.innerHTML = "";
-            document.getElementById("calendarMonth").textContent = currentMonth.toLocaleDateString("en-ZA", { month: "long", year: "numeric" });
-            const offset = (new Date(currentMonth.getFullYear(), currentMonth.getMonth(), 1).getDay() + 6) % 7;
-            const start = new Date(currentMonth.getFullYear(), currentMonth.getMonth(), 1 - offset);
-            for (let i = 0; i < 42; i++) {
-                const d = new Date(start); d.setDate(start.getDate() + i); const key = dateKey(d);
-                const b = document.createElement("button"); b.className = "calendar-day";
-                if (d.getMonth() !== currentMonth.getMonth()) b.classList.add("other-month");
-                if (key === dateKey(today)) b.classList.add("today");
-                if (key === dateKey(selectedDate)) b.classList.add("selected");
-                b.innerHTML = `<span>${d.getDate()}</span><span class="event-dots"></span>`;
-                [...new Set(eventsOn(d).map(e => e.type))].forEach(type => { const dot = document.createElement("i"); dot.className = type + "-dot"; b.querySelector(".event-dots").append(dot) });
-                b.addEventListener("click", () => { selectedDate = new Date(d); currentMonth = new Date(d.getFullYear(), d.getMonth(), 1); renderCalendar(); renderDailyEvents() });
-                calendarDays.append(b);
+            const view = document.getElementById("calendarView").value; calendarDays.className = "calendar-days calendar-view-" + view; calendarDays.innerHTML = "";
+            const heading = document.getElementById("calendarMonth");
+            if (view === "month") {
+                heading.textContent = currentMonth.toLocaleDateString("en-ZA", { month: "long", year: "numeric" });
+                const offset = (new Date(currentMonth.getFullYear(), currentMonth.getMonth(), 1).getDay() + 6) % 7; const start = new Date(currentMonth.getFullYear(), currentMonth.getMonth(), 1 - offset);
+                for (let i = 0; i < 42; i++) { const d = new Date(start); d.setDate(start.getDate() + i); const key = dateKey(d); const dayEvents = eventsOn(d); const b = document.createElement("button"); b.type = "button"; b.className = "calendar-day"; if (d.getMonth() !== currentMonth.getMonth()) b.classList.add("other-month"); if (key === dateKey(today)) b.classList.add("today"); if (key === dateKey(selectedDate)) b.classList.add("selected"); b.setAttribute("aria-label", `${d.toDateString()}, ${dayEvents.length} activities`); b.innerHTML = `<span class="calendar-day-number">${d.getDate()}</span><span class="event-dots"></span><span class="calendar-event-count">${dayEvents.length ? dayEvents.length + " item" + (dayEvents.length === 1 ? "" : "s") : ""}</span>`;[...new Set(dayEvents.map(e => e.type))].forEach(type => { const dot = document.createElement("i"); dot.className = type + "-dot"; b.querySelector(".event-dots").append(dot) }); b.addEventListener("click", () => { selectedDate = new Date(d); currentMonth = new Date(d.getFullYear(), d.getMonth(), 1); renderSchedule() }); calendarDays.append(b) }
+            } else {
+                let start; if (view === "day") start = new Date(selectedDate); else { start = new Date(selectedDate); start.setDate(start.getDate() - ((start.getDay() + 6) % 7)) }
+                const count = view === "day" ? 1 : 7; const end = new Date(start); end.setDate(end.getDate() + count - 1); heading.textContent = count === 1 ? start.toLocaleDateString("en-ZA", { weekday: "long", day: "numeric", month: "long", year: "numeric" }) : `${start.toLocaleDateString("en-ZA", { day: "numeric", month: "short" })} – ${end.toLocaleDateString("en-ZA", { day: "numeric", month: "short", year: "numeric" })}`;
+                for (let i = 0; i < count; i++) { const d = new Date(start); d.setDate(start.getDate() + i); const key = dateKey(d); const dayEvents = eventsOn(d); const col = document.createElement("div"); col.className = "schedule-view-day" + (key === dateKey(selectedDate) ? " is-selected" : ""); col.innerHTML = `<button type="button" class="schedule-view-date"><strong>${d.toLocaleDateString("en-ZA", { weekday: "short" })}</strong><span>${d.getDate()}</span></button><div class="schedule-view-events">${dayEvents.map(e => `<button type="button" class="schedule-mini-event ${escapeHTML(e.type)}-event" data-event-id="${escapeHTML(e.id || "")}"><strong>${escapeHTML(e.time || "All day")}</strong><span>${escapeHTML(e.title)}</span></button>`).join("") || '<p class="schedule-empty-mini">No activities</p>'}</div>`; col.querySelector(".schedule-view-date").addEventListener("click", () => { selectedDate = new Date(d); renderSchedule() }); col.querySelectorAll("[data-event-id]").forEach(btn => btn.addEventListener("click", () => editScheduleEvent(btn.dataset.eventId))); calendarDays.append(col) }
             }
         }
         function renderDailyEvents() {
-            document.getElementById("selectedDate").textContent = selectedDate.toLocaleDateString("en-ZA", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
-            const events = eventsOn(selectedDate); const box = document.getElementById("dailyEvents");
-            box.innerHTML = events.length ? events.map(e => `<div class="daily-event"><div class="event-time">${e.time}</div><div class="event-details"><h4>${e.title}</h4><p>${e.location}</p><span class="event-type">${e.type}</span></div></div>`).join("") : '<div class="no-events">No activities scheduled for this date.</div>';
+            const label = document.getElementById("selectedDate"); label.textContent = selectedDate.toLocaleDateString("en-ZA", { weekday: "long", day: "numeric", month: "long", year: "numeric" }); const events = eventsOn(selectedDate); document.getElementById("selectedDayCount").textContent = events.length + " activit" + (events.length === 1 ? "y" : "ies"); const box = document.getElementById("dailyEvents");
+            box.innerHTML = events.length ? events.map(e => `<article class="daily-event"><div class="event-time">${escapeHTML(e.time || "All day")}${e.endTime ? " – " + escapeHTML(e.endTime) : ""}</div><div class="event-details"><div class="event-detail-title"><h4>${escapeHTML(e.title)}</h4><span class="event-type ${escapeHTML(e.type)}">${eventTypeLabel(e.type)}</span></div><p>${escapeHTML(e.location || "Location not specified")}</p>${e.notes ? `<p class="event-notes">${escapeHTML(e.notes)}</p>` : ""}<div class="event-actions"><button type="button" class="text-button" data-edit-event="${escapeHTML(e.id || "")}">Edit</button><button type="button" class="text-button danger-text" data-delete-event="${escapeHTML(e.id || "")}">Delete</button></div></div></article>`).join("") : '<div class="no-events">No activities match this date and your current filters.</div>';
+            box.querySelectorAll("[data-edit-event]").forEach(b => b.addEventListener("click", () => editScheduleEvent(b.dataset.editEvent))); box.querySelectorAll("[data-delete-event]").forEach(b => b.addEventListener("click", () => deleteScheduleEvent(b.dataset.deleteEvent)));
         }
-        function renderUpcomingEvents() {
-            const future = scheduleEvents.filter(e => e.date >= dateKey(today)).sort((a, b) => a.date.localeCompare(b.date)).slice(0, 5);
-            document.getElementById("upcomingScheduleList").innerHTML = future.map(e => { const d = new Date(e.date + "T00:00:00"); return `<div class="upcoming-item"><div class="upcoming-date"><strong>${d.getDate()}</strong><span>${d.toLocaleDateString("en-ZA", { month: "short" })}</span></div><div class="upcoming-info"><h4>${e.title}</h4><p>${e.time} · ${e.location}</p></div></div>` }).join("") || '<div class="empty-state">No upcoming activities.</div>';
-        }
-        document.getElementById("previousMonth").addEventListener("click", () => { currentMonth.setMonth(currentMonth.getMonth() - 1); renderCalendar() });
-        document.getElementById("nextMonth").addEventListener("click", () => { currentMonth.setMonth(currentMonth.getMonth() + 1); renderCalendar() });
-        document.getElementById("todayButton").addEventListener("click", () => { selectedDate = new Date(); currentMonth = new Date(selectedDate.getFullYear(), selectedDate.getMonth(), 1); renderCalendar(); renderDailyEvents() });
-        function updateScheduleStats() {
-            const future = scheduleEvents.filter(e => e.date >= dateKey(today));
-            document.getElementById("classesToday").textContent = eventsOn(today).filter(e => e.type === "class").length;
-            document.getElementById("upcomingEvents").textContent = future.length;
-            document.getElementById("upcomingDeadlines").textContent = future.filter(e => e.type === "deadline").length;
-        }
-
+        function renderUpcomingEvents() { const future = scheduleEvents.filter(e => e.date >= dateKey(today) && eventMatchesFilters(e)).sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time)).slice(0, 8); const box = document.getElementById("upcomingScheduleList"); box.innerHTML = future.map(e => { const d = parseDateKey(e.date); return `<div class="upcoming-item"><div class="upcoming-date"><strong>${d.getDate()}</strong><span>${d.toLocaleDateString("en-ZA", { month: "short" })}</span></div><div class="upcoming-info"><h4>${escapeHTML(e.title)}</h4><p>${escapeHTML(e.time || "All day")}${e.endTime ? " – " + escapeHTML(e.endTime) : ""} · ${escapeHTML(e.location || "Location not specified")}</p><span class="event-type ${escapeHTML(e.type)}">${eventTypeLabel(e.type)}</span></div><button class="text-button" type="button" data-upcoming-edit="${escapeHTML(e.id || "")}">View</button></div>` }).join("") || '<div class="empty-state">No upcoming activities match your filters.</div>'; box.querySelectorAll("[data-upcoming-edit]").forEach(b => b.addEventListener("click", () => { const e = scheduleEvents.find(x => String(x.id) === b.dataset.upcomingEdit); if (e) { selectedDate = parseDateKey(e.date); currentMonth = new Date(selectedDate.getFullYear(), selectedDate.getMonth(), 1); document.getElementById("calendarView").value = "day"; renderSchedule(); editScheduleEvent(b.dataset.upcomingEdit) } })) }
+        function updateScheduleStats() { const todayEvents = scheduleEvents.filter(e => e.date === dateKey(new Date())); const future = scheduleEvents.filter(e => e.date >= dateKey(new Date())); const weekEnd = new Date(); weekEnd.setDate(weekEnd.getDate() + 7); document.getElementById("classesToday").textContent = todayEvents.filter(e => e.type === "class").length; document.getElementById("upcomingEvents").textContent = future.length; document.getElementById("upcomingDeadlines").textContent = future.filter(e => e.type === "deadline").length; document.getElementById("weekActivities").textContent = scheduleEvents.filter(e => e.date >= dateKey(new Date()) && e.date <= dateKey(weekEnd)).length }
+        function renderScheduleReminders() { const box = document.getElementById("scheduleReminders"); const now = new Date(); const soon = scheduleEvents.filter(e => { if (e.date < dateKey(now) || e.date > dateKey(new Date(now.getTime() + 24 * 60 * 60 * 1000))) return false; if (e.type !== "deadline" && e.type !== "test") return false; const time = e.time && /^\d{2}:\d{2}$/.test(e.time) ? e.time : "23:59"; const at = new Date(e.date + "T" + time + ":00"); return at >= now && at - now <= 24 * 60 * 60 * 1000 }).sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time)); box.innerHTML = soon.map(e => `<div class="schedule-reminder"><span class="reminder-mark">!</span><div><strong>${escapeHTML(e.title)}</strong><p>${e.type === "deadline" ? "Deadline" : "Assessment"} · ${parseDateKey(e.date).toLocaleDateString("en-ZA", { day: "numeric", month: "short" })} at ${escapeHTML(e.time || "23:59")}</p></div></div>`).join("") }
+        function renderSchedule() { renderCalendar(); renderDailyEvents(); renderUpcomingEvents(); updateScheduleStats(); renderScheduleReminders() }
+        function persistSchedule() { localStorage.setItem("alexPressSchedule", JSON.stringify(scheduleEvents)); renderSchedule(); renderDashboard() }
+        function openScheduleModal(event = null) { editingScheduleId = event ? String(event.id) : null; document.getElementById("scheduleModalTitle").textContent = event ? "Edit schedule activity" : "Add schedule activity"; document.getElementById("scheduleEventId").value = event ? event.id : ""; document.getElementById("scheduleEventTitle").value = event?.title || ""; document.getElementById("scheduleEventType").value = event?.type || "class"; document.getElementById("scheduleEventDate").value = event?.date || dateKey(selectedDate); document.getElementById("scheduleEventTime").value = event?.time || "09:00"; document.getElementById("scheduleEventEndTime").value = event?.endTime || ""; document.getElementById("scheduleEventLocation").value = event?.location || ""; document.getElementById("scheduleEventNotes").value = event?.notes || ""; document.getElementById("scheduleFormError").textContent = ""; document.getElementById("scheduleModal").hidden = false; document.body.classList.add("modal-open"); setTimeout(() => document.getElementById("scheduleEventTitle").focus(), 30) }
+        function closeScheduleModal() { document.getElementById("scheduleModal").hidden = true; document.body.classList.remove("modal-open"); editingScheduleId = null }
+        function editScheduleEvent(id) { const event = scheduleEvents.find(e => String(e.id) === String(id)); if (event) openScheduleModal(event) }
+        function deleteScheduleEvent(id) { const event = scheduleEvents.find(e => String(e.id) === String(id)); if (!event || event.sourceAssignmentId) return showToast("Assignment deadlines are managed from Assignments.", "info"); if (!confirm(`Delete “${event.title}” from your schedule?`)) return; scheduleEvents.splice(scheduleEvents.indexOf(event), 1); recordActivity("Schedule activity deleted", event.title); persistSchedule(); showToast("Schedule activity deleted.") }
+        document.getElementById("addScheduleEvent").addEventListener("click", () => openScheduleModal()); document.getElementById("closeScheduleModal").addEventListener("click", closeScheduleModal); document.getElementById("cancelScheduleEvent").addEventListener("click", closeScheduleModal); document.getElementById("scheduleModal").addEventListener("click", e => { if (e.target.id === "scheduleModal") closeScheduleModal() }); document.addEventListener("keydown", e => { if (e.key === "Escape" && !document.getElementById("scheduleModal").hidden) closeScheduleModal() });
+        document.getElementById("scheduleEventForm").addEventListener("submit", e => { e.preventDefault(); const title = document.getElementById("scheduleEventTitle").value.trim(), date = document.getElementById("scheduleEventDate").value, time = document.getElementById("scheduleEventTime").value, endTime = document.getElementById("scheduleEventEndTime").value; if (!title || !date) { document.getElementById("scheduleFormError").textContent = "Enter an activity title and date."; return } if (endTime && endTime <= time) { document.getElementById("scheduleFormError").textContent = "The end time must be later than the start time."; return } const id = editingScheduleId || ("evt-" + Date.now() + "-" + Math.random().toString(36).slice(2, 7)); const previous = scheduleEvents.find(x => String(x.id) === String(id)); const item = { ...(previous || {}), id, title, date, time, endTime, location: document.getElementById("scheduleEventLocation").value.trim(), type: document.getElementById("scheduleEventType").value, notes: document.getElementById("scheduleEventNotes").value.trim(), updatedAt: new Date().toISOString() }; if (previous) Object.assign(previous, item); else scheduleEvents.push(item); selectedDate = parseDateKey(date); currentMonth = new Date(selectedDate.getFullYear(), selectedDate.getMonth(), 1); document.getElementById("calendarView").value = "month"; recordActivity(previous ? "Schedule activity updated" : "Schedule activity added", title); persistSchedule(); closeScheduleModal(); showToast(previous ? "Schedule activity updated." : "Schedule activity added.") });
+        document.getElementById("previousMonth").addEventListener("click", () => { const view = document.getElementById("calendarView").value; if (view === "month") currentMonth = new Date(currentMonth.getFullYear(), currentMonth.getMonth() - 1, 1); else selectedDate.setDate(selectedDate.getDate() - (view === "week" ? 7 : 1)); renderSchedule() }); document.getElementById("nextMonth").addEventListener("click", () => { const view = document.getElementById("calendarView").value; if (view === "month") currentMonth = new Date(currentMonth.getFullYear(), currentMonth.getMonth() + 1, 1); else selectedDate.setDate(selectedDate.getDate() + (view === "week" ? 7 : 1)); renderSchedule() }); document.getElementById("todayButton").addEventListener("click", () => { selectedDate = new Date(); currentMonth = new Date(selectedDate.getFullYear(), selectedDate.getMonth(), 1); renderSchedule() }); document.getElementById("calendarView").addEventListener("change", renderSchedule); document.getElementById("scheduleTypeFilter").addEventListener("change", renderSchedule); document.getElementById("scheduleSearch").addEventListener("input", renderSchedule); document.getElementById("clearScheduleSearch").addEventListener("click", () => { document.getElementById("scheduleSearch").value = ""; document.getElementById("scheduleTypeFilter").value = "all"; renderSchedule() });
+        function exportScheduleCsv() { const rows = [["Title", "Date", "Start time", "End time", "Category", "Location", "Notes"], ...scheduleEvents.slice().sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time)).map(e => [e.title, e.date, e.time || "", e.endTime || "", eventTypeLabel(e.type), e.location || "", e.notes || ""])]; const csv = rows.map(r => r.map(v => '"' + String(v).replace(/"/g, '""') + '"').join(",")).join("\r\n"); const blob = new Blob(["\ufeff" + csv], { type: "text/csv;charset=utf-8;" }), url = URL.createObjectURL(blob), a = document.createElement("a"); a.href = url; a.download = "AlexPress_Schedule.csv"; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000); showToast("Schedule exported as CSV.") }
+        document.getElementById("exportScheduleCsv").addEventListener("click", exportScheduleCsv); document.getElementById("printSchedule").addEventListener("click", () => window.print());
         /* =========================
            GRADES
         ========================= */
-        function renderGrades() {
-            const avg = courseGrades.reduce((s, c) => s + c.average, 0) / courseGrades.length;
-            const highest = courseGrades.reduce((a, b) => a.average > b.average ? a : b);
-            document.getElementById("overallAverage").textContent = avg.toFixed(1) + "%";
-            document.getElementById("highestCourse").textContent = highest.average + "%";
-            document.getElementById("gradedAssessments").textContent = assessmentResults.filter(a => a.mark !== null).length;
-            document.getElementById("pendingResults").textContent = assessmentResults.filter(a => a.mark === null).length;
-            document.getElementById("performanceChart").innerHTML = courseGrades.map(c => `<div class="performance-row"><div class="performance-course">${c.name}</div><div class="performance-track"><div class="performance-fill" style="width:${c.average}%"></div></div><div class="performance-score">${c.average}%</div></div>`).join("");
-            document.getElementById("courseGradesBody").innerHTML = courseGrades.map(c => `<tr><td>${c.name}</td><td>${c.code}</td><td>${c.average}%</td><td><div class="grade-progress"><div class="grade-progress-fill" style="width:${c.average}%"></div></div></td><td><span class="grade-status graded">Available</span></td></tr>`).join("");
-            const body = document.getElementById("assessmentResultsBody"); body.innerHTML = "";
-            assessmentResults.forEach(r => {
-                const tr = document.createElement("tr");
-                [r.name, r.course, r.mark === null ? "Not released" : r.mark + "%", r.weight].forEach(value => { const td = document.createElement("td"); td.textContent = value; tr.append(td) });
-                const status = document.createElement("td"); status.innerHTML = r.mark === null ? '<span class="grade-status pending">Pending</span>' : '<span class="grade-status graded">Graded</span>'; tr.append(status);
-                const feedback = document.createElement("td");
-                if (r.feedback) { const btn = document.createElement("button"); btn.className = "btn-secondary"; btn.textContent = "View feedback"; btn.addEventListener("click", () => showToast(r.feedback, "info")); feedback.append(btn) } else feedback.textContent = "Not available";
-                tr.append(feedback); body.append(tr);
-            });
-        }
+        function gradeCourseAssessments(courseCode) { return assessmentResults.filter(a => a.course === courseCode) }
+        function gradeCourseStanding(score) { if (score >= 80) return { title: "Excellent standing", text: "You are performing strongly. Keep your study routine consistent." }; if (score >= 70) return { title: "Good academic progress", text: "You are building a solid result. Focus on the assessments still to come." }; if (score >= 50) return { title: "Satisfactory progress", text: "You are making progress. Review feedback and target the areas with lower marks." }; return { title: "Needs attention", text: "Use lecturer feedback and a focused study plan to strengthen your results." } }
+        function renderGradeTrend() { const marked = assessmentResults.filter(a => a.mark !== null); const box = document.getElementById("gradeTrendChart"); if (!marked.length) { box.innerHTML = '<p class="no-events">No released assessment marks yet.</p>'; return } const w = 420, h = 130, pad = 22; const pts = marked.map((a, i) => ({ x: pad + (marked.length === 1 ? (w - 2 * pad) / 2 : i * (w - 2 * pad) / (marked.length - 1)), y: h - pad - (a.mark / 100) * (h - 2 * pad), mark: a.mark, name: a.name })); const line = pts.map((p, i) => (i ? "L" : "M") + p.x + "," + p.y).join(" "); box.innerHTML = `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Released assessment marks trend"><path d="M${pad},${pad} V${h - pad} H${w - pad}" fill="none" stroke="#dce9df" stroke-width="1"/><path d="${line}" fill="none" stroke="#3b9670" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>${pts.map(p => `<circle cx="${p.x}" cy="${p.y}" r="4.5" fill="#fff" stroke="#246b50" stroke-width="2"><title>${p.name}: ${p.mark}%</title></circle>`).join("")}<text x="${pad}" y="12" font-size="9" fill="#8a9b90">100%</text><text x="${pad}" y="${h - 4}" font-size="9" fill="#8a9b90">0%</text></svg>` }
+        function renderCourseProfiles() { const list = document.getElementById("courseProfileList"); list.innerHTML = courseGrades.map(c => { const rows = gradeCourseAssessments(c.code); const marked = rows.filter(a => a.mark !== null); const status = c.average >= 50 ? "On track" : "Needs attention"; return `<article class="course-profile" data-course-profile="${c.code}"><button class="course-profile-head" type="button" aria-expanded="false"><span class="course-profile-title"><strong>${c.name}</strong><small>${c.code} · ${marked.length} of ${rows.length} results released</small></span><span class="course-profile-meter"><span style="width:${Math.max(0, Math.min(100, c.average))}%"></span></span><span class="course-profile-score">${c.average}%</span><span class="course-profile-chevron">⌄</span></button><div class="course-profile-body"><div class="table-container"><table><thead><tr><th>Assessment</th><th>Weight</th><th>Mark</th><th>Result</th><th>Feedback</th></tr></thead><tbody>${rows.map(a => `<tr><td>${a.name}</td><td>${a.weight}</td><td>${a.mark === null ? "—" : a.mark + "%"}</td><td>${a.mark === null ? "Pending" : "Released"}</td><td>${a.feedback || "Not yet available"}</td></tr>`).join("") || '<tr><td colspan="5">No assessment records are available for this course.</td></tr>'}</tbody></table></div><div class="course-profile-actions"><span class="grade-status ${c.average >= 50 ? "graded" : "pending"}">${status}</span></div></div></article>` }).join(""); list.querySelectorAll(".course-profile-head").forEach(btn => btn.addEventListener("click", () => { const card = btn.closest(".course-profile"), open = card.classList.toggle("open"); btn.setAttribute("aria-expanded", String(open)) })); document.getElementById("courseCountChip").textContent = courseGrades.length + " COURSES" }
+        function renderAssessmentTable() { const body = document.getElementById("assessmentResultsBody"), query = (document.getElementById("gradeSearch")?.value || "").toLowerCase(), filter = document.getElementById("gradeStatusFilter")?.value || "all"; body.innerHTML = ""; const rows = assessmentResults.filter(a => { const graded = a.mark !== null; return (filter === "all" || (filter === "graded" && graded) || (filter === "pending" && !graded)) && (a.name + " " + a.course).toLowerCase().includes(query) }); rows.forEach(a => { const course = courseGrades.find(c => c.code === a.course); const tr = document.createElement("tr");[a.name, course?.name || a.course, a.mark === null ? "Not released" : a.mark + "%", a.weight].forEach(v => { const td = document.createElement("td"); td.textContent = v; tr.append(td) }); const status = document.createElement("td"); status.innerHTML = a.mark === null ? '<span class="grade-status pending">Pending</span>' : '<span class="grade-status graded">Graded</span>'; tr.append(status); const feedback = document.createElement("td"); if (a.feedback) { const b = document.createElement("button"); b.className = "btn-secondary"; b.type = "button"; b.textContent = "View feedback"; b.addEventListener("click", () => showToast(a.feedback, "info")); feedback.append(b) } else feedback.textContent = "Not available"; tr.append(feedback); body.append(tr) }); if (!rows.length) body.innerHTML = '<tr><td colspan="6" class="no-events">No matching assessment results.</td></tr>' }
+        function renderGradeCalculatorOptions() { const select = document.getElementById("calculatorCourse"); select.innerHTML = courseGrades.map(c => `<option value="${c.code}">${c.name}</option>`).join("") }
+        function calculateRequiredGrade() { const code = document.getElementById("calculatorCourse").value, target = Number(document.getElementById("calculatorTarget").value), result = document.getElementById("gradeCalculatorResult"), rows = gradeCourseAssessments(code), graded = rows.filter(a => a.mark !== null), pending = rows.filter(a => a.mark === null); result.classList.remove("warning"); if (!Number.isFinite(target) || target < 0 || target > 100) { result.classList.add("warning"); result.textContent = "Enter a target between 0 and 100."; return } const earned = graded.reduce((sum, a) => sum + a.mark * (parseFloat(a.weight) || 0) / 100, 0), remaining = pending.reduce((sum, a) => sum + (parseFloat(a.weight) || 0), 0); if (!pending.length || remaining <= 0) { result.classList.add("warning"); result.textContent = "There are no outstanding weighted assessments in this course to calculate against."; return } const required = (target - earned) / (remaining / 100); if (required > 100) { result.classList.add("warning"); result.innerHTML = `Your target is not reachable using the remaining listed assessment weight. You would need <strong>${required.toFixed(1)}%</strong>, which is above 100%.`; return } if (required <= 0) { result.innerHTML = `Your released marks already meet this target based on the listed weights. Outstanding assessments can help maintain your result.`; return } result.innerHTML = `You need an average of approximately <strong>${required.toFixed(1)}%</strong> across the remaining assessment(s) to reach ${target}%.` }
+        function exportGradesCsv() { const rows = [["Assessment", "Course code", "Mark", "Weight", "Status", "Feedback"], ...assessmentResults.map(a => [a.name, a.course, a.mark === null ? "Pending" : a.mark + "%", a.weight, a.mark === null ? "Pending" : "Graded", a.feedback || ""])]; const csv = rows.map(row => row.map(v => '"' + String(v).replace(/"/g, '""') + '"').join(",")).join("\r\n"); const blob = new Blob(["\ufeff" + csv], { type: "text/csv;charset=utf-8;" }), url = URL.createObjectURL(blob), a = document.createElement("a"); a.href = url; a.download = "AlexPress_Academic_Results.csv"; a.click(); URL.revokeObjectURL(url); showToast("Academic results exported as CSV.") }
+        function printGradesReport() { window.print() }
+        function renderGrades() { const avg = courseGrades.length ? courseGrades.reduce((s, c) => s + c.average, 0) / courseGrades.length : 0; const highest = courseGrades.length ? courseGrades.reduce((a, b) => a.average > b.average ? a : b) : null; const marked = assessmentResults.filter(a => a.mark !== null), pending = assessmentResults.filter(a => a.mark === null); document.getElementById("overallAverage").textContent = avg.toFixed(1) + "%"; document.getElementById("highestCourse").textContent = highest ? highest.average + "%" : "—"; document.getElementById("highestCourseName").textContent = highest ? highest.name : "No released course averages"; document.getElementById("gradedAssessments").textContent = marked.length; document.getElementById("pendingResults").textContent = pending.length; const standing = gradeCourseStanding(avg); document.getElementById("gradeStanding").textContent = standing.title; document.getElementById("gradeStandingText").textContent = standing.text; document.getElementById("standingFill").style.width = Math.max(0, Math.min(100, avg)) + "%"; const focus = courseGrades.slice().sort((a, b) => a.average - b.average)[0]; document.getElementById("gradeFocusTitle").textContent = focus ? "Give " + focus.name + " some attention" : "Review your results"; document.getElementById("gradeFocusText").textContent = focus ? "This is currently your lowest course average. Review its feedback and upcoming assessments to plan your next step." : "Your course results will appear here when released."; document.getElementById("reportCourseCount").textContent = courseGrades.length; document.getElementById("reportMarkedCount").textContent = marked.length; document.getElementById("reportPendingCount").textContent = pending.length; document.getElementById("performanceChart").innerHTML = courseGrades.map(c => `<div class="performance-row"><div class="performance-course">${c.name}</div><div class="performance-track"><div class="performance-fill" style="width:${Math.max(0, Math.min(100, c.average))}%"></div></div><div class="performance-score">${c.average}%</div></div>`).join(""); renderGradeTrend(); renderCourseProfiles(); renderAssessmentTable(); renderGradeCalculatorOptions(); }
+        document.getElementById("gradeSearch").addEventListener("input", renderAssessmentTable); document.getElementById("gradeStatusFilter").addEventListener("change", renderAssessmentTable); document.getElementById("calculateGrade").addEventListener("click", calculateRequiredGrade); document.getElementById("exportGradesCsv").addEventListener("click", exportGradesCsv); document.getElementById("printGradesReport").addEventListener("click", printGradesReport); document.getElementById("reportPrintButton").addEventListener("click", printGradesReport); document.getElementById("focusCourseButton").addEventListener("click", () => { const card = document.querySelector(".course-profile"); if (card) { card.classList.add("open"); card.querySelector("button").setAttribute("aria-expanded", "true"); card.scrollIntoView({ behavior: "smooth", block: "center" }) } });
 
         /* =========================
            MESSAGES
@@ -5514,7 +7681,7 @@
         document.getElementById("messageSearch").addEventListener("input", renderConversationList);
         document.getElementById("messageForm").addEventListener("submit", e => {
             e.preventDefault(); const input = document.getElementById("messageInput"); const text = input.value.trim(); const c = conversations.find(x => x.id === activeConversation); if (!c || !text) return;
-            c.messages.push({ text, sender: "sent", time: new Date().toLocaleTimeString("en-ZA", { hour: "2-digit", minute: "2-digit" }) }); input.value = ""; saveConversations(); openConversation(c.id);
+            c.messages.push({ text, sender: "sent", time: new Date().toLocaleTimeString("en-ZA", { hour: "2-digit", minute: "2-digit" }) }); recordActivity("Message saved", "Conversation with " + c.name); input.value = ""; saveConversations(); openConversation(c.id); renderDashboard();
         });
         const newPanel = document.getElementById("newMessagePanel");
         document.getElementById("newMessageButton").addEventListener("click", () => newPanel.classList.toggle("show"));
@@ -5523,7 +7690,7 @@
             e.preventDefault(); const key = document.getElementById("messageRecipient").value; const text = document.getElementById("newMessageContent").value.trim(); if (!key || !text) return;
             const contact = contacts[key]; let c = conversations.find(x => x.name === contact.name);
             if (!c) { c = { id: Date.now(), name: contact.name, role: contact.role, unread: false, messages: [] }; conversations.unshift(c) }
-            c.messages.push({ text, sender: "sent", time: new Date().toLocaleTimeString("en-ZA", { hour: "2-digit", minute: "2-digit" }) });
+            c.messages.push({ text, sender: "sent", time: new Date().toLocaleTimeString("en-ZA", { hour: "2-digit", minute: "2-digit" }) }); recordActivity("New message saved", "Conversation with " + c.name);
             e.target.reset(); newPanel.classList.remove("show"); saveConversations(); openConversation(c.id);
         });
 
@@ -5551,7 +7718,7 @@
         });
         document.getElementById("cancelProfileEdit").addEventListener("click", () => profilePanel.classList.remove("show"));
         document.getElementById("profileForm").addEventListener("submit", e => {
-            e.preventDefault(); profile.fullName = document.getElementById("editFullName").value.trim(); profile.email = document.getElementById("editEmail").value.trim(); profile.phone = document.getElementById("editPhone").value.trim(); displayProfile(); localStorage.setItem("alexPressProfile", JSON.stringify(profile)); profilePanel.classList.remove("show"); showToast("Profile updated on this device.");
+            e.preventDefault(); profile.fullName = document.getElementById("editFullName").value.trim(); profile.email = document.getElementById("editEmail").value.trim(); profile.phone = document.getElementById("editPhone").value.trim(); displayProfile(); localStorage.setItem("alexPressProfile", JSON.stringify(profile)); recordActivity("Profile updated", "Your contact details were updated."); profilePanel.classList.remove("show"); renderDashboard(); showToast("Profile updated on this device.");
         });
 
         /* =========================
@@ -5570,8 +7737,8 @@
         }
         document.getElementById("saveSettingsButton").addEventListener("click", () => {
             const settings = {}; settingIds.forEach(id => { const el = document.getElementById(id); settings[id] = el.type === "checkbox" ? el.checked : el.value });
-            localStorage.setItem("alexPressSettings", JSON.stringify(settings)); applyTheme(settings.themeSelect); document.body.classList.toggle("compact-layout", settings.compactLayout);
-            document.getElementById("settingsSaveMessage").textContent = "Preferences saved on this device."; showToast("Preferences saved.");
+            localStorage.setItem("alexPressSettings", JSON.stringify(settings)); recordActivity("Preferences updated", "Your AlexPress display and notification preferences were saved."); applyTheme(settings.themeSelect); document.body.classList.toggle("compact-layout", settings.compactLayout);
+            document.getElementById("settingsSaveMessage").textContent = "Preferences saved on this device."; renderDashboard(); showToast("Preferences saved.");
         });
         document.getElementById("resetSettingsButton").addEventListener("click", () => {
             if (!confirm("Reset your dashboard preferences to the defaults?")) return;
@@ -5594,14 +7761,25 @@
         const signOutButton = document.getElementById("signOutButton");
         if (signOutButton) { signOutButton.addEventListener("click", () => { if (confirm("Sign out of this local preview?")) { showToast("This preview has no server session to sign out from.", "info"); } }) }
 
+        /* =========================
+           LOCAL DATA BACKUP
+        ========================= */
+        function downloadJson(filename, data) { const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json;charset=utf-8" }), url = URL.createObjectURL(blob), a = document.createElement("a"); a.href = url; a.download = filename; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000) }
+        function createLocalBackup() { return { product: "AlexPress", backupVersion: 1, createdAt: new Date().toISOString(), profile, settings: JSON.parse(localStorage.getItem("alexPressSettings") || "{}"), assignments, conversations, scheduleEvents, courseLearningState, activityLog } }
+        const exportBackupButton = document.getElementById("exportBackupButton");
+        if (exportBackupButton) exportBackupButton.addEventListener("click", () => { downloadJson("AlexPress_Local_Backup_" + new Date().toISOString().slice(0, 10) + ".json", createLocalBackup()); document.getElementById("backupMessage").textContent = "Your local data backup has been created."; showToast("AlexPress backup exported.") });
+        const importBackupFile = document.getElementById("importBackupFile");
+        if (importBackupFile) importBackupFile.addEventListener("change", async e => { const file = e.target.files[0]; if (!file) return; try { if (file.size > 2 * 1024 * 1024) throw new Error("Backup file is larger than 2MB."); const data = JSON.parse(await file.text()); if (data.product !== "AlexPress" || data.backupVersion !== 1) throw new Error("This is not a supported AlexPress backup."); if (!confirm("Import this backup? It will replace the current local profile, settings, assignments, messages and learning history.")) { e.target.value = ""; return } const validArray = (v) => Array.isArray(v); if (data.profile && typeof data.profile === "object") localStorage.setItem("alexPressProfile", JSON.stringify(data.profile)); if (data.settings && typeof data.settings === "object") localStorage.setItem("alexPressSettings", JSON.stringify(data.settings)); if (validArray(data.assignments)) localStorage.setItem("alexPressAssignments", JSON.stringify(data.assignments)); if (validArray(data.conversations)) localStorage.setItem("alexPressConversations", JSON.stringify(data.conversations)); if (validArray(data.scheduleEvents)) localStorage.setItem("alexPressSchedule", JSON.stringify(data.scheduleEvents)); if (data.courseLearningState && typeof data.courseLearningState === "object") localStorage.setItem("alexPressCourseLearning", JSON.stringify(data.courseLearningState)); if (validArray(data.activityLog)) localStorage.setItem("alexPressActivity", JSON.stringify(data.activityLog)); document.getElementById("backupMessage").textContent = "Backup imported. AlexPress will reload to apply the restored information."; setTimeout(() => location.reload(), 700) } catch (error) { document.getElementById("backupMessage").textContent = error.message || "The backup could not be imported."; showToast("Backup import failed.", "error") } finally { e.target.value = "" } });
+        const clearLocalDataButton = document.getElementById("clearLocalDataButton");
+        if (clearLocalDataButton) clearLocalDataButton.addEventListener("click", () => { if (!confirm("Reset all AlexPress demo data stored in this browser? This cannot be undone unless you exported a backup.")) return;["alexPressProfile", "alexPressSettings", "alexPressAssignments", "alexPressConversations", "alexPressSchedule", "alexPressCourseLearning", "alexPressActivity"].forEach(key => localStorage.removeItem(key)); location.reload() });
+
         /* INITIAL RENDER */
+        updateOverdueStatuses();
+        syncAssignmentDeadlines();
         renderDashboard();
         renderCourses();
         renderAssignments();
-        renderCalendar();
-        renderDailyEvents();
-        renderUpcomingEvents();
-        updateScheduleStats();
+        renderSchedule();
         renderGrades();
         renderConversationList();
         updateMessageStats();
