@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnPress Navigation</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* NAVIGATION BAR */
+        .site-header {
+            width: 100%;
+            background: #ffffff;
+            border-bottom: 1px solid #e5edf5;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            height: 78px;
+            margin: auto;
+            padding: 0 25px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        /* LOGO */
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: #102b50;
+        }
+
+        .brand-icon {
+            width: 42px;
+            height: 42px;
+            background: #102b50;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            font-size: 23px;
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-text strong {
+            font-size: 21px;
+            font-weight: 800;
+        }
+
+        .brand-text strong span {
+            color: #12b8b5;
+        }
+
+        .brand-text small {
+            font-size: 9px;
+            letter-spacing: 1px;
+            color: #64748b;
+        }
+
+        /* NAVIGATION LINKS */
+        .main-nav {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .main-nav a {
+            text-decoration: none;
+            color: #33445d;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .main-nav a:hover,
+        .main-nav a.active {
+            color: #12b8b5;
+        }
+
+        /* ACTION BUTTONS */
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .login-btn,
+        .register-btn {
+            padding: 11px 21px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .login-btn {
+            color: #102b50;
+            border: 1px solid #b9c9d9;
+        }
+
+        .login-btn:hover {
+            background: #f4f8fc;
+        }
+
+        .register-btn {
+            background: #12b8b5;
+            color: white;
+        }
+
+        .register-btn:hover {
+            background: #0d9997;
+        }
+
+        /* MOBILE MENU BUTTON */
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 26px;
+            color: #102b50;
+            cursor: pointer;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 850px) {
+
+            .nav-container {
+                flex-wrap: wrap;
+                height: auto;
+                min-height: 75px;
+                padding: 15px 20px;
+            }
+
+            .menu-toggle {
+                display: block;
+                order: 2;
+            }
+
+            .nav-actions {
+                order: 3;
+            }
+
+            .main-nav {
+                display: none;
+                order: 4;
+                width: 100%;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 18px;
+                padding: 20px 0;
+            }
+
+            .main-nav.open {
+                display: flex;
+            }
+        }
+
+        @media (max-width: 480px) {
+
+            .brand-text strong {
+                font-size: 18px;
+            }
+
+            .login-btn,
+            .register-btn {
+                padding: 9px 13px;
+                font-size: 11px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="site-header">
+
+        <div class="nav-container">
+
+            <!-- LOGO -->
+            <a href="index.html" class="brand">
+
+                <span class="brand-icon">✦</span>
+
+                <span class="brand-text">
+                    <strong>Learn<span>Press</span></strong>
+                    <small>LEARN · GROW · ACHIEVE</small>
+                </span>
+
+            </a>
+
+            <!-- MOBILE MENU BUTTON -->
+            <button class="menu-toggle" id="menuToggle">
+                ☰
+            </button>
+
+            <!-- NAVIGATION LINKS -->
+            <nav class="main-nav" id="mainNav">
+
+                <a href="index.html" class="active">Home</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="about.html">About Us</a>
+                <a href="courses.html">Courses</a>
+                <a href="contacts.html">Contact</a>
+
+            </nav>
+
+            <!-- BUTTONS -->
+            <div class="nav-actions">
+
+                <a href="login.html" class="login-btn">
+                    Login
+                </a>
+
+                <a href="register.html" class="register-btn">
+                    Register
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        const menuToggle = document.getElementById("menuToggle");
+        const mainNav = document.getElementById("mainNav");
+
+        menuToggle.addEventListener("click", function () {
+
+            mainNav.classList.toggle("open");
+
+            menuToggle.textContent =
+                mainNav.classList.contains("open") ? "✕" : "☰";
+
+        });
+
+    </script>
+
+</body>
+</html>
