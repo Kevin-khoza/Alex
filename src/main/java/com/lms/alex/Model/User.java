@@ -7,7 +7,9 @@ import jakarta.persistence.*;
 import jakarta.validation.constraints.Email;
 import lombok.*;
 
+import java.util.*;
 import java.util.Date;
+import java.util.List;
 
 
 @Setter
@@ -18,8 +20,14 @@ import java.util.Date;
 @Table(name = "Users")
 public class User {
 
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id ;
+
     @Column(nullable = false)
     private String username ;
+
+    private Date createdAt ;
 
     @Column(nullable = false)
     private String surname ;
@@ -47,6 +55,13 @@ public class User {
     @Column(nullable = true)
     @Embedded
     private Address address ;
+
+    @ManyToMany()
+    @JoinTable(name = "enrolled_modules",
+            joinColumns = @JoinColumn(name = "user_id"),
+            inverseJoinColumns = @JoinColumn(name = "module_id")
+    )
+    private List<Module> modules = new ArrayList<>() ;
 
 
 
