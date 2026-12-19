@@ -1,25 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LearnPress | Learn Without Limits</title>
-
+    <meta name="description"
+        content="AlexPress brings courses, assignments and academic progress together in one organised learning space.">
+    <title>AlexPress | Learn Smarter. Achieve More.</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
     <style>
         :root {
             --navy: #102b50;
-            --navy-dark: #09213f;
+            --navy-deep: #09213f;
             --blue: #1769aa;
             --teal: #12b8b5;
             --ink: #172b46;
             --muted: #64748b;
-            --background: #f4f8fc;
-            --white: #ffffff;
-            --border: #e5edf5;
+            --pale: #f4f8fc;
+            --white: #fff;
+            --line: #e5edf5;
+            --shadow: 0 10px 28px rgba(16, 43, 80, .09);
+            --radius: 14px;
         }
 
         * {
@@ -33,15 +36,15 @@
         }
 
         body {
-            font-family: 'Inter', Arial, sans-serif;
+            font-family: Inter, Arial, sans-serif;
             color: var(--ink);
-            background: white;
+            background: var(--white);
             line-height: 1.55;
         }
 
         a {
-            text-decoration: none;
             color: inherit;
+            text-decoration: none;
         }
 
         img {
@@ -49,14 +52,12 @@
             max-width: 100%;
         }
 
-        /* NAVIGATION */
-
         .site-header {
             position: sticky;
             top: 0;
             z-index: 50;
-            background: rgba(255,255,255,0.97);
-            border-bottom: 1px solid var(--border);
+            background: rgba(255, 255, 255, .97);
+            border-bottom: 1px solid var(--line);
             backdrop-filter: blur(12px);
         }
 
@@ -148,7 +149,7 @@
             font-size: 13px;
             font-weight: 700;
             cursor: pointer;
-            transition: .2s ease;
+            transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
         }
 
         .button:hover {
@@ -164,7 +165,7 @@
         .button-primary {
             color: white;
             background: var(--teal);
-            box-shadow: 0 6px 16px rgba(18,184,181,.2);
+            box-shadow: 0 6px 16px rgba(18, 184, 181, .2);
         }
 
         .button-primary:hover {
@@ -175,7 +176,7 @@
             display: none;
             width: 42px;
             height: 42px;
-            border: 1px solid var(--border);
+            border: 1px solid var(--line);
             border-radius: 10px;
             background: white;
             color: var(--navy);
@@ -183,13 +184,11 @@
             cursor: pointer;
         }
 
-        /* HERO SECTION */
-
         .hero {
             min-height: 430px;
             display: grid;
             grid-template-columns: 1fr 1fr;
-            background: var(--navy-dark);
+            background: var(--navy-deep);
             overflow: hidden;
         }
 
@@ -240,19 +239,16 @@
 
         .button-light-outline {
             color: white;
-            border-color: rgba(255,255,255,.7);
+            border-color: rgba(255, 255, 255, .7);
             background: transparent;
         }
 
         .hero-image {
             min-height: 430px;
             background:
-                linear-gradient(90deg, rgba(9,33,63,.25), transparent 28%),
-                url("https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1400&q=85")
-                center / cover;
+                linear-gradient(90deg, rgba(9, 33, 63, .25), rgba(9, 33, 63, 0) 28%),
+                url("https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1400&q=85") center / cover;
         }
-
-        /* FEATURE STRIP */
 
         .feature-strip {
             position: relative;
@@ -264,9 +260,9 @@
             grid-template-columns: repeat(4, 1fr);
             align-items: center;
             background: white;
-            border: 1px solid var(--border);
+            border: 1px solid var(--line);
             border-radius: 13px;
-            box-shadow: 0 10px 28px rgba(16,43,80,.09);
+            box-shadow: var(--shadow);
         }
 
         .feature {
@@ -276,7 +272,7 @@
             justify-content: center;
             gap: 13px;
             padding: 12px 16px;
-            border-right: 1px solid var(--border);
+            border-right: 1px solid var(--line);
         }
 
         .feature:last-child {
@@ -286,6 +282,7 @@
         .feature-icon {
             color: var(--blue);
             font-size: 25px;
+            line-height: 1;
         }
 
         .feature strong {
@@ -299,8 +296,6 @@
             color: var(--muted);
             font-size: 11px;
         }
-
-        /* GENERAL SECTIONS */
 
         .section {
             padding: 66px 0;
@@ -333,8 +328,6 @@
             font-size: 14px;
         }
 
-        /* LEARNING CARDS */
-
         .learning-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -343,16 +336,16 @@
 
         .learning-card {
             overflow: hidden;
-            border: 1px solid var(--border);
-            border-radius: 14px;
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
             background: white;
-            box-shadow: 0 5px 18px rgba(16,43,80,.055);
+            box-shadow: 0 5px 18px rgba(16, 43, 80, .055);
             transition: transform .22s ease, box-shadow .22s ease;
         }
 
         .learning-card:hover {
             transform: translateY(-5px);
-            box-shadow: 0 10px 28px rgba(16,43,80,.09);
+            box-shadow: var(--shadow);
         }
 
         .learning-card img {
@@ -387,8 +380,6 @@
         .text-link span {
             margin-left: 5px;
         }
-
-        /* WHY CHOOSE US */
 
         .why-section {
             padding: 0 0 66px;
@@ -457,12 +448,9 @@
         .why-image {
             min-height: 330px;
             background:
-                linear-gradient(90deg, rgba(16,43,80,.1), transparent),
-                url("https://images.unsplash.com/photo-1522202195461-6f2d5c4c6c3d?auto=format&fit=crop&w=1200&q=85")
-                center / cover;
+                linear-gradient(90deg, rgba(16, 43, 80, .1), rgba(16, 43, 80, 0)),
+                url("https://images.unsplash.com/photo-1522202195461-6f2d5c4c6c3d?auto=format&fit=crop&w=1200&q=85") center / cover;
         }
-
-        /* REGISTRATION BANNER */
 
         .register-band {
             margin-bottom: 66px;
@@ -479,6 +467,7 @@
         .register-band h2 {
             margin-bottom: 4px;
             font-size: 23px;
+            letter-spacing: -.5px;
         }
 
         .register-band p {
@@ -492,10 +481,8 @@
             background: white;
         }
 
-        /* FOOTER */
-
         .site-footer {
-            background: var(--navy-dark);
+            background: var(--navy-deep);
             color: white;
         }
 
@@ -506,6 +493,14 @@
             display: grid;
             grid-template-columns: 1.4fr 1fr 1.2fr;
             gap: 45px;
+        }
+
+        .footer-brand .brand {
+            color: white;
+        }
+
+        .footer-brand .brand-tagline {
+            color: #b9c9da;
         }
 
         .footer-brand p {
@@ -530,13 +525,11 @@
 
         .footer-bottom {
             padding: 15px 24px;
-            border-top: 1px solid rgba(255,255,255,.15);
+            border-top: 1px solid rgba(255, 255, 255, .15);
             color: #c4d2e1;
             text-align: center;
             font-size: 11px;
         }
-
-        /* RESPONSIVE DESIGN */
 
         @media (max-width: 900px) {
             .nav-wrap {
@@ -559,6 +552,10 @@
             .feature {
                 gap: 8px;
                 padding: 10px;
+            }
+
+            .feature strong {
+                font-size: 12px;
             }
 
             .why-copy {
@@ -587,7 +584,7 @@
                 align-items: stretch;
                 gap: 0;
                 background: white;
-                border-bottom: 1px solid var(--border);
+                border-bottom: 1px solid var(--line);
             }
 
             .main-nav.open {
@@ -606,6 +603,15 @@
                 min-height: 37px;
                 padding: 0 13px;
                 font-size: 11px;
+            }
+
+            .brand-name {
+                font-size: 18px;
+            }
+
+            .brand-mark {
+                width: 37px;
+                height: 37px;
             }
 
             .hero {
@@ -631,7 +637,7 @@
             }
 
             .feature:nth-child(-n+2) {
-                border-bottom: 1px solid var(--border);
+                border-bottom: 1px solid var(--line);
             }
 
             .section {
@@ -697,6 +703,14 @@
                 font-size: 21px;
             }
 
+            .feature strong {
+                font-size: 11px;
+            }
+
+            .feature small {
+                font-size: 10px;
+            }
+
             .why-copy {
                 padding: 28px 23px;
             }
@@ -709,29 +723,1222 @@
                 grid-column: auto;
             }
         }
+
+        /* ================= ALEXPRESS BENTO HOMEPAGE ================= */
+        :root {
+            --ax-cream: #f5f8fc;
+            --ax-teal: #13aeb0;
+            --ax-teal-dark: #087f89;
+            --ax-navy: #102b50;
+            --ax-deep: #0a1e38;
+            --ax-border: #e3ebf4;
+            --ax-shadow: 0 18px 48px rgba(16, 43, 80, .10)
+        }
+
+        body {
+            background: #f7f9fc;
+            color: #172b46
+        }
+
+        main {
+            overflow: hidden
+        }
+
+        .ax-wrap {
+            width: min(1160px, calc(100% - 48px));
+            margin-inline: auto
+        }
+
+        .ax-kicker {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            color: #078d98;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.6px;
+            text-transform: uppercase
+        }
+
+        .ax-kicker:before {
+            content: "";
+            width: 22px;
+            height: 2px;
+            background: #13aeb0;
+            border-radius: 2px
+        }
+
+        .ax-btn {
+            min-height: 46px;
+            padding: 0 21px;
+            border-radius: 999px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            font-size: 13px;
+            font-weight: 750;
+            border: 1px solid transparent;
+            transition: .22s ease
+        }
+
+        .ax-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 22px rgba(16, 43, 80, .14)
+        }
+
+        .ax-btn-primary {
+            background: #13aeb0;
+            color: #fff
+        }
+
+        .ax-btn-dark {
+            background: #102b50;
+            color: #fff
+        }
+
+        .ax-btn-outline {
+            border-color: #b9c9d9;
+            color: #102b50;
+            background: #fff
+        }
+
+        .ax-hero {
+            padding: 24px 0 0
+        }
+
+        .ax-hero-grid {
+            display: grid;
+            grid-template-columns: 1.04fr .96fr;
+            gap: 12px;
+            min-height: 390px
+        }
+
+        .ax-hero-copy {
+            position: relative;
+            overflow: hidden;
+            isolation: isolate;
+            border-radius: 26px;
+            background: linear-gradient(135deg, #0a1e38, #153b63);
+            padding: 48px 46px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: #fff
+        }
+
+        .ax-hero-copy:before {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            width: 310px;
+            height: 310px;
+            border: 1px solid rgba(255, 255, 255, .12);
+            border-radius: 50%;
+            right: -120px;
+            bottom: -185px;
+            box-shadow: 0 0 0 34px rgba(255, 255, 255, .035), 0 0 0 70px rgba(255, 255, 255, .025)
+        }
+
+        .ax-hero-copy .ax-kicker {
+            color: #a9e5e5
+        }
+
+        .ax-hero h1 {
+            max-width: 570px;
+            margin: 20px 0 17px;
+            font-size: clamp(42px, 5.2vw, 66px);
+            line-height: .99;
+            letter-spacing: -3.5px;
+            font-weight: 850
+        }
+
+        .ax-hero h1 span {
+            color: #53c7c6
+        }
+
+        .ax-hero-copy>p {
+            max-width: 460px;
+            color: #d6e2ef;
+            font-size: 15px;
+            line-height: 1.75;
+            margin-bottom: 25px
+        }
+
+        .ax-hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 11px
+        }
+
+        .ax-hero-image {
+            position: relative;
+            min-height: 390px;
+            border-radius: 26px;
+            overflow: hidden;
+            background: linear-gradient(0deg, rgba(8, 28, 52, .15), transparent 45%), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1300&q=85') center/cover
+        }
+
+        .ax-hero-image:after {
+            content: "A place to learn.\A A space to grow.";
+            white-space: pre;
+            position: absolute;
+            right: 22px;
+            top: 22px;
+            padding: 15px 18px;
+            border-radius: 16px;
+            background: rgba(255, 255, 255, .92);
+            color: #102b50;
+            font-size: 15px;
+            font-weight: 800;
+            line-height: 1.3;
+            box-shadow: 0 12px 30px rgba(10, 30, 56, .14)
+        }
+
+        .ax-image-note {
+            position: absolute;
+            left: 18px;
+            bottom: 18px;
+            background: rgba(255, 255, 255, .94);
+            padding: 13px 17px;
+            border-radius: 14px;
+            color: #102b50;
+            box-shadow: var(--ax-shadow)
+        }
+
+        .ax-image-note strong {
+            display: block;
+            font-size: 19px
+        }
+
+        .ax-image-note span {
+            font-size: 11px;
+            color: #64748b
+        }
+
+        .ax-proof-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            margin: 12px 0 42px
+        }
+
+        .ax-proof {
+            min-height: 92px;
+            padding: 17px 20px;
+            background: #fff;
+            border: 1px solid var(--ax-border);
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            box-shadow: 0 6px 20px rgba(16, 43, 80, .035)
+        }
+
+        .ax-proof-mark {
+            width: 42px;
+            height: 42px;
+            border-radius: 13px;
+            background: #e7f5f6;
+            color: #087f89;
+            display: grid;
+            place-items: center;
+            font-size: 19px;
+            font-weight: 800;
+            flex: none
+        }
+
+        .ax-proof strong {
+            display: block;
+            font-size: 13px;
+            color: #102b50
+        }
+
+        .ax-proof small {
+            display: block;
+            margin-top: 2px;
+            color: #718096;
+            font-size: 11px
+        }
+
+        .ax-section {
+            padding: 30px 0 58px
+        }
+
+        .ax-section-head {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            gap: 20px;
+            margin-bottom: 20px
+        }
+
+        .ax-section-head h2 {
+            margin-top: 8px;
+            font-size: clamp(27px, 3vw, 38px);
+            line-height: 1.08;
+            letter-spacing: -1.6px;
+            color: #102b50
+        }
+
+        .ax-section-head p {
+            max-width: 430px;
+            color: #68788e;
+            font-size: 13px;
+            line-height: 1.7
+        }
+
+        .ax-course-bento {
+            display: grid;
+            grid-template-columns: 1.15fr .85fr .85fr;
+            grid-template-rows: 210px 170px;
+            gap: 13px
+        }
+
+        .ax-course-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 21px;
+            background: #dce7f1;
+            isolation: isolate;
+            box-shadow: 0 10px 28px rgba(16, 43, 80, .08)
+        }
+
+        .ax-course-card:before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            background: linear-gradient(0deg, rgba(6, 24, 46, .86), rgba(6, 24, 46, .03) 75%)
+        }
+
+        .ax-course-card img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -2;
+            transition: transform .5s ease
+        }
+
+        .ax-course-card:hover img {
+            transform: scale(1.055)
+        }
+
+        .ax-course-card:first-child {
+            grid-row: 1/3
+        }
+
+        .ax-course-card:nth-child(2) {
+            grid-column: 2;
+            grid-row: 1
+        }
+
+        .ax-course-card:nth-child(3) {
+            grid-column: 3;
+            grid-row: 1
+        }
+
+        .ax-course-card:nth-child(4) {
+            grid-column: 2/4;
+            grid-row: 2
+        }
+
+        .ax-course-content {
+            position: absolute;
+            left: 21px;
+            right: 20px;
+            bottom: 18px;
+            color: #fff
+        }
+
+        .ax-course-tag {
+            display: inline-block;
+            margin-bottom: 8px;
+            padding: 5px 9px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, .92);
+            color: #0b6572;
+            font-size: 10px;
+            font-weight: 800
+        }
+
+        .ax-course-content h3 {
+            font-size: 20px;
+            letter-spacing: -.5px
+        }
+
+        .ax-course-content p {
+            margin-top: 4px;
+            color: #e1ebf4;
+            font-size: 12px;
+            max-width: 370px
+        }
+
+        .ax-course-arrow {
+            position: absolute;
+            right: 18px;
+            bottom: 18px;
+            width: 36px;
+            height: 36px;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            background: #fff;
+            color: #102b50;
+            font-size: 18px
+        }
+
+        .ax-hub {
+            padding: 8px 0 58px
+        }
+
+        .ax-hub-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 13px
+        }
+
+        .ax-hub-copy {
+            border-radius: 24px;
+            background: #eaf1f8;
+            padding: 34px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center
+        }
+
+        .ax-hub-copy h2 {
+            margin: 10px 0 12px;
+            font-size: clamp(28px, 3vw, 38px);
+            line-height: 1.08;
+            letter-spacing: -1.5px;
+            color: #102b50
+        }
+
+        .ax-hub-copy p {
+            max-width: 390px;
+            color: #65768b;
+            font-size: 13px;
+            line-height: 1.7
+        }
+
+        .ax-checks {
+            display: grid;
+            gap: 11px;
+            margin: 21px 0 24px;
+            list-style: none
+        }
+
+        .ax-checks li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 12px;
+            font-weight: 650;
+            color: #34465e
+        }
+
+        .ax-checks li:before {
+            content: "✓";
+            width: 21px;
+            height: 21px;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            background: #d3eeee;
+            color: #087f89;
+            font-weight: 900
+        }
+
+        .ax-dashboard-preview {
+            position: relative;
+            min-height: 365px;
+            border-radius: 24px;
+            padding: 25px;
+            background: linear-gradient(135deg, #dce9f5, #edf4fa);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center
+        }
+
+        .ax-dashboard-window {
+            width: 100%;
+            max-width: 600px;
+            min-height: 290px;
+            display: grid;
+            grid-template-columns: 125px 1fr;
+            background: #fff;
+            border: 1px solid #d8e3ee;
+            border-radius: 17px;
+            overflow: hidden;
+            box-shadow: 0 18px 45px rgba(16, 43, 80, .16);
+            transform: rotate(-1.3deg)
+        }
+
+        .ax-dash-side {
+            background: #102b50;
+            color: #fff;
+            padding: 18px 12px
+        }
+
+        .ax-dash-brand {
+            font-size: 12px;
+            font-weight: 800;
+            margin-bottom: 23px
+        }
+
+        .ax-dash-side span {
+            display: block;
+            margin: 13px 0;
+            font-size: 10px;
+            color: #d4e0ec
+        }
+
+        .ax-dash-side span:first-of-type {
+            padding: 8px;
+            background: #1b527c;
+            border-radius: 7px;
+            color: #fff
+        }
+
+        .ax-dash-main {
+            padding: 21px
+        }
+
+        .ax-dash-main h3 {
+            font-size: 17px;
+            color: #102b50
+        }
+
+        .ax-dash-main>p {
+            font-size: 10px;
+            color: #78879a;
+            margin: 4px 0 16px
+        }
+
+        .ax-dash-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px
+        }
+
+        .ax-dash-stat {
+            padding: 12px 9px;
+            border: 1px solid #e6edf4;
+            border-radius: 10px;
+            background: #fbfcfe
+        }
+
+        .ax-dash-stat small {
+            display: block;
+            font-size: 9px;
+            color: #718096
+        }
+
+        .ax-dash-stat strong {
+            display: block;
+            margin-top: 6px;
+            font-size: 20px;
+            color: #102b50
+        }
+
+        .ax-dash-lower {
+            display: grid;
+            grid-template-columns: 1.2fr .8fr;
+            gap: 8px;
+            margin-top: 9px
+        }
+
+        .ax-dash-box {
+            min-height: 95px;
+            padding: 12px;
+            border-radius: 10px;
+            background: #f1f6fa
+        }
+
+        .ax-dash-box strong {
+            font-size: 10px;
+            color: #102b50
+        }
+
+        .ax-dash-box p {
+            font-size: 9px;
+            color: #718096;
+            margin-top: 8px;
+            line-height: 1.6
+        }
+
+        .ax-preview-badge {
+            position: absolute;
+            right: 23px;
+            top: 22px;
+            background: #fff;
+            border: 1px solid #e1eaf2;
+            border-radius: 13px;
+            padding: 10px 13px;
+            color: #102b50;
+            font-size: 11px;
+            font-weight: 750;
+            box-shadow: 0 8px 20px rgba(16, 43, 80, .08)
+        }
+
+        .ax-tools {
+            padding: 0 0 58px
+        }
+
+        .ax-tools-grid {
+            display: grid;
+            grid-template-columns: 1.05fr 1.95fr;
+            gap: 13px
+        }
+
+        .ax-tools-intro {
+            padding: 30px;
+            border-radius: 23px;
+            background: #102b50;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center
+        }
+
+        .ax-tools-intro .ax-kicker {
+            color: #a9e5e5
+        }
+
+        .ax-tools-intro h2 {
+            margin: 10px 0;
+            font-size: 31px;
+            line-height: 1.1;
+            letter-spacing: -1.2px
+        }
+
+        .ax-tools-intro p {
+            color: #d3e0ec;
+            font-size: 13px;
+            line-height: 1.7
+        }
+
+        .ax-tool-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px
+        }
+
+        .ax-tool {
+            min-height: 135px;
+            padding: 18px;
+            border-radius: 18px;
+            background: #fff;
+            border: 1px solid var(--ax-border);
+            box-shadow: 0 7px 20px rgba(16, 43, 80, .04)
+        }
+
+        .ax-tool-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 11px;
+            background: #e7f3f6;
+            color: #087f89;
+            display: grid;
+            place-items: center;
+            font-size: 16px;
+            font-weight: 800
+        }
+
+        .ax-tool h3 {
+            margin-top: 13px;
+            font-size: 13px;
+            color: #102b50
+        }
+
+        .ax-tool p {
+            margin-top: 3px;
+            font-size: 10px;
+            color: #718096;
+            line-height: 1.5
+        }
+
+        .ax-steps {
+            margin-bottom: 58px;
+            padding: 25px;
+            border-radius: 22px;
+            background: #eaf1f8;
+            display: grid;
+            grid-template-columns: 1fr repeat(3, 1fr);
+            gap: 15px;
+            align-items: center
+        }
+
+        .ax-steps-title h2 {
+            font-size: 24px;
+            line-height: 1.1;
+            color: #102b50;
+            letter-spacing: -.8px
+        }
+
+        .ax-steps-title p {
+            margin-top: 7px;
+            color: #718096;
+            font-size: 12px
+        }
+
+        .ax-step {
+            display: flex;
+            align-items: center;
+            gap: 12px
+        }
+
+        .ax-step-num {
+            width: 39px;
+            height: 39px;
+            display: grid;
+            place-items: center;
+            flex: none;
+            border-radius: 50%;
+            background: #fff;
+            color: #087f89;
+            font-size: 15px;
+            font-weight: 850;
+            border: 1px solid #d9e7ef
+        }
+
+        .ax-step strong {
+            display: block;
+            color: #102b50;
+            font-size: 12px
+        }
+
+        .ax-step small {
+            display: block;
+            margin-top: 3px;
+            color: #718096;
+            font-size: 10px
+        }
+
+        .ax-cta {
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 58px;
+            padding: 31px 36px;
+            border-radius: 23px;
+            background: #102b50;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px
+        }
+
+        .ax-cta:after {
+            content: "";
+            position: absolute;
+            width: 240px;
+            height: 240px;
+            right: 180px;
+            top: -170px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, .18);
+            box-shadow: 0 0 0 28px rgba(255, 255, 255, .04), 0 0 0 58px rgba(255, 255, 255, .025)
+        }
+
+        .ax-cta h2 {
+            font-size: clamp(22px, 3vw, 30px);
+            letter-spacing: -1px
+        }
+
+        .ax-cta p {
+            margin-top: 5px;
+            color: #d4e0ec;
+            font-size: 12px
+        }
+
+        .ax-cta .ax-btn {
+            position: relative;
+            z-index: 1;
+            flex: none
+        }
+
+        .ax-footer {
+            background: #0a1e38;
+            color: #fff;
+            padding: 38px 0 17px
+        }
+
+        .ax-footer-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+            gap: 30px;
+            padding-bottom: 28px
+        }
+
+        .ax-footer h3 {
+            margin-bottom: 13px;
+            font-size: 12px
+        }
+
+        .ax-footer p,
+        .ax-footer a {
+            display: block;
+            margin: 7px 0;
+            color: #c3d1df;
+            font-size: 11px
+        }
+
+        .ax-footer-brand {
+            font-size: 22px;
+            font-weight: 850;
+            letter-spacing: -.8px
+        }
+
+        .ax-footer-brand span {
+            color: #58c4c3
+        }
+
+        .ax-footer-tag {
+            font-size: 9px;
+            letter-spacing: 1.2px;
+            color: #9fb2c6
+        }
+
+        .ax-footer-bottom {
+            padding-top: 15px;
+            border-top: 1px solid rgba(255, 255, 255, .13);
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            color: #9fb2c6;
+            font-size: 10px
+        }
+
+        /* Auth overlays: keep the existing navbar markup, add functional modal entry points. */
+        .ax-auth-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 200;
+            background: rgba(7, 22, 41, .55);
+            backdrop-filter: blur(8px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 18px
+        }
+
+        .ax-auth-backdrop.open {
+            display: flex
+        }
+
+        .ax-auth-modal {
+            width: min(540px, 100%);
+            max-height: min(92vh, 850px);
+            overflow: auto;
+            background: #fff;
+            border-radius: 22px;
+            box-shadow: 0 25px 90px rgba(0, 0, 0, .25);
+            position: relative;
+            padding: 30px
+        }
+
+        .ax-auth-close {
+            position: absolute;
+            right: 17px;
+            top: 15px;
+            width: 35px;
+            height: 35px;
+            border: 0;
+            border-radius: 50%;
+            background: #edf2f7;
+            color: #102b50;
+            font-size: 22px;
+            cursor: pointer
+        }
+
+        .ax-auth-brand {
+            font-size: 12px;
+            color: #087f89;
+            font-weight: 850;
+            letter-spacing: 1.5px;
+            text-transform: uppercase
+        }
+
+        .ax-auth-modal h2 {
+            margin: 8px 40px 5px 0;
+            color: #102b50;
+            font-size: 27px;
+            letter-spacing: -1px
+        }
+
+        .ax-auth-intro {
+            color: #718096;
+            font-size: 12px;
+            margin-bottom: 19px
+        }
+
+        .ax-auth-tabs {
+            display: flex;
+            gap: 7px;
+            padding: 5px;
+            background: #f0f4f8;
+            border-radius: 12px;
+            margin-bottom: 19px
+        }
+
+        .ax-auth-tabs button {
+            flex: 1;
+            border: 0;
+            border-radius: 9px;
+            padding: 10px;
+            background: transparent;
+            color: #64748b;
+            font: inherit;
+            font-size: 12px;
+            font-weight: 750;
+            cursor: pointer
+        }
+
+        .ax-auth-tabs button.active {
+            background: #fff;
+            color: #102b50;
+            box-shadow: 0 2px 8px rgba(16, 43, 80, .08)
+        }
+
+        .ax-form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px
+        }
+
+        .ax-field {
+            display: grid;
+            gap: 6px;
+            margin-bottom: 11px
+        }
+
+        .ax-field.full {
+            grid-column: 1/-1
+        }
+
+        .ax-field label {
+            font-size: 11px;
+            font-weight: 750;
+            color: #33445d
+        }
+
+        .ax-field input,
+        .ax-field select {
+            width: 100%;
+            min-height: 43px;
+            border: 1px solid #dce5ee;
+            border-radius: 10px;
+            padding: 0 12px;
+            font: inherit;
+            font-size: 12px;
+            color: #172b46;
+            background: #fff;
+            outline: none
+        }
+
+        .ax-field input:focus,
+        .ax-field select:focus {
+            border-color: #13aeb0;
+            box-shadow: 0 0 0 3px rgba(19, 174, 176, .12)
+        }
+
+        .ax-auth-submit {
+            width: 100%;
+            border: 0;
+            min-height: 46px;
+            border-radius: 11px;
+            background: #102b50;
+            color: #fff;
+            font: inherit;
+            font-size: 12px;
+            font-weight: 800;
+            cursor: pointer;
+            margin-top: 7px
+        }
+
+        .ax-auth-note {
+            margin-top: 12px;
+            color: #7b899b;
+            font-size: 10px;
+            line-height: 1.6
+        }
+
+        .ax-stepper {
+            display: flex;
+            gap: 7px;
+            margin: 14px 0 18px
+        }
+
+        .ax-stepper span {
+            height: 4px;
+            flex: 1;
+            border-radius: 5px;
+            background: #e4ebf2
+        }
+
+        .ax-stepper span.active {
+            background: #13aeb0
+        }
+
+        .ax-form-error {
+            min-height: 17px;
+            color: #b42318;
+            font-size: 10px;
+            margin: 6px 0
+        }
+
+        .ax-password-hint {
+            font-size: 10px;
+            color: #7b899b
+        }
+
+        .ax-success {
+            padding: 18px;
+            border-radius: 13px;
+            background: #eef8f6;
+            color: #17665e;
+            font-size: 12px;
+            line-height: 1.6
+        }
+
+        .ax-hidden {
+            display: none !important
+        }
+
+        @media(max-width:900px) {
+            .ax-hero-grid {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .ax-hero-copy {
+                padding: 35px 28px
+            }
+
+            .ax-proof {
+                padding: 14px
+            }
+
+            .ax-course-bento {
+                grid-template-rows: 190px 155px
+            }
+
+            .ax-tools-grid {
+                grid-template-columns: 1fr
+            }
+
+            .ax-steps {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .ax-footer-grid {
+                grid-template-columns: 1fr 1fr
+            }
+        }
+
+        @media(max-width:680px) {
+            .ax-wrap {
+                width: calc(100% - 28px)
+            }
+
+            .ax-hero-grid {
+                grid-template-columns: 1fr
+            }
+
+            .ax-hero-copy {
+                padding: 37px 25px;
+                min-height: 330px
+            }
+
+            .ax-hero h1 {
+                font-size: 48px;
+                letter-spacing: -2.5px
+            }
+
+            .ax-hero-image {
+                min-height: 260px
+            }
+
+            .ax-proof-grid {
+                grid-template-columns: 1fr 1fr;
+                margin-bottom: 25px
+            }
+
+            .ax-proof {
+                min-height: 78px;
+                padding: 11px
+            }
+
+            .ax-section {
+                padding: 25px 0 42px
+            }
+
+            .ax-section-head {
+                display: block
+            }
+
+            .ax-section-head p {
+                margin-top: 9px
+            }
+
+            .ax-course-bento {
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: 220px 170px 170px
+            }
+
+            .ax-course-card:first-child {
+                grid-column: 1/3;
+                grid-row: 1
+            }
+
+            .ax-course-card:nth-child(2) {
+                grid-column: 1;
+                grid-row: 2
+            }
+
+            .ax-course-card:nth-child(3) {
+                grid-column: 2;
+                grid-row: 2
+            }
+
+            .ax-course-card:nth-child(4) {
+                grid-column: 1/3;
+                grid-row: 3
+            }
+
+            .ax-hub-grid {
+                grid-template-columns: 1fr
+            }
+
+            .ax-hub-copy {
+                padding: 27px
+            }
+
+            .ax-dashboard-preview {
+                min-height: 300px;
+                padding: 14px
+            }
+
+            .ax-dashboard-window {
+                grid-template-columns: 90px 1fr;
+                min-height: 245px
+            }
+
+            .ax-dash-side {
+                padding: 13px 8px
+            }
+
+            .ax-dash-side span {
+                font-size: 8px
+            }
+
+            .ax-dash-main {
+                padding: 13px
+            }
+
+            .ax-dash-main h3 {
+                font-size: 13px
+            }
+
+            .ax-dash-stats {
+                gap: 5px
+            }
+
+            .ax-dash-stat strong {
+                font-size: 16px
+            }
+
+            .ax-dash-lower {
+                grid-template-columns: 1fr
+            }
+
+            .ax-dash-box:nth-child(2) {
+                display: none
+            }
+
+            .ax-tool-grid {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .ax-steps {
+                grid-template-columns: 1fr;
+                padding: 23px
+            }
+
+            .ax-step {
+                padding: 4px 0
+            }
+
+            .ax-cta {
+                align-items: flex-start;
+                flex-direction: column;
+                padding: 27px
+            }
+
+            .ax-footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 22px
+            }
+
+            .ax-footer-bottom {
+                flex-direction: column
+            }
+
+            .ax-auth-modal {
+                padding: 25px 19px
+            }
+
+            .ax-form-grid {
+                grid-template-columns: 1fr
+            }
+
+            .ax-field.full {
+                grid-column: auto
+            }
+        }
+
+        @media(max-width:390px) {
+            .ax-hero h1 {
+                font-size: 41px
+            }
+
+            .ax-proof-grid {
+                grid-template-columns: 1fr
+            }
+
+            .ax-course-bento {
+                grid-template-rows: 210px 160px 160px
+            }
+
+            .ax-tool-grid {
+                grid-template-columns: 1fr
+            }
+
+            .ax-footer-grid {
+                grid-template-columns: 1fr
+            }
+        }
     </style>
 </head>
 
 <body>
-
-    <!-- NAVIGATION -->
     <header class="site-header">
         <div class="nav-wrap">
-
-            <a class="brand" href="#home">
-               
-
+            <a class="brand" href="#home" aria-label="LearnPress home">
+                <span class="brand-mark" aria-hidden="true">✦</span>
                 <span class="brand-copy">
-                    <span class="brand-name">ALEX<span>Press</span></span>
+                    <span class="brand-name">Learn<span>Press</span></span>
                     <span class="brand-tagline">LEARN · GROW · ACHIEVE</span>
                 </span>
             </a>
 
-            <button class="menu-toggle" id="menuToggle"
-                    aria-label="Open navigation"
-                    aria-expanded="false">☰</button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
 
-            <nav class="main-nav" id="mainNav">
+            <nav class="main-nav" id="mainNav" aria-label="Main navigation">
                 <a class="active" href="#home">Home</a>
                 <a href="dashboard.html">Dashboard</a>
                 <a href="about.html">About Us</a>
@@ -740,381 +1947,331 @@
             </nav>
 
             <div class="nav-actions">
-                <button class="button button-outline" id="login" type="button">
-                    Login
-                </button>
-
-                <a class="button button-primary" href="#register">
-                    Register
-                </a>
+                <button class="button button-outline" id="login" type="button">Login</button>
+                <a class="button button-primary" href="#register">Register</a>
             </div>
-
         </div>
     </header>
 
     <main>
-
-        <!-- HERO -->
-        <section class="hero" id="home">
-
-            <div class="hero-copy">
-
-                <span class="eyebrow">Feed Your Knowledge</span>
-
-                <h1>
-                    Learn Without
-                    <span>Limits.</span>
-                </h1>
-
-                <p>
-                    Discover quality courses, develop practical skills
-                    and unlock opportunities through learning.
-                </p>
-
-                <div class="hero-buttons">
-
-                    <a class="button button-primary" href="#learning">
-                        Explore Courses →
-                    </a>
-
-                    <a class="button button-light-outline" href="#why">
-                        Learn More
-                    </a>
-
+        <section class="ax-hero ax-wrap" id="home">
+            <div class="ax-hero-grid">
+                <div class="ax-hero-copy">
+                    <span class="ax-kicker">A clearer way to learn</span>
+                    <h1>Learn smarter.<br><span>Achieve more.</span></h1>
+                    <p>AlexPress brings your courses, assignments and academic journey together in one organised
+                        learning space — so you can focus on making progress.</p>
+                    <div class="ax-hero-actions"><a class="ax-btn ax-btn-primary" href="#learning">Explore courses
+                            <span>→</span></a><a class="ax-btn ax-btn-outline" href="#learning-hub">Discover
+                            AlexPress</a></div>
                 </div>
-
+                <div class="ax-hero-image" role="img" aria-label="University students on campus">
+                    <div class="ax-image-note"><strong>One space. More progress.</strong><span>Your learning journey,
+                            organised.</span></div>
+                </div>
             </div>
-
-            <div class="hero-image"
-                 role="img"
-                 aria-label="Students learning together">
+            <div class="ax-proof-grid" aria-label="Platform highlights">
+                <div class="ax-proof"><span class="ax-proof-mark">01</span><span><strong>One learning
+                            hub</strong><small>Your academic tools together</small></span></div>
+                <div class="ax-proof"><span class="ax-proof-mark">02</span><span><strong>Stay
+                            organised</strong><small>Keep track of key activities</small></span></div>
+                <div class="ax-proof"><span class="ax-proof-mark">03</span><span><strong>Know your
+                            progress</strong><small>See your learning at a glance</small></span></div>
+                <div class="ax-proof"><span class="ax-proof-mark">04</span><span><strong>Stay
+                            connected</strong><small>Keep communication close</small></span></div>
             </div>
-
         </section>
 
-        <!-- SERVICES -->
-        <section class="feature-strip">
-
-            <div class="feature">
-
-                <span>
-                    <strong>24/7 Support</strong>
-                    <small>Always here to help</small>
-                </span>
+        <section class="ax-section ax-wrap" id="learning">
+            <div class="ax-section-head">
+                <div><span class="ax-kicker">Explore the possibilities</span>
+                    <h2>Find a path that<br>moves you forward.</h2>
+                </div>
+                <p>Explore learning opportunities across academic programmes, online study and practical skill
+                    development. Find the area that fits your next step.</p>
             </div>
-
-            <div class="feature">
-
-                <span>
-                    <strong>Online Learning</strong>
-                    <small>Learn from anywhere</small>
-                </span>
+            <div class="ax-course-bento">
+                <a class="ax-course-card" href="courses.html"><img
+                        src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=85"
+                        alt="Graduates celebrating">
+                    <div class="ax-course-content"><span class="ax-course-tag">Academic pathway</span>
+                        <h3>Academic Programmes</h3>
+                        <p>Build a strong foundation for your future.</p>
+                    </div><span class="ax-course-arrow">↗</span>
+                </a>
+                <a class="ax-course-card" href="courses.html"><img
+                        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85"
+                        alt="Laptop with programming code">
+                    <div class="ax-course-content"><span class="ax-course-tag">Flexible study</span>
+                        <h3>Online Courses</h3>
+                        <p>Learn at your own pace, wherever you are.</p>
+                    </div><span class="ax-course-arrow">↗</span>
+                </a>
+                <a class="ax-course-card" href="courses.html"><img
+                        src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=85"
+                        alt="Library shelves">
+                    <div class="ax-course-content"><span class="ax-course-tag">Knowledge</span>
+                        <h3>Research & Resources</h3>
+                        <p>Find material to support your learning.</p>
+                    </div><span class="ax-course-arrow">↗</span>
+                </a>
+                <a class="ax-course-card" href="courses.html"><img
+                        src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1100&q=85"
+                        alt="Professionals collaborating">
+                    <div class="ax-course-content"><span class="ax-course-tag">Career growth</span>
+                        <h3>Professional Development</h3>
+                        <p>Build practical skills for what comes next.</p>
+                    </div><span class="ax-course-arrow">↗</span>
+                </a>
             </div>
-
-            <div class="feature">
-
-                <span>
-                    <strong>Secure Payments</strong>
-                    <small>Safe and reliable</small>
-                </span>
-            </div>
-
-            <div class="feature">
-
-                <span>
-                    <strong>Expert Tutors</strong>
-                    <small>Learn from the best</small>
-                </span>
-            </div>
-
         </section>
 
-        <!-- LEARNING EXPERIENCE -->
-        <section class="section" id="learning">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <span class="eyebrow">Find Your Next Step</span>
-
-                    <h2>Our Learning Experience</h2>
-
-                    <p>
-                        Explore learning opportunities designed to help
-                        you build knowledge and move forward.
-                    </p>
-
+        <section class="ax-hub ax-wrap" id="learning-hub">
+            <div class="ax-hub-grid">
+                <div class="ax-hub-copy"><span class="ax-kicker">The AlexPress experience</span>
+                    <h2>Your complete learning hub.</h2>
+                    <p>Keep the important parts of student life connected. AlexPress gives you a clear place to manage
+                        the work behind your learning journey.</p>
+                    <ul class="ax-checks">
+                        <li>Follow your course progress</li>
+                        <li>Keep assignments and deadlines organised</li>
+                        <li>View your academic schedule</li>
+                        <li>Review grades and feedback</li>
+                        <li>Stay in touch through messages</li>
+                    </ul><a class="ax-btn ax-btn-dark" href="dashboard.html">Explore the platform <span>→</span></a>
                 </div>
-
-                <div class="learning-grid">
-
-                    <article class="learning-card">
-
-                        <img
-                            src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=85"
-                            alt="Graduates celebrating at a university">
-
-                        <div class="card-content">
-
-                            <h3>Academic Programmes</h3>
-
-                            <p>
-                                Build a strong foundation and work towards
-                                your academic goals.
-                            </p>
-
-                            <a class="text-link" href="#">
-                                Learn More <span>→</span>
-                            </a>
-
+                <div class="ax-dashboard-preview" aria-label="Illustrative AlexPress dashboard preview"><span
+                        class="ax-preview-badge">A clearer view of your studies</span>
+                    <div class="ax-dashboard-window">
+                        <aside class="ax-dash-side">
+                            <div class="ax-dash-brand">◆ ALEXPress</div><span>▣ Dashboard</span><span>▤
+                                Courses</span><span>▧ Assignments</span><span>▦ Schedule</span><span>▥
+                                Grades</span><span>✉ Messages</span><span>◉ Profile</span>
+                        </aside>
+                        <div class="ax-dash-main">
+                            <h3>Welcome back, Student!</h3>
+                            <p>Keep going — your learning journey continues.</p>
+                            <div class="ax-dash-stats">
+                                <div class="ax-dash-stat"><small>Course progress</small><strong>78%</strong></div>
+                                <div class="ax-dash-stat"><small>Active courses</small><strong>04</strong></div>
+                                <div class="ax-dash-stat"><small>Upcoming tasks</small><strong>03</strong></div>
+                            </div>
+                            <div class="ax-dash-lower">
+                                <div class="ax-dash-box"><strong>Your next tasks</strong>
+                                    <p>Research assignment<br>Module activity<br>Weekly reading</p>
+                                </div>
+                                <div class="ax-dash-box"><strong>Study overview</strong>
+                                    <p>Plan your week and keep important dates in view.</p>
+                                </div>
+                            </div>
                         </div>
-
-                    </article>
-
-                    <article class="learning-card">
-
-                        <img
-                            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=85"
-                            alt="Students collaborating during online learning">
-
-                        <div class="card-content">
-
-                            <h3>Online Courses</h3>
-
-                            <p>
-                                Learn at your own pace, wherever and
-                                whenever it suits you.
-                            </p>
-
-                            <a class="text-link" href="#">
-                                Learn More <span>→</span>
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                    <article class="learning-card">
-
-                        <img
-                            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85"
-                            alt="Modern professional workspace">
-
-                        <div class="card-content">
-
-                            <h3>Professional Development</h3>
-
-                            <p>
-                                Strengthen your skills and prepare for
-                                new career opportunities.
-                            </p>
-
-                            <a class="text-link" href="#">
-                                Learn More <span>→</span>
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- WHY CHOOSE US -->
-        <section class="why-section" id="why">
-
-            <div class="container">
-
-                <div class="why-panel">
-
-                    <div class="why-copy">
-
-                        <span class="eyebrow">
-                            Learning That Moves You Forward
-                        </span>
-
-                        <h2>Why Choose Us?</h2>
-
-                        <p>
-                            A supportive learning environment with the
-                            flexibility and guidance to help you reach
-                            your goals.
-                        </p>
-
-                        <ul class="benefit-list">
-
-                            <li>
-                                <span class="check">✓</span>
-                                Flexible Learning
-                            </li>
-
-                            <li>
-                                <span class="check">✓</span>
-                                Experienced Instructors
-                            </li>
-
-                            <li>
-                                <span class="check">✓</span>
-                                Recognised Certifications
-                            </li>
-
-                            <li>
-                                <span class="check">✓</span>
-                                Dedicated Student Support
-                            </li>
-
-                        </ul>
-
-                        <a class="button button-primary" href="about.html">
-                            Discover LearnPress →
-                        </a>
-
                     </div>
-
-                    <div class="why-image"
-                         role="img"
-                         aria-label="Students working together">
-                    </div>
-
                 </div>
-
             </div>
-
         </section>
 
-        <!-- REGISTRATION -->
-        <section class="container register-band" id="register">
-
-            <div>
-
-                <h2>Ready to Start Learning?</h2>
-
-                <p>
-                    Take the next step and become part of the
-                    LearnPress community.
-                </p>
-
+        <section class="ax-tools ax-wrap">
+            <div class="ax-tools-grid">
+                <div class="ax-tools-intro"><span class="ax-kicker">Everything connected</span>
+                    <h2>All the tools.<br>One student space.</h2>
+                    <p>Move between your academic activities without losing sight of the bigger picture.</p>
+                </div>
+                <div class="ax-tool-grid">
+                    <article class="ax-tool"><span class="ax-tool-icon">▤</span>
+                        <h3>Courses</h3>
+                        <p>Access lessons and learning resources.</p>
+                    </article>
+                    <article class="ax-tool"><span class="ax-tool-icon">▧</span>
+                        <h3>Assignments</h3>
+                        <p>Keep tasks and submissions organised.</p>
+                    </article>
+                    <article class="ax-tool"><span class="ax-tool-icon">▦</span>
+                        <h3>Schedule</h3>
+                        <p>See your academic activities.</p>
+                    </article>
+                    <article class="ax-tool"><span class="ax-tool-icon">▥</span>
+                        <h3>Grades</h3>
+                        <p>Review marks and feedback.</p>
+                    </article>
+                    <article class="ax-tool"><span class="ax-tool-icon">✉</span>
+                        <h3>Messages</h3>
+                        <p>Keep important conversations close.</p>
+                    </article>
+                    <article class="ax-tool"><span class="ax-tool-icon">◉</span>
+                        <h3>Profile</h3>
+                        <p>Manage your student information.</p>
+                    </article>
+                </div>
             </div>
-
-            <a class="button" href="register.html">
-                Create Your Account →
-            </a>
-
         </section>
 
+        <section class="ax-wrap ax-steps" aria-label="How AlexPress works">
+            <div class="ax-steps-title"><span class="ax-kicker">Getting started</span>
+                <h2>Your journey,<br>made simpler.</h2>
+                <p>Three steps to get moving.</p>
+            </div>
+            <div class="ax-step"><span class="ax-step-num">1</span><span><strong>Create your account</strong><small>Set
+                        up your student access.</small></span></div>
+            <div class="ax-step"><span class="ax-step-num">2</span><span><strong>Explore your
+                        courses</strong><small>Find your learning materials.</small></span></div>
+            <div class="ax-step"><span class="ax-step-num">3</span><span><strong>Track your progress</strong><small>Stay
+                        on top of your goals.</small></span></div>
+        </section>
+
+        <section class="ax-wrap ax-cta" id="register">
+            <div><span class="ax-kicker">Ready for your next step?</span>
+                <h2>Your learning. Your direction. Your progress.</h2>
+                <p>Bring your academic activities together with AlexPress.</p>
+            </div><a class="ax-btn ax-btn-primary ax-open-register" href="#register">Create your account
+                <span>→</span></a>
+        </section>
     </main>
 
-    <!-- FOOTER -->
-    <footer class="site-footer">
-
-        <div class="footer-main">
-
-            <div class="footer-brand">
-
-                <a class="brand" href="#home">
-
-                    <span class="brand-mark">✦</span>
-
-                    <span class="brand-copy">
-                        <span class="brand-name">
-                            Learn<span>Press</span>
-                        </span>
-
-                        <span class="brand-tagline">
-                            LEARN · GROW · ACHIEVE
-                        </span>
-                    </span>
-
-                </a>
-
-                <p>
-                    Making learning more accessible, flexible
-                    and rewarding.
-                </p>
-
+    <footer class="ax-footer">
+        <div class="ax-wrap">
+            <div class="ax-footer-grid">
+                <div>
+                    <div class="ax-footer-brand">ALEX<span>Press</span></div>
+                    <div class="ax-footer-tag">LEARN · GROW · ACHIEVE</div>
+                    <p style="max-width:240px;margin-top:13px">A more organised space for learning, academic activity
+                        and progress.</p>
+                </div>
+                <div>
+                    <h3>Explore</h3><a href="#home">Home</a><a href="#learning">Learning opportunities</a><a
+                        href="dashboard.html">Student dashboard</a>
+                </div>
+                <div>
+                    <h3>AlexPress</h3><a href="#learning-hub">The learning hub</a><a href="#register"
+                        class="ax-open-register">Create an account</a><a href="about.html">About the platform</a>
+                </div>
+                <div>
+                    <h3>Support</h3>
+                    <p>Need help getting started?</p><a href="contacts.html">Contact the team →</a><a
+                        href="privacy.html">Privacy policy</a><a href="terms.html">Terms and conditions</a>
+                </div>
             </div>
-
-            <div class="footer-col">
-
-                <h3>Quick Links</h3>
-
-                <a href="#home">Home</a>
-                <a href="dashboard.html">Dashboard</a>
-                <a href="about.html">About Us</a>
-                <a href="#learning">Courses</a>
-
-            </div>
-
-            <div class="footer-col">
-
-                <h3>Contact</h3>
-
-                <p>+123 456 789</p>
-                <p>hello@learnpress.com</p>
-
-                <a href="contacts.html">
-                    Contact Our Team →
-                </a>
-
-            </div>
-
+            <div class="ax-footer-bottom"><span>© 2026 AlexPress. All rights reserved.</span><span>Learn · Grow ·
+                    Achieve</span></div>
         </div>
-
-        <div class="footer-bottom">
-            © 2026 LearnPress. All rights reserved.
-        </div>
-
     </footer>
 
-    <!-- JAVASCRIPT -->
+    <div class="ax-auth-backdrop" id="axAuthBackdrop" aria-hidden="true">
+        <section class="ax-auth-modal" role="dialog" aria-modal="true" aria-labelledby="axAuthTitle"><button
+                class="ax-auth-close" id="axAuthClose" type="button" aria-label="Close dialog">×</button>
+            <div class="ax-auth-brand">AlexPress account</div>
+            <h2 id="axAuthTitle">Welcome back.</h2>
+            <p class="ax-auth-intro" id="axAuthIntro">Sign in to continue your learning journey.</p>
+            <div class="ax-auth-tabs" id="axAuthTabs"><button type="button" class="active" data-auth-tab="login">Sign
+                    in</button><button type="button" data-auth-tab="register">Create account</button></div>
+            <form id="axLoginForm">
+                <div class="ax-field"><label for="axLoginEmail">Email address</label><input id="axLoginEmail"
+                        type="email" autocomplete="email" required placeholder="you@example.com"></div>
+                <div class="ax-field"><label for="axLoginPassword">Password</label><input id="axLoginPassword"
+                        type="password" autocomplete="current-password" required placeholder="Enter your password">
+                </div><label
+                    style="display:flex;align-items:center;gap:8px;font-size:11px;color:#64748b;margin:5px 0 12px"><input
+                        type="checkbox" id="axRemember"> Remember me</label>
+                <div class="ax-form-error" id="axLoginMessage" role="status"></div><button class="ax-auth-submit"
+                    type="submit">Sign in to AlexPress</button>
+                <p class="ax-auth-note">Authentication is not connected yet. This form does not sign you in until a
+                    secure server login endpoint is implemented.</p>
+            </form>
+            <form id="axRegisterForm" class="ax-hidden" novalidate>
+                <div class="ax-stepper"><span class="active"></span><span></span><span></span></div>
+                <div class="ax-register-step" data-step="1">
+                    <div class="ax-form-grid">
+                        <div class="ax-field full"><label for="axFullName">Full legal name</label><input id="axFullName"
+                                autocomplete="name" required placeholder="Your full name"></div>
+                        <div class="ax-field"><label for="axPreferredName">Preferred name (optional)</label><input
+                                id="axPreferredName" placeholder="What should we call you?"></div>
+                        <div class="ax-field"><label for="axPhone">Phone number (optional)</label><input id="axPhone"
+                                type="tel" autocomplete="tel" placeholder="e.g. +27 ..."></div>
+                        <div class="ax-field full"><label for="axRegEmail">Email address</label><input id="axRegEmail"
+                                type="email" autocomplete="email" required placeholder="you@example.com"></div>
+                    </div>
+                </div>
+                <div class="ax-register-step ax-hidden" data-step="2">
+                    <div class="ax-form-grid">
+                        <div class="ax-field"><label for="axStudentNo">Student number</label><input id="axStudentNo"
+                                required placeholder="Student number"></div>
+                        <div class="ax-field"><label for="axInstitution">Institution</label><input id="axInstitution"
+                                required placeholder="Institution name"></div>
+                        <div class="ax-field full"><label for="axProgramme">Qualification / programme</label><input
+                                id="axProgramme" required placeholder="Your programme"></div>
+                        <div class="ax-field"><label for="axYear">Academic year</label><select id="axYear" required>
+                                <option value="">Select year</option>
+                                <option>1st year</option>
+                                <option>2nd year</option>
+                                <option>3rd year</option>
+                                <option>4th year</option>
+                                <option>Postgraduate</option>
+                                <option>Other</option>
+                            </select></div>
+                        <div class="ax-field"><label for="axTerm">Semester / term</label><select id="axTerm" required>
+                                <option value="">Select term</option>
+                                <option>Semester 1</option>
+                                <option>Semester 2</option>
+                                <option>Trimester 1</option>
+                                <option>Trimester 2</option>
+                                <option>Trimester 3</option>
+                                <option>Other</option>
+                            </select></div>
+                    </div>
+                </div>
+                <div class="ax-register-step ax-hidden" data-step="3">
+                    <div class="ax-field"><label for="axPassword">Create password</label><input id="axPassword"
+                            type="password" autocomplete="new-password" required minlength="8"
+                            placeholder="At least 8 characters"><span class="ax-password-hint">Use uppercase and
+                            lowercase letters, a number and a symbol.</span></div>
+                    <div class="ax-field"><label for="axConfirmPassword">Confirm password</label><input
+                            id="axConfirmPassword" type="password" autocomplete="new-password" required
+                            placeholder="Enter password again"></div>
+                    <div class="ax-field"><label
+                            style="display:flex;gap:8px;align-items:flex-start;font-weight:550"><input id="axTerms"
+                                type="checkbox" style="margin-top:2px"> I agree to the <a href="terms.html"
+                                target="_blank" style="color:#087f89;text-decoration:underline">Terms</a> and
+                            acknowledge the <a href="privacy.html" target="_blank"
+                                style="color:#087f89;text-decoration:underline">Privacy Policy</a>.</label></div>
+                    <div class="ax-field"><label
+                            style="display:flex;gap:8px;align-items:flex-start;font-weight:550"><input id="axAccuracy"
+                                type="checkbox" style="margin-top:2px"> I confirm that the academic information I
+                            provided is accurate.</label></div>
+                </div>
+                <div class="ax-form-error" id="axRegisterMessage" role="status" aria-live="polite"></div>
+                <div style="display:flex;gap:9px"><button class="ax-auth-submit ax-hidden" id="axRegBack" type="button"
+                        style="background:#eaf0f5;color:#102b50">Back</button><button class="ax-auth-submit"
+                        id="axRegNext" type="button">Continue</button><button class="ax-auth-submit ax-hidden"
+                        id="axRegSubmit" type="submit">Complete registration</button></div>
+                <p class="ax-auth-note">This is a frontend registration demonstration. It validates the form in your
+                    browser but does not create an account or store your password. Secure account creation requires a
+                    backend and database.</p>
+            </form>
+            <div id="axRegSuccess" class="ax-success ax-hidden">Your information passed the browser checks. No account
+                has been created yet because secure account registration is not connected. You can close this window or
+                return to sign in once the backend is available.</div>
+        </section>
+    </div>
+
+
     <script>
-
-        const menuToggle = document.getElementById('menuToggle');
-        const mainNav = document.getElementById('mainNav');
-
-        menuToggle.addEventListener('click', () => {
-
-            const isOpen = mainNav.classList.toggle('open');
-
-            menuToggle.setAttribute(
-                'aria-expanded',
-                String(isOpen)
-            );
-
-            menuToggle.setAttribute(
-                'aria-label',
-                isOpen ? 'Close navigation' : 'Open navigation'
-            );
-
-            menuToggle.textContent = isOpen ? '×' : '☰';
-
-        });
-
-        mainNav.querySelectorAll('a').forEach(link => {
-
-            link.addEventListener('click', () => {
-
-                mainNav.classList.remove('open');
-
-                menuToggle.setAttribute('aria-expanded', 'false');
-
-                menuToggle.textContent = '☰';
-
-            });
-
-        });
-
-        document.getElementById('login').addEventListener('click', () => {
-
-            window.location.href = 'login.html';
-
-        });
-
+        const menuToggle = document.getElementById('menuToggle'); const mainNav = document.getElementById('mainNav');
+        menuToggle.addEventListener('click', () => { const open = mainNav.classList.toggle('open'); menuToggle.setAttribute('aria-expanded', String(open)); menuToggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation'); menuToggle.textContent = open ? '×' : '☰' });
+        mainNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mainNav.classList.remove('open'); menuToggle.setAttribute('aria-expanded', 'false'); menuToggle.textContent = '☰' }));
+        const backdrop = document.getElementById('axAuthBackdrop'), closeAuth = document.getElementById('axAuthClose'), tabs = [...document.querySelectorAll('[data-auth-tab]')], loginForm = document.getElementById('axLoginForm'), registerForm = document.getElementById('axRegisterForm'), regSuccess = document.getElementById('axRegSuccess'); let activeAuth = 'login', regStep = 1, lastFocus = null;
+        function openAuth(mode = 'login') { lastFocus = document.activeElement; backdrop.classList.add('open'); backdrop.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden'; setAuthTab(mode); closeAuth.focus() }
+        function closeModal() { backdrop.classList.remove('open'); backdrop.setAttribute('aria-hidden', 'true'); document.body.style.overflow = ''; if (lastFocus) lastFocus.focus() }
+        function setAuthTab(mode) { activeAuth = mode; document.getElementById('axAuthTitle').textContent = mode === 'login' ? 'Welcome back.' : 'Create your AlexPress account.'; document.getElementById('axAuthIntro').textContent = mode === 'login' ? 'Sign in to continue your learning journey.' : 'A few details will help set up your student profile.'; tabs.forEach(t => t.classList.toggle('active', t.dataset.authTab === mode)); loginForm.classList.toggle('ax-hidden', mode !== 'login'); registerForm.classList.toggle('ax-hidden', mode !== 'register'); document.getElementById('axAuthTabs').classList.remove('ax-hidden'); regSuccess.classList.add('ax-hidden'); }
+        document.getElementById('login').addEventListener('click', () => openAuth('login'));
+        document.querySelectorAll('.nav-actions a[href="#register"],.ax-open-register').forEach(a => a.addEventListener('click', e => { e.preventDefault(); openAuth('register') }));
+        tabs.forEach(t => t.addEventListener('click', () => setAuthTab(t.dataset.authTab))); closeAuth.addEventListener('click', closeModal); backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal() }); document.addEventListener('keydown', e => { if (e.key === 'Escape' && backdrop.classList.contains('open')) closeModal() });
+        loginForm.addEventListener('submit', e => { e.preventDefault(); document.getElementById('axLoginMessage').textContent = 'Your details were entered, but sign-in is not active until a secure authentication backend is connected.' });
+        function showRegStep(n) { regStep = n; document.querySelectorAll('.ax-register-step').forEach(el => el.classList.toggle('ax-hidden', Number(el.dataset.step) !== n)); document.querySelectorAll('.ax-stepper span').forEach((el, i) => el.classList.toggle('active', i < n)); document.getElementById('axRegBack').classList.toggle('ax-hidden', n === 1); document.getElementById('axRegNext').classList.toggle('ax-hidden', n === 3); document.getElementById('axRegSubmit').classList.toggle('ax-hidden', n !== 3); document.getElementById('axRegisterMessage').textContent = '' }
+        function validStep(n) { const ids = n === 1 ? ['axFullName', 'axRegEmail'] : n === 2 ? ['axStudentNo', 'axInstitution', 'axProgramme', 'axYear', 'axTerm'] : ['axPassword', 'axConfirmPassword']; for (const id of ids) { const el = document.getElementById(id); if (!el.value.trim() || !el.checkValidity()) { el.focus(); document.getElementById('axRegisterMessage').textContent = 'Please complete the required fields before continuing.'; return false } } if (n === 3) { const p = document.getElementById('axPassword').value; if (p.length < 8 || !/[A-Z]/.test(p) || !/[a-z]/.test(p) || !/[0-9]/.test(p) || !/[!@#$%^&*(),.?":{}|<>_\-]/.test(p)) { document.getElementById('axRegisterMessage').textContent = 'Use at least 8 characters, including uppercase, lowercase, a number and a symbol.'; return false } if (p !== document.getElementById('axConfirmPassword').value) { document.getElementById('axRegisterMessage').textContent = 'Your passwords do not match.'; document.getElementById('axConfirmPassword').focus(); return false } if (!document.getElementById('axTerms').checked || !document.getElementById('axAccuracy').checked) { document.getElementById('axRegisterMessage').textContent = 'Please accept the terms and confirm your academic information.'; return false } } return true }
+        document.getElementById('axRegNext').addEventListener('click', () => { if (validStep(regStep)) showRegStep(Math.min(3, regStep + 1)) }); document.getElementById('axRegBack').addEventListener('click', () => showRegStep(Math.max(1, regStep - 1)));
+        registerForm.addEventListener('submit', e => { e.preventDefault(); if (!validStep(3)) return; registerForm.classList.add('ax-hidden'); document.getElementById('axAuthTabs').classList.add('ax-hidden'); document.getElementById('axAuthTitle').textContent = 'You’re ready for the next step.'; document.getElementById('axAuthIntro').textContent = 'Registration details checked'; regSuccess.classList.remove('ax-hidden'); });
+        // Start each new registration at step one.
+        document.querySelectorAll('.nav-actions a[href="#register"],.ax-open-register').forEach(a => a.addEventListener('click', () => { showRegStep(1); registerForm.reset() }));
     </script>
-
 </body>
+
 </html>

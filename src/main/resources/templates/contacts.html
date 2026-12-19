@@ -1,156 +1,943 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LearnPress Navigation</title>
+    <meta name="theme-color" content="#102b50">
+    <title>Contact AlexPress | Student Support Centre</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
 
     <style>
+        :root {
+            --navy: #102b50;
+            --navy-deep: #091f3b;
+            --teal: #12b8b5;
+            --ink: #172b46;
+            --muted: #68788e;
+            --paper: #f5f8fc;
+            --white: #ffffff;
+            --line: #e3ebf3;
+            --mint: #e8f7f5;
+            --sky: #eaf2fb;
+            --amber: #fff5e8;
+            --shadow: 0 22px 60px rgba(16, 43, 80, .09);
+            --radius: 24px;
+        }
+
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
 
-        body {
-            font-family: Arial, sans-serif;
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
         }
 
-        /* NAVIGATION BAR */
+        body {
+            font-family: "DM Sans", sans-serif;
+            background: var(--paper);
+            color: var(--ink);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button,
+        input,
+        textarea,
+        select {
+            font: inherit;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: "Manrope", sans-serif;
+            letter-spacing: -1px;
+        }
+
+        /* =========================
+   NAVIGATION
+========================= */
+
         .site-header {
-            width: 100%;
-            background: #ffffff;
-            border-bottom: 1px solid #e5edf5;
+            background: rgba(255, 255, 255, .96);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--line);
             position: sticky;
             top: 0;
             z-index: 1000;
         }
 
         .nav-container {
-            max-width: 1200px;
-            height: 78px;
+            max-width: 1240px;
+            min-height: 78px;
             margin: auto;
-            padding: 0 25px;
-
+            padding: 0 28px;
             display: flex;
-            align-items: center;
             justify-content: space-between;
+            align-items: center;
+            gap: 24px;
         }
 
-        /* LOGO */
         .brand {
             display: flex;
             align-items: center;
             gap: 10px;
-            text-decoration: none;
-            color: #102b50;
+            color: var(--navy);
+            flex-shrink: 0;
         }
 
         .brand-icon {
             width: 42px;
             height: 42px;
-            background: #102b50;
+            background: var(--navy);
             color: white;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 10px;
-            font-size: 23px;
+            display: grid;
+            place-items: center;
+            border-radius: 13px;
+            font-size: 22px;
         }
 
         .brand-text {
             display: flex;
             flex-direction: column;
+            line-height: 1.15;
         }
 
         .brand-text strong {
-            font-size: 21px;
-            font-weight: 800;
+            font: 800 21px "Manrope";
         }
 
         .brand-text strong span {
-            color: #12b8b5;
+            color: var(--teal);
         }
 
         .brand-text small {
             font-size: 9px;
-            letter-spacing: 1px;
-            color: #64748b;
+            letter-spacing: 1.1px;
+            color: var(--muted);
+            margin-top: 4px;
         }
 
-        /* NAVIGATION LINKS */
         .main-nav {
             display: flex;
             align-items: center;
-            gap: 30px;
+            gap: 29px;
         }
 
         .main-nav a {
-            text-decoration: none;
-            color: #33445d;
+            color: #43536a;
             font-size: 13px;
-            font-weight: 600;
-            transition: 0.3s;
+            font-weight: 700;
+            transition: .2s;
         }
 
         .main-nav a:hover,
         .main-nav a.active {
-            color: #12b8b5;
+            color: var(--teal);
         }
 
-        /* ACTION BUTTONS */
         .nav-actions {
             display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 10px;
         }
 
         .login-btn,
         .register-btn {
-            padding: 11px 21px;
+            padding: 10px 19px;
             border-radius: 25px;
-            text-decoration: none;
             font-size: 13px;
             font-weight: 700;
-            transition: 0.3s;
+            transition: .2s;
         }
 
         .login-btn {
-            color: #102b50;
-            border: 1px solid #b9c9d9;
+            border: 1px solid #c6d2df;
+            color: var(--navy);
         }
 
         .login-btn:hover {
-            background: #f4f8fc;
+            background: #f2f6fa;
         }
 
         .register-btn {
-            background: #12b8b5;
+            background: var(--teal);
             color: white;
         }
 
         .register-btn:hover {
             background: #0d9997;
+            transform: translateY(-2px);
         }
 
-        /* MOBILE MENU BUTTON */
         .menu-toggle {
             display: none;
             background: none;
-            border: none;
+            border: 0;
+            color: var(--navy);
             font-size: 26px;
-            color: #102b50;
-            cursor: pointer;
         }
 
-        /* RESPONSIVE DESIGN */
-        @media (max-width: 850px) {
+        /* =========================
+   GENERAL
+========================= */
+
+        .container {
+            width: min(1160px, calc(100% - 48px));
+            margin: auto;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            color: #118f90;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.6px;
+            text-transform: uppercase;
+        }
+
+        .eyebrow::before {
+            content: "";
+            width: 23px;
+            height: 2px;
+            background: var(--teal);
+        }
+
+        .section {
+            padding: 85px 0;
+        }
+
+        .section-heading {
+            max-width: 650px;
+            margin-bottom: 38px;
+        }
+
+        .section-heading h2 {
+            color: var(--navy);
+            font-size: clamp(30px, 4vw, 43px);
+            line-height: 1.15;
+            margin: 13px 0;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        /* =========================
+   CONTACT HERO
+========================= */
+
+        .hero {
+            padding: 67px 0 75px;
+            background:
+                radial-gradient(circle at 85% 20%, rgba(18, 184, 181, .10), transparent 27%),
+                linear-gradient(115deg, #f5f8fc, #edf4fa);
+            overflow: hidden;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr .85fr;
+            align-items: center;
+            gap: 65px;
+        }
+
+        .hero-copy h1 {
+            font-size: clamp(43px, 5.5vw, 66px);
+            line-height: 1.06;
+            color: var(--navy);
+            margin: 20px 0;
+            max-width: 600px;
+        }
+
+        .hero-copy h1 span {
+            color: #159b9b;
+        }
+
+        .hero-copy>p {
+            max-width: 510px;
+            color: #62748a;
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        .hero-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 28px;
+        }
+
+        .primary-link {
+            background: var(--navy);
+            color: white;
+            padding: 14px 20px;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: 800;
+            transition: .2s;
+        }
+
+        .primary-link:hover {
+            background: #1b416e;
+            transform: translateY(-3px);
+        }
+
+        .secondary-link {
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--navy);
+            border-bottom: 1px solid #aebdcd;
+            padding: 8px 0;
+        }
+
+        .hero-art {
+            position: relative;
+            min-height: 350px;
+        }
+
+        .hero-art img {
+            width: 100%;
+            height: 330px;
+            object-fit: cover;
+            border-radius: 27px;
+            box-shadow: var(--shadow);
+        }
+
+        .hero-art-card {
+            position: absolute;
+            left: -30px;
+            bottom: -20px;
+            max-width: 245px;
+            padding: 19px;
+            background: white;
+            border-radius: 17px;
+            box-shadow: var(--shadow);
+        }
+
+        .hero-art-card span {
+            display: block;
+            color: #159b9b;
+            font-size: 10px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            margin-bottom: 6px;
+        }
+
+        .hero-art-card strong {
+            font: 800 16px "Manrope";
+            color: var(--navy);
+        }
+
+        .hero-art-card p {
+            color: var(--muted);
+            font-size: 11px;
+            margin-top: 5px;
+        }
+
+        /* =========================
+   SUPPORT OPTIONS
+========================= */
+
+        .support-section {
+            background: white;
+            padding: 40px 0;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .support-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .support-card {
+            padding: 23px;
+            border: 1px solid var(--line);
+            border-radius: 18px;
+            background: white;
+            transition: .25s;
+        }
+
+        .support-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .support-icon {
+            width: 43px;
+            height: 43px;
+            border-radius: 13px;
+            background: var(--sky);
+            color: var(--navy);
+            display: grid;
+            place-items: center;
+            font-size: 19px;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+
+        .support-card:nth-child(2) .support-icon {
+            background: var(--mint);
+            color: #0b9290;
+        }
+
+        .support-card:nth-child(3) .support-icon {
+            background: var(--amber);
+            color: #a86b20;
+        }
+
+        .support-card h3 {
+            font-size: 17px;
+            color: var(--navy);
+            margin-bottom: 6px;
+        }
+
+        .support-card p {
+            font-size: 12px;
+            color: var(--muted);
+            line-height: 1.8;
+        }
+
+        /* =========================
+   CONTACT FORM AREA
+========================= */
+
+        .contact-section {
+            padding: 90px 0;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: .75fr 1.25fr;
+            gap: 55px;
+            align-items: start;
+        }
+
+        .contact-info {
+            background: var(--navy);
+            border-radius: 25px;
+            padding: 34px;
+            color: white;
+            position: sticky;
+            top: 110px;
+            overflow: hidden;
+        }
+
+        .contact-info::after {
+            content: "";
+            position: absolute;
+            width: 240px;
+            height: 240px;
+            border: 1px solid rgba(18, 184, 181, .3);
+            border-radius: 50%;
+            right: -125px;
+            bottom: -125px;
+            box-shadow: 0 0 0 35px rgba(18, 184, 181, .04);
+        }
+
+        .contact-info .eyebrow {
+            color: #80e1dc;
+        }
+
+        .contact-info h2 {
+            font-size: 32px;
+            line-height: 1.15;
+            margin: 19px 0 12px;
+        }
+
+        .contact-info>p {
+            font-size: 13px;
+            color: #c8d6e5;
+            line-height: 1.9;
+            margin-bottom: 32px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            padding: 17px 0;
+            border-top: 1px solid rgba(255, 255, 255, .13);
+            position: relative;
+            z-index: 1;
+        }
+
+        .info-icon {
+            width: 37px;
+            height: 37px;
+            flex: 0 0 37px;
+            display: grid;
+            place-items: center;
+            border-radius: 11px;
+            background: rgba(255, 255, 255, .10);
+            color: #80e1dc;
+        }
+
+        .info-item strong {
+            display: block;
+            font: 700 13px "Manrope";
+            margin-bottom: 3px;
+        }
+
+        .info-item span {
+            font-size: 11px;
+            color: #b8c8d9;
+            line-height: 1.7;
+        }
+
+        .info-note {
+            background: rgba(255, 255, 255, .08);
+            border: 1px solid rgba(255, 255, 255, .12);
+            padding: 15px;
+            border-radius: 13px;
+            margin-top: 23px;
+            font-size: 11px;
+            line-height: 1.8;
+            color: #c8d6e5;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* FORM */
+
+        .form-panel {
+            background: white;
+            border: 1px solid var(--line);
+            border-radius: 25px;
+            padding: 38px;
+            box-shadow: 0 12px 45px rgba(16, 43, 80, .045);
+        }
+
+        .form-heading {
+            margin-bottom: 29px;
+        }
+
+        .form-heading h2 {
+            font-size: 29px;
+            color: var(--navy);
+            margin-bottom: 7px;
+        }
+
+        .form-heading p {
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 19px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 19px;
+        }
+
+        .form-group.full {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            color: #354961;
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px 14px;
+            border: 1px solid #dce5ee;
+            border-radius: 11px;
+            background: #fbfcfe;
+            color: var(--ink);
+            outline: none;
+            font-size: 13px;
+            transition: .2s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--teal);
+            background: white;
+            box-shadow: 0 0 0 3px rgba(18, 184, 181, .10);
+        }
+
+        .form-group textarea {
+            min-height: 145px;
+            resize: vertical;
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: #9aa8b8;
+        }
+
+        .field-hint {
+            font-size: 10px;
+            color: #91a0b0;
+        }
+
+        .form-error {
+            color: #c34343;
+            font-size: 11px;
+            display: none;
+        }
+
+        .form-group.invalid .form-error {
+            display: block;
+        }
+
+        .form-group.invalid input,
+        .form-group.invalid select,
+        .form-group.invalid textarea {
+            border-color: #d66a6a;
+        }
+
+        .consent-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin: 3px 0 22px;
+        }
+
+        .consent-row input {
+            accent-color: var(--teal);
+            margin-top: 4px;
+        }
+
+        .consent-row label {
+            color: var(--muted);
+            font-size: 11px;
+            line-height: 1.7;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: var(--navy);
+            border: 0;
+            border-radius: 12px;
+            color: white;
+            padding: 15px;
+            font-size: 13px;
+            font-weight: 800;
+            transition: .2s;
+        }
+
+        .submit-btn:hover {
+            background: #1b416e;
+            transform: translateY(-2px);
+        }
+
+        .form-disclaimer {
+            color: #8a99aa;
+            font-size: 10px;
+            line-height: 1.7;
+            margin-top: 13px;
+            text-align: center;
+        }
+
+        /* FORM SUCCESS MESSAGE */
+
+        .success-message {
+            display: none;
+            padding: 25px;
+            margin-top: 22px;
+            background: var(--mint);
+            border: 1px solid #ccece6;
+            border-radius: 15px;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+
+        .success-message strong {
+            color: #087f7c;
+            font: 800 16px "Manrope";
+        }
+
+        .success-message p {
+            color: #4c716f;
+            font-size: 12px;
+            line-height: 1.8;
+            margin-top: 6px;
+        }
+
+        /* =========================
+   HELP CENTRE
+========================= */
+
+        .help-section {
+            background: #edf3f8;
+        }
+
+        .help-layout {
+            display: grid;
+            grid-template-columns: .8fr 1.2fr;
+            gap: 55px;
+        }
+
+        .help-intro h2 {
+            font-size: 39px;
+            line-height: 1.15;
+            color: var(--navy);
+            margin: 15px 0;
+        }
+
+        .help-intro p {
+            font-size: 13px;
+            color: var(--muted);
+            line-height: 1.9;
+        }
+
+        .help-link {
+            display: inline-block;
+            color: var(--navy);
+            font-size: 12px;
+            font-weight: 800;
+            margin-top: 20px;
+            border-bottom: 1px solid #aebdcd;
+            padding-bottom: 5px;
+        }
+
+        .faq-list {
+            display: grid;
+            gap: 11px;
+        }
+
+        .faq-item {
+            background: white;
+            border: 1px solid var(--line);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            width: 100%;
+            padding: 18px 20px;
+            border: 0;
+            background: transparent;
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            text-align: left;
+            align-items: center;
+            color: var(--navy);
+            font: 800 13px "Manrope";
+        }
+
+        .faq-question span:last-child {
+            color: var(--teal);
+            font-size: 20px;
+            transition: .2s;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height .3s ease;
+        }
+
+        .faq-answer p {
+            padding: 0 20px 18px;
+            color: var(--muted);
+            font-size: 12px;
+            line-height: 1.85;
+        }
+
+        .faq-item.open .faq-answer {
+            max-height: 200px;
+        }
+
+        .faq-item.open .faq-question span:last-child {
+            transform: rotate(45deg);
+        }
+
+        /* =========================
+   FINAL CTA
+========================= */
+
+        .final-cta {
+            padding: 0 0 85px;
+            background: #edf3f8;
+        }
+
+        .cta-panel {
+            background: var(--navy);
+            border-radius: 27px;
+            padding: 42px 48px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+            color: white;
+        }
+
+        .cta-copy small {
+            color: #80e1dc;
+            font-size: 10px;
+            font-weight: 900;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .cta-copy h2 {
+            font-size: clamp(25px, 3vw, 36px);
+            line-height: 1.2;
+            margin: 10px 0;
+        }
+
+        .cta-copy p {
+            font-size: 12px;
+            color: #c8d6e5;
+        }
+
+        .cta-button {
+            background: var(--teal);
+            color: white;
+            border-radius: 12px;
+            padding: 14px 19px;
+            font-size: 12px;
+            font-weight: 800;
+            white-space: nowrap;
+            transition: .2s;
+        }
+
+        .cta-button:hover {
+            background: #0d9997;
+            transform: translateY(-2px);
+        }
+
+        /* =========================
+   FOOTER
+========================= */
+
+        footer {
+            background: #081d36;
+            color: #d7e2ee;
+            padding: 55px 0 25px;
+        }
+
+        .footer-top {
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+            padding-bottom: 35px;
+            border-bottom: 1px solid rgba(255, 255, 255, .12);
+        }
+
+        .footer-brand {
+            max-width: 320px;
+        }
+
+        .footer-brand .brand {
+            color: white;
+        }
+
+        .footer-brand .brand-icon {
+            background: white;
+            color: var(--navy);
+        }
+
+        .footer-brand .brand-text small {
+            color: #aab9c9;
+        }
+
+        .footer-brand p {
+            color: #aab9c9;
+            font-size: 12px;
+            line-height: 1.8;
+            margin-top: 16px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+
+        .footer-col strong {
+            display: block;
+            color: white;
+            font: 800 12px "Manrope";
+            margin-bottom: 14px;
+        }
+
+        .footer-col a {
+            display: block;
+            color: #aab9c9;
+            font-size: 12px;
+            margin: 9px 0;
+            transition: .2s;
+        }
+
+        .footer-col a:hover {
+            color: #72d9d4;
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            padding-top: 20px;
+            color: #8ea0b5;
+            font-size: 10px;
+        }
+
+        /* =========================
+   ANIMATION
+========================= */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: .65s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* =========================
+   RESPONSIVE
+========================= */
+
+        @media(max-width: 900px) {
 
             .nav-container {
                 flex-wrap: wrap;
-                height: auto;
-                min-height: 75px;
-                padding: 15px 20px;
+                padding: 14px 22px;
             }
 
             .menu-toggle {
@@ -168,28 +955,380 @@
                 width: 100%;
                 flex-direction: column;
                 align-items: flex-start;
-                gap: 18px;
-                padding: 20px 0;
+                padding: 15px 0;
+                gap: 17px;
             }
 
             .main-nav.open {
                 display: flex;
             }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .hero-art {
+                max-width: 600px;
+                width: 100%;
+            }
+
+            .contact-grid,
+            .help-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-info {
+                position: relative;
+                top: auto;
+            }
+
+            .contact-grid,
+            .help-layout {
+                gap: 35px;
+            }
         }
 
-        @media (max-width: 480px) {
+        @media(max-width: 640px) {
+
+            .container {
+                width: min(100% - 34px, 1160px);
+            }
+
+            .nav-container {
+                padding: 12px 17px;
+                gap: 12px;
+            }
 
             .brand-text strong {
                 font-size: 18px;
             }
 
+            .brand-icon {
+                width: 38px;
+                height: 38px;
+            }
+
             .login-btn,
             .register-btn {
-                padding: 9px 13px;
+                padding: 9px 12px;
                 font-size: 11px;
+            }
+
+            .hero {
+                padding: 48px 0 65px;
+            }
+
+            .hero-copy h1 {
+                font-size: 43px;
+            }
+
+            .hero-copy>p {
+                font-size: 14px;
+            }
+
+            .hero-art {
+                min-height: 285px;
+            }
+
+            .hero-art img {
+                height: 260px;
+            }
+
+            .hero-art-card {
+                left: 10px;
+                bottom: -10px;
+                max-width: 220px;
+            }
+
+            .support-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding: 65px 0;
+            }
+
+            .contact-section {
+                padding: 65px 0;
+            }
+
+            .contact-info,
+            .form-panel {
+                padding: 25px;
+            }
+
+            .contact-info h2 {
+                font-size: 28px;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .form-group.full {
+                grid-column: auto;
+            }
+
+            .help-intro h2 {
+                font-size: 33px;
+            }
+
+            .cta-panel {
+                padding: 32px 25px;
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .footer-top {
+                flex-direction: column;
+            }
+
+            .footer-links {
+                gap: 35px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
             }
         }
 
+        @media(prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+
+            * {
+                transition-duration: .01ms !important;
+            }
+        }
+
+        /* Auth overlays: keep the existing navbar markup, add functional modal entry points. */
+        .ax-auth-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 99999;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 18px;
+            /* Blur and dim the entire page behind the account dialog. */
+            background: rgba(7, 22, 41, .48);
+            -webkit-backdrop-filter: blur(14px) saturate(.78);
+            backdrop-filter: blur(14px) saturate(.78);
+            isolation: isolate;
+
+        }
+
+        .ax-auth-backdrop.open {
+            display: flex
+        }
+
+        .ax-auth-modal {
+            position: relative;
+            z-index: 1;
+            width: min(540px, 100%);
+            max-height: min(92vh, 850px);
+            overflow: auto;
+            background: #fff;
+            border-radius: 22px;
+            box-shadow: 0 25px 90px rgba(0, 0, 0, .25);
+            position: relative;
+            padding: 30px
+        }
+
+        .ax-auth-close {
+            position: absolute;
+            right: 17px;
+            top: 15px;
+            width: 35px;
+            height: 35px;
+            border: 0;
+            border-radius: 50%;
+            background: #edf2f7;
+            color: #102b50;
+            font-size: 22px;
+            cursor: pointer
+        }
+
+        .ax-auth-brand {
+            font-size: 12px;
+            color: #087f89;
+            font-weight: 850;
+            letter-spacing: 1.5px;
+            text-transform: uppercase
+        }
+
+        .ax-auth-modal h2 {
+            margin: 8px 40px 5px 0;
+            color: #102b50;
+            font-size: 27px;
+            letter-spacing: -1px
+        }
+
+        .ax-auth-intro {
+            color: #718096;
+            font-size: 12px;
+            margin-bottom: 19px
+        }
+
+        .ax-auth-tabs {
+            display: flex;
+            gap: 7px;
+            padding: 5px;
+            background: #f0f4f8;
+            border-radius: 12px;
+            margin-bottom: 19px
+        }
+
+        .ax-auth-tabs button {
+            flex: 1;
+            border: 0;
+            border-radius: 9px;
+            padding: 10px;
+            background: transparent;
+            color: #64748b;
+            font: inherit;
+            font-size: 12px;
+            font-weight: 750;
+            cursor: pointer
+        }
+
+        .ax-auth-tabs button.active {
+            background: #fff;
+            color: #102b50;
+            box-shadow: 0 2px 8px rgba(16, 43, 80, .08)
+        }
+
+        .ax-form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px
+        }
+
+        .ax-field {
+            display: grid;
+            gap: 6px;
+            margin-bottom: 11px
+        }
+
+        .ax-field.full {
+            grid-column: 1/-1
+        }
+
+        .ax-field label {
+            font-size: 11px;
+            font-weight: 750;
+            color: #33445d
+        }
+
+        .ax-field input,
+        .ax-field select {
+            width: 100%;
+            min-height: 43px;
+            border: 1px solid #dce5ee;
+            border-radius: 10px;
+            padding: 0 12px;
+            font: inherit;
+            font-size: 12px;
+            color: #172b46;
+            background: #fff;
+            outline: none
+        }
+
+        .ax-field input:focus,
+        .ax-field select:focus {
+            border-color: #13aeb0;
+            box-shadow: 0 0 0 3px rgba(19, 174, 176, .12)
+        }
+
+        .ax-auth-submit {
+            width: 100%;
+            border: 0;
+            min-height: 46px;
+            border-radius: 11px;
+            background: #102b50;
+            color: #fff;
+            font: inherit;
+            font-size: 12px;
+            font-weight: 800;
+            cursor: pointer;
+            margin-top: 7px
+        }
+
+        .ax-auth-note {
+            margin-top: 12px;
+            color: #7b899b;
+            font-size: 10px;
+            line-height: 1.6
+        }
+
+        .ax-stepper {
+            display: flex;
+            gap: 7px;
+            margin: 14px 0 18px
+        }
+
+        .ax-stepper span {
+            height: 4px;
+            flex: 1;
+            border-radius: 5px;
+            background: #e4ebf2
+        }
+
+        .ax-stepper span.active {
+            background: #13aeb0
+        }
+
+        .ax-form-error {
+            min-height: 17px;
+            color: #b42318;
+            font-size: 10px;
+            margin: 6px 0
+        }
+
+        .ax-password-hint {
+            font-size: 10px;
+            color: #7b899b
+        }
+
+        .ax-success {
+            padding: 18px;
+            border-radius: 13px;
+            background: #eef8f6;
+            color: #17665e;
+            font-size: 12px;
+            line-height: 1.6
+        }
+
+        .ax-hidden {
+            display: none !important
+        }
+
+        @media (max-width: 680px) {
+            .ax-auth-modal {
+                padding: 24px 18px;
+            }
+
+            .ax-form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .ax-field.full {
+                grid-column: auto;
+            }
+        }
+
+        body.ax-auth-open {
+            overflow: hidden;
+        }
     </style>
 </head>
 
@@ -197,70 +1336,879 @@
 
     <!-- NAVIGATION -->
     <header class="site-header">
-
         <div class="nav-container">
 
-            <!-- LOGO -->
             <a href="index.html" class="brand">
-
                 <span class="brand-icon">✦</span>
 
                 <span class="brand-text">
-                    <strong>Learn<span>Press</span></strong>
+                    <strong>Alex<span>Press</span></strong>
                     <small>LEARN · GROW · ACHIEVE</small>
                 </span>
-
             </a>
 
-            <!-- MOBILE MENU BUTTON -->
-            <button class="menu-toggle" id="menuToggle">
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
                 ☰
             </button>
 
-            <!-- NAVIGATION LINKS -->
             <nav class="main-nav" id="mainNav">
-
-                <a href="index.html" class="active">Home</a>
+                <a href="index.html">Home</a>
                 <a href="dashboard.html">Dashboard</a>
                 <a href="about.html">About Us</a>
                 <a href="courses.html">Courses</a>
-                <a href="contacts.html">Contact</a>
-
+                <a href="contacts.html" class="active" aria-current="page">Contact</a>
             </nav>
 
-            <!-- BUTTONS -->
-            <div class="nav-actions">
+            <div class="nav-actions"><button class="login-btn" id="login" type="button">Login</button><a
+                    href="#register" class="register-btn">Register</a></div>
 
-                <a href="login.html" class="login-btn">
-                    Login
-                </a>
+        </div>
+    </header>
 
-                <a href="register.html" class="register-btn">
-                    Register
-                </a>
+    <main>
 
+        <!-- HERO -->
+        <section class="hero">
+            <div class="container hero-grid">
+
+                <div class="hero-copy reveal">
+
+                    <span class="eyebrow">AlexPress support centre</span>
+
+                    <h1>
+                        Let's make your
+                        <span>next step easier.</span>
+                    </h1>
+
+                    <p>
+                        Have a question, need assistance or want to share
+                        an idea? We're creating a learning experience
+                        where getting help should feel just as simple
+                        as finding your next lesson.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#contact-form" class="primary-link">
+                            Send an enquiry ↗
+                        </a>
+
+                        <a href="#help-centre" class="secondary-link">
+                            Browse common questions
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="hero-art reveal">
+
+                    <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1100&q=85"
+                        alt="People collaborating and sharing ideas">
+
+                    <div class="hero-art-card">
+                        <span>WE'RE HERE TO HELP</span>
+
+                        <strong>
+                            Every question deserves a clear answer.
+                        </strong>
+
+                        <p>
+                            Tell us what you need assistance with.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SUPPORT OPTIONS -->
+        <section class="support-section">
+            <div class="container support-grid">
+
+                <article class="support-card reveal">
+                    <div class="support-icon">?</div>
+
+                    <h3>General enquiries</h3>
+
+                    <p>
+                        Questions about AlexPress, its features
+                        or how the platform works.
+                    </p>
+                </article>
+
+                <article class="support-card reveal">
+                    <div class="support-icon">↗</div>
+
+                    <h3>Technical assistance</h3>
+
+                    <p>
+                        Report an issue with navigation,
+                        account access or platform functionality.
+                    </p>
+                </article>
+
+                <article class="support-card reveal">
+                    <div class="support-icon">✦</div>
+
+                    <h3>Suggestions and feedback</h3>
+
+                    <p>
+                        Share ideas that could make the
+                        learning experience better.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CONTACT FORM -->
+        <section class="contact-section" id="contact-form">
+
+            <div class="container contact-grid">
+
+                <!-- INFORMATION PANEL -->
+                <aside class="contact-info reveal">
+
+                    <span class="eyebrow">Get in touch</span>
+
+                    <h2>
+                        How can we help?
+                    </h2>
+
+                    <p>
+                        Choose the enquiry type that best describes
+                        your situation and give us a little information
+                        about what you need.
+                    </p>
+
+                    <div class="info-item">
+                        <div class="info-icon">01</div>
+
+                        <div>
+                            <strong>Choose your topic</strong>
+                            <span>
+                                Select the category that matches
+                                your enquiry.
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">02</div>
+
+                        <div>
+                            <strong>Explain the situation</strong>
+                            <span>
+                                Include enough detail to make
+                                your question clear.
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">03</div>
+
+                        <div>
+                            <strong>Submit your message</strong>
+                            <span>
+                                Complete the form to see
+                                your submission confirmation.
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="info-note">
+                        Please do not include passwords, banking
+                        information or other sensitive personal
+                        information in your message.
+                    </div>
+
+                </aside>
+
+                <!-- FORM -->
+                <div class="form-panel reveal">
+
+                    <div class="form-heading">
+                        <span class="eyebrow">Send us a message</span>
+
+                        <h2>Tell us what's on your mind.</h2>
+
+                        <p>
+                            Complete the details below. Fields marked
+                            with an asterisk are required.
+                        </p>
+                    </div>
+
+                    <form id="contactForm" novalidate>
+
+                        <div class="form-grid">
+
+                            <div class="form-group" id="nameGroup">
+                                <label for="fullName">
+                                    Full name *
+                                </label>
+
+                                <input type="text" id="fullName" name="fullName" placeholder="Enter your full name"
+                                    autocomplete="name" required>
+
+                                <span class="form-error">
+                                    Please enter your name.
+                                </span>
+                            </div>
+
+                            <div class="form-group" id="emailGroup">
+                                <label for="email">
+                                    Email address *
+                                </label>
+
+                                <input type="email" id="email" name="email" placeholder="name@example.com"
+                                    autocomplete="email" required>
+
+                                <span class="form-error">
+                                    Enter a valid email address.
+                                </span>
+                            </div>
+
+                            <div class="form-group" id="studentGroup">
+                                <label for="studentNumber">
+                                    Student number
+                                </label>
+
+                                <input type="text" id="studentNumber" name="studentNumber" placeholder="Optional">
+                            </div>
+
+                            <div class="form-group" id="categoryGroup">
+                                <label for="category">
+                                    Enquiry category *
+                                </label>
+
+                                <select id="category" name="category" required>
+                                    <option value="">Select a category</option>
+                                    <option value="General enquiry">General enquiry</option>
+                                    <option value="Technical support">Technical support</option>
+                                    <option value="Account assistance">Account assistance</option>
+                                    <option value="Course enquiry">Course enquiry</option>
+                                    <option value="Feedback and suggestions">Feedback and suggestions</option>
+                                    <option value="Other">Other</option>
+                                </select>
+
+                                <span class="form-error">
+                                    Please select an enquiry category.
+                                </span>
+                            </div>
+
+                            <div class="form-group full" id="subjectGroup">
+                                <label for="subject">
+                                    Subject *
+                                </label>
+
+                                <input type="text" id="subject" name="subject"
+                                    placeholder="Briefly describe your enquiry" required>
+
+                                <span class="form-error">
+                                    Please enter a subject.
+                                </span>
+                            </div>
+
+                            <div class="form-group full" id="messageGroup">
+                                <label for="message">
+                                    Your message *
+                                </label>
+
+                                <textarea id="message" name="message" placeholder="Tell us how we can help..."
+                                    required></textarea>
+
+                                <span class="field-hint">
+                                    Provide enough detail to help explain your question.
+                                </span>
+
+                                <span class="form-error">
+                                    Please enter a message of at least 15 characters.
+                                </span>
+                            </div>
+
+                        </div>
+
+                        <div class="consent-row">
+                            <input type="checkbox" id="consent" name="consent" required>
+
+                            <label for="consent">
+                                I confirm that the information provided is
+                                accurate and understand that this form is
+                                currently a demonstration.
+                            </label>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            Submit enquiry &nbsp; ↗
+                        </button>
+
+                        <p class="form-disclaimer">
+                            This frontend demonstration does not send
+                            messages to a real support team.
+                            Backend integration is required for that.
+                        </p>
+
+                        <div class="success-message" id="successMessage" role="status" aria-live="polite">
+
+                            <strong>✓ Enquiry validated successfully!</strong>
+
+                            <p>
+                                Your form has passed the browser checks.
+                                No message has been sent or stored.
+                                Connect a backend service to enable
+                                real enquiry submissions.
+                            </p>
+
+                        </div>
+
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- HELP CENTRE -->
+        <section class="section help-section" id="help-centre">
+
+            <div class="container help-layout">
+
+                <div class="help-intro reveal">
+
+                    <span class="eyebrow">Quick answers</span>
+
+                    <h2>
+                        Before you send us a message.
+                    </h2>
+
+                    <p>
+                        You may find the information you need
+                        in one of these common questions.
+                    </p>
+
+                    <a href="about.html" class="help-link">
+                        Learn more about AlexPress ↗
+                    </a>
+
+                </div>
+
+                <div class="faq-list reveal">
+
+                    <article class="faq-item open">
+
+                        <button class="faq-question" aria-expanded="true">
+                            <span>What is AlexPress?</span>
+                            <span>+</span>
+                        </button>
+
+                        <div class="faq-answer">
+                            <p>
+                                AlexPress is a learning platform designed
+                                to bring course discovery and important
+                                student activities into one organised
+                                digital experience.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="faq-item">
+
+                        <button class="faq-question" aria-expanded="false">
+                            <span>What should I do if I cannot access my account?</span>
+                            <span>+</span>
+                        </button>
+
+                        <div class="faq-answer">
+                            <p>
+                                Check that your login information is
+                                correct. If the problem continues,
+                                use the account assistance category
+                                in the enquiry form.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="faq-item">
+
+                        <button class="faq-question" aria-expanded="false">
+                            <span>How can I ask about a course?</span>
+                            <span>+</span>
+                        </button>
+
+                        <div class="faq-answer">
+                            <p>
+                                Select Course enquiry in the form and
+                                include the course name and your question
+                                in the message.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="faq-item">
+
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Does the contact form send real messages?</span>
+                            <span>+</span>
+                        </button>
+
+                        <div class="faq-answer">
+                            <p>
+                                Not yet. The current form demonstrates
+                                validation and confirmation in the browser.
+                                A server-side endpoint or connected service
+                                is needed to deliver enquiries.
+                            </p>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="final-cta">
+            <div class="container">
+
+                <div class="cta-panel">
+
+                    <div class="cta-copy">
+                        <small>Keep exploring</small>
+
+                        <h2>
+                            Your learning journey continues here.
+                        </h2>
+
+                        <p>
+                            Discover the tools and learning spaces
+                            available through AlexPress.
+                        </p>
+                    </div>
+
+                    <a href="courses.html" class="cta-button">
+                        Explore courses ↗
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="container">
+
+            <div class="footer-top">
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="brand">
+                        <span class="brand-icon">✦</span>
+
+                        <span class="brand-text">
+                            <strong>Alex<span>Press</span></strong>
+                            <small>LEARN · GROW · ACHIEVE</small>
+                        </span>
+                    </a>
+
+                    <p>
+                        A clearer, more connected space for
+                        the different parts of the learning journey.
+                    </p>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <div class="footer-col">
+                        <strong>Explore</strong>
+                        <a href="index.html">Home</a>
+                        <a href="courses.html">Courses</a>
+                        <a href="about.html">About AlexPress</a>
+                    </div>
+
+                    <div class="footer-col">
+                        <strong>Your space</strong>
+                        <a href="dashboard.html">Dashboard</a>
+                        <a href="login.html">Login</a>
+                        <a href="register.html">Register</a>
+                    </div>
+
+                    <div class="footer-col">
+                        <strong>Support</strong>
+                        <a href="contacts.html">Contact</a>
+                        <a href="privacy.html">Privacy</a>
+                        <a href="terms.html">Terms</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <span>
+                    © <span id="year"></span> AlexPress. All rights reserved.
+                </span>
+
+                <span>
+                    Learn with intent. Grow with confidence.
+                </span>
             </div>
 
         </div>
 
-    </header>
+    </footer>
 
-    <!-- JAVASCRIPT -->
     <script>
+
+        /* =========================
+           MOBILE NAVIGATION
+        ========================= */
 
         const menuToggle = document.getElementById("menuToggle");
         const mainNav = document.getElementById("mainNav");
 
-        menuToggle.addEventListener("click", function () {
+        menuToggle.addEventListener("click", () => {
 
-            mainNav.classList.toggle("open");
+            const isOpen = mainNav.classList.toggle("open");
 
-            menuToggle.textContent =
-                mainNav.classList.contains("open") ? "✕" : "☰";
+            menuToggle.textContent = isOpen ? "✕" : "☰";
+
+            menuToggle.setAttribute(
+                "aria-expanded",
+                String(isOpen)
+            );
 
         });
 
+        mainNav.querySelectorAll("a").forEach(link => {
+
+            link.addEventListener("click", () => {
+
+                mainNav.classList.remove("open");
+
+                menuToggle.textContent = "☰";
+
+                menuToggle.setAttribute(
+                    "aria-expanded",
+                    "false"
+                );
+
+            });
+
+        });
+
+
+        /* =========================
+           FAQ ACCORDION
+        ========================= */
+
+        document.querySelectorAll(".faq-question").forEach(button => {
+
+            button.addEventListener("click", () => {
+
+                const item = button.closest(".faq-item");
+
+                const willOpen = !item.classList.contains("open");
+
+                document.querySelectorAll(".faq-item").forEach(row => {
+
+                    row.classList.remove("open");
+
+                    row.querySelector(".faq-question")
+                        .setAttribute("aria-expanded", "false");
+
+                });
+
+                if (willOpen) {
+
+                    item.classList.add("open");
+
+                    button.setAttribute("aria-expanded", "true");
+
+                }
+
+            });
+
+        });
+
+
+        /* =========================
+           CONTACT FORM VALIDATION
+        ========================= */
+
+        const contactForm = document.getElementById("contactForm");
+        const successMessage = document.getElementById("successMessage");
+
+        function setFieldError(groupId, hasError) {
+
+            const group = document.getElementById(groupId);
+
+            group.classList.toggle("invalid", hasError);
+
+        }
+
+        function validateEmail(email) {
+
+            return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+        }
+
+        contactForm.addEventListener("submit", function (event) {
+
+            event.preventDefault();
+
+            successMessage.classList.remove("show");
+
+            const name = document.getElementById("fullName").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const category = document.getElementById("category").value;
+            const subject = document.getElementById("subject").value.trim();
+            const message = document.getElementById("message").value.trim();
+            const consent = document.getElementById("consent").checked;
+
+            let valid = true;
+
+            const checks = [
+                ["nameGroup", name.length < 2],
+                ["emailGroup", !validateEmail(email)],
+                ["categoryGroup", category === ""],
+                ["subjectGroup", subject.length < 3],
+                ["messageGroup", message.length < 15]
+            ];
+
+            checks.forEach(([groupId, hasError]) => {
+
+                setFieldError(groupId, hasError);
+
+                if (hasError) {
+                    valid = false;
+                }
+
+            });
+
+            if (!consent) {
+
+                valid = false;
+
+                document.getElementById("consent")
+                    .focus();
+
+                alert("Please confirm the declaration before submitting.");
+
+            }
+
+            if (!valid) {
+
+                const firstError = document.querySelector(".form-group.invalid input, .form-group.invalid select, .form-group.invalid textarea");
+
+                if (firstError) {
+                    firstError.focus();
+                }
+
+                return;
+
+            }
+
+            successMessage.classList.add("show");
+
+            contactForm.reset();
+
+            successMessage.scrollIntoView({
+                behavior: "smooth",
+                block: "nearest"
+            });
+
+        });
+
+
+        /* REMOVE ERRORS WHEN USER CORRECTS A FIELD */
+
+        document.querySelectorAll(
+            "#fullName, #email, #category, #subject, #message"
+        ).forEach(field => {
+
+            field.addEventListener("input", () => {
+
+                const group = field.closest(".form-group");
+
+                if (group) {
+                    group.classList.remove("invalid");
+                }
+
+            });
+
+            field.addEventListener("change", () => {
+
+                const group = field.closest(".form-group");
+
+                if (group) {
+                    group.classList.remove("invalid");
+                }
+
+            });
+
+        });
+
+
+        /* =========================
+           SCROLL REVEAL
+        ========================= */
+
+        const observer = new IntersectionObserver(entries => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("visible");
+
+                    observer.unobserve(entry.target);
+
+                }
+
+            });
+
+        }, {
+            threshold: 0.12
+        });
+
+        document.querySelectorAll(".reveal").forEach(element => {
+
+            observer.observe(element);
+
+        });
+
+
+        /* COPYRIGHT YEAR */
+
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
     </script>
 
+
+    <div class="ax-auth-backdrop" id="axAuthBackdrop" aria-hidden="true">
+        <section class="ax-auth-modal" role="dialog" aria-modal="true" aria-labelledby="axAuthTitle"><button
+                class="ax-auth-close" id="axAuthClose" type="button" aria-label="Close dialog">×</button>
+            <div class="ax-auth-brand">AlexPress account</div>
+            <h2 id="axAuthTitle">Welcome back.</h2>
+            <p class="ax-auth-intro" id="axAuthIntro">Sign in to continue your learning journey.</p>
+            <div class="ax-auth-tabs" id="axAuthTabs"><button type="button" class="active" data-auth-tab="login">Sign
+                    in</button><button type="button" data-auth-tab="register">Create account</button></div>
+            <form id="axLoginForm">
+                <div class="ax-field"><label for="axLoginEmail">Email address</label><input id="axLoginEmail"
+                        type="email" autocomplete="email" required placeholder="you@example.com"></div>
+                <div class="ax-field"><label for="axLoginPassword">Password</label><input id="axLoginPassword"
+                        type="password" autocomplete="current-password" required placeholder="Enter your password">
+                </div><label
+                    style="display:flex;align-items:center;gap:8px;font-size:11px;color:#64748b;margin:5px 0 12px"><input
+                        type="checkbox" id="axRemember"> Remember me</label>
+                <div class="ax-form-error" id="axLoginMessage" role="status"></div><button class="ax-auth-submit"
+                    type="submit">Sign in to AlexPress</button>
+                <p class="ax-auth-note">Authentication is not connected yet. This form does not sign you in until a
+                    secure server login endpoint is implemented.</p>
+            </form>
+            <form id="axRegisterForm" class="ax-hidden" novalidate>
+                <div class="ax-stepper"><span class="active"></span><span></span><span></span></div>
+                <div class="ax-register-step" data-step="1">
+                    <div class="ax-form-grid">
+                        <div class="ax-field full"><label for="axFullName">Full legal name</label><input id="axFullName"
+                                autocomplete="name" required placeholder="Your full name"></div>
+                        <div class="ax-field"><label for="axPreferredName">Preferred name (optional)</label><input
+                                id="axPreferredName" placeholder="What should we call you?"></div>
+                        <div class="ax-field"><label for="axPhone">Phone number (optional)</label><input id="axPhone"
+                                type="tel" autocomplete="tel" placeholder="e.g. +27 ..."></div>
+                        <div class="ax-field full"><label for="axRegEmail">Email address</label><input id="axRegEmail"
+                                type="email" autocomplete="email" required placeholder="you@example.com"></div>
+                    </div>
+                </div>
+                <div class="ax-register-step ax-hidden" data-step="2">
+                    <div class="ax-form-grid">
+                        <div class="ax-field"><label for="axStudentNo">Student number</label><input id="axStudentNo"
+                                required placeholder="Student number"></div>
+                        <div class="ax-field"><label for="axInstitution">Institution</label><input id="axInstitution"
+                                required placeholder="Institution name"></div>
+                        <div class="ax-field full"><label for="axProgramme">Qualification / programme</label><input
+                                id="axProgramme" required placeholder="Your programme"></div>
+                        <div class="ax-field"><label for="axYear">Academic year</label><select id="axYear" required>
+                                <option value="">Select year</option>
+                                <option>1st year</option>
+                                <option>2nd year</option>
+                                <option>3rd year</option>
+                                <option>4th year</option>
+                                <option>Postgraduate</option>
+                                <option>Other</option>
+                            </select></div>
+                        <div class="ax-field"><label for="axTerm">Semester / term</label><select id="axTerm" required>
+                                <option value="">Select term</option>
+                                <option>Semester 1</option>
+                                <option>Semester 2</option>
+                                <option>Trimester 1</option>
+                                <option>Trimester 2</option>
+                                <option>Trimester 3</option>
+                                <option>Other</option>
+                            </select></div>
+                    </div>
+                </div>
+                <div class="ax-register-step ax-hidden" data-step="3">
+                    <div class="ax-field"><label for="axPassword">Create password</label><input id="axPassword"
+                            type="password" autocomplete="new-password" required minlength="8"
+                            placeholder="At least 8 characters"><span class="ax-password-hint">Use uppercase and
+                            lowercase letters, a number and a symbol.</span></div>
+                    <div class="ax-field"><label for="axConfirmPassword">Confirm password</label><input
+                            id="axConfirmPassword" type="password" autocomplete="new-password" required
+                            placeholder="Enter password again"></div>
+                    <div class="ax-field"><label
+                            style="display:flex;gap:8px;align-items:flex-start;font-weight:550"><input id="axTerms"
+                                type="checkbox" style="margin-top:2px"> I agree to the <a href="terms.html"
+                                target="_blank" style="color:#087f89;text-decoration:underline">Terms</a> and
+                            acknowledge the <a href="privacy.html" target="_blank"
+                                style="color:#087f89;text-decoration:underline">Privacy Policy</a>.</label></div>
+                    <div class="ax-field"><label
+                            style="display:flex;gap:8px;align-items:flex-start;font-weight:550"><input id="axAccuracy"
+                                type="checkbox" style="margin-top:2px"> I confirm that the academic information I
+                            provided is accurate.</label></div>
+                </div>
+                <div class="ax-form-error" id="axRegisterMessage" role="status" aria-live="polite"></div>
+                <div style="display:flex;gap:9px"><button class="ax-auth-submit ax-hidden" id="axRegBack" type="button"
+                        style="background:#eaf0f5;color:#102b50">Back</button><button class="ax-auth-submit"
+                        id="axRegNext" type="button">Continue</button><button class="ax-auth-submit ax-hidden"
+                        id="axRegSubmit" type="submit">Complete registration</button></div>
+                <p class="ax-auth-note">This is a frontend registration demonstration. It validates the form in your
+                    browser but does not create an account or store your password. Secure account creation requires a
+                    backend and database.</p>
+            </form>
+            <div id="axRegSuccess" class="ax-success ax-hidden">Your information passed the browser checks. No account
+                has been created yet because secure account registration is not connected. You can close this window or
+                return to sign in once the backend is available.</div>
+        </section>
+    </div>
+
+    <script>
+        const backdrop = document.getElementById('axAuthBackdrop'), closeAuth = document.getElementById('axAuthClose'), tabs = [...document.querySelectorAll('[data-auth-tab]')], loginForm = document.getElementById('axLoginForm'), registerForm = document.getElementById('axRegisterForm'), regSuccess = document.getElementById('axRegSuccess'); let activeAuth = 'login', regStep = 1, lastFocus = null;
+        function openAuth(mode = 'login') { lastFocus = document.activeElement; backdrop.classList.add('open'); document.body.classList.add('ax-auth-open'); backdrop.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden'; setAuthTab(mode); closeAuth.focus() }
+        function closeModal() { backdrop.classList.remove('open'); document.body.classList.remove('ax-auth-open'); backdrop.setAttribute('aria-hidden', 'true'); document.body.style.overflow = ''; if (lastFocus) lastFocus.focus() }
+        function setAuthTab(mode) { activeAuth = mode; document.getElementById('axAuthTitle').textContent = mode === 'login' ? 'Welcome back.' : 'Create your AlexPress account.'; document.getElementById('axAuthIntro').textContent = mode === 'login' ? 'Sign in to continue your learning journey.' : 'A few details will help set up your student profile.'; tabs.forEach(t => t.classList.toggle('active', t.dataset.authTab === mode)); loginForm.classList.toggle('ax-hidden', mode !== 'login'); registerForm.classList.toggle('ax-hidden', mode !== 'register'); document.getElementById('axAuthTabs').classList.remove('ax-hidden'); regSuccess.classList.add('ax-hidden'); }
+        document.getElementById('login').addEventListener('click', () => openAuth('login'));
+        document.querySelectorAll('.nav-actions a[href="#register"],.ax-open-register').forEach(a => a.addEventListener('click', e => { e.preventDefault(); openAuth('register') }));
+        tabs.forEach(t => t.addEventListener('click', () => setAuthTab(t.dataset.authTab))); closeAuth.addEventListener('click', closeModal); backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal() }); document.addEventListener('keydown', e => { if (e.key === 'Escape' && backdrop.classList.contains('open')) closeModal() });
+        loginForm.addEventListener('submit', e => { e.preventDefault(); document.getElementById('axLoginMessage').textContent = 'Your details were entered, but sign-in is not active until a secure authentication backend is connected.' });
+        function showRegStep(n) { regStep = n; document.querySelectorAll('.ax-register-step').forEach(el => el.classList.toggle('ax-hidden', Number(el.dataset.step) !== n)); document.querySelectorAll('.ax-stepper span').forEach((el, i) => el.classList.toggle('active', i < n)); document.getElementById('axRegBack').classList.toggle('ax-hidden', n === 1); document.getElementById('axRegNext').classList.toggle('ax-hidden', n === 3); document.getElementById('axRegSubmit').classList.toggle('ax-hidden', n !== 3); document.getElementById('axRegisterMessage').textContent = '' }
+        function validStep(n) { const ids = n === 1 ? ['axFullName', 'axRegEmail'] : n === 2 ? ['axStudentNo', 'axInstitution', 'axProgramme', 'axYear', 'axTerm'] : ['axPassword', 'axConfirmPassword']; for (const id of ids) { const el = document.getElementById(id); if (!el.value.trim() || !el.checkValidity()) { el.focus(); document.getElementById('axRegisterMessage').textContent = 'Please complete the required fields before continuing.'; return false } } if (n === 3) { const p = document.getElementById('axPassword').value; if (p.length < 8 || !/[A-Z]/.test(p) || !/[a-z]/.test(p) || !/[0-9]/.test(p) || !/[!@#$%^&*(),.?":{}|<>_\-]/.test(p)) { document.getElementById('axRegisterMessage').textContent = 'Use at least 8 characters, including uppercase, lowercase, a number and a symbol.'; return false } if (p !== document.getElementById('axConfirmPassword').value) { document.getElementById('axRegisterMessage').textContent = 'Your passwords do not match.'; document.getElementById('axConfirmPassword').focus(); return false } if (!document.getElementById('axTerms').checked || !document.getElementById('axAccuracy').checked) { document.getElementById('axRegisterMessage').textContent = 'Please accept the terms and confirm your academic information.'; return false } } return true }
+        document.getElementById('axRegNext').addEventListener('click', () => { if (validStep(regStep)) showRegStep(Math.min(3, regStep + 1)) }); document.getElementById('axRegBack').addEventListener('click', () => showRegStep(Math.max(1, regStep - 1)));
+        registerForm.addEventListener('submit', e => { e.preventDefault(); if (!validStep(3)) return; registerForm.classList.add('ax-hidden'); document.getElementById('axAuthTabs').classList.add('ax-hidden'); document.getElementById('axAuthTitle').textContent = 'You’re ready for the next step.'; document.getElementById('axAuthIntro').textContent = 'Registration details checked'; regSuccess.classList.remove('ax-hidden'); });
+        // Start each new registration at step one.
+        document.querySelectorAll('.nav-actions a[href="#register"],.ax-open-register').forEach(a => a.addEventListener('click', () => { showRegStep(1); registerForm.reset() }));
+    </script>
 </body>
+
 </html>
