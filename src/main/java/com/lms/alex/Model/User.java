@@ -1,5 +1,6 @@
 package com.lms.alex.Model;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.lms.alex.states.Address;
 import com.lms.alex.states.Gender;
 import com.lms.alex.states.Role;
@@ -37,6 +38,7 @@ public class User {
     private String email ;
 
     @Column(nullable = false)
+    @JsonIgnore
     private String password ;
 
     @Column(nullable = false)

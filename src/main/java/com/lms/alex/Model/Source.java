@@ -1,6 +1,7 @@
 package com.lms.alex.Model;
 
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -29,4 +30,9 @@ public class Source {
 
     @Column(nullable = false)
     private String fileType ;
+
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "chapter_id")
+    @JsonIgnore
+    private Chapter chapter ;
 }

@@ -4,7 +4,6 @@ import jakarta.persistence.*;
 import jakarta.validation.constraints.Size;
 import lombok.*;
 
-import java.math.BigDecimal;
 import java.util.*;
 
 
@@ -13,6 +12,7 @@ import java.util.*;
 @AllArgsConstructor
 @NoArgsConstructor
 @Entity
+@Table(name = "modules")
 public class Module {
 
 
@@ -35,6 +35,9 @@ public class Module {
     private List<User> attenders = new ArrayList<>() ;
 
     private Date createdAt ;
+
+    @OneToMany(mappedBy = "module" , cascade = CascadeType.ALL ,orphanRemoval = true)
+    private List<Chapter> chapters = new ArrayList<>() ;
 
 
 }

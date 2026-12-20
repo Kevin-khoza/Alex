@@ -1,5 +1,6 @@
 package com.lms.alex.Model;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -27,5 +28,16 @@ public class Chapter {
     private String description ;
 
     private Date postedAt ;
+
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "module_id")
+    @JsonIgnore
+    private Module module;
+
+    @OneToMany(mappedBy = "chapter" , cascade = CascadeType.ALL , orphanRemoval = false)
+    private List<Source>  sources = new ArrayList<>() ;
+
+
+
 
 }
